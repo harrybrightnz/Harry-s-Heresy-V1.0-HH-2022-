@@ -4094,6 +4094,32 @@ A model with this special rule may only make the Overwatch, Return Fire and Inte
 A unit that contains one or more models with this special rule may never be joined by any other models.
 A unit that includes one or more models with this special rule may never hold or deny an Objective.</description>
     </rule>
+    <rule name="Prey-Snare (X)" id="ada8-c310-6d71-47c2" hidden="false">
+      <description>The barbed, terrible projectiles fired by these weapons are not simply to impale and pierce a target – for they are linked back to their firer with long, unbreaking chains, and with an inexorable clanking, a victim will find themselves reeled to their doom…
+
+
+If a weapon with this Special Rule successfully hits a target, but the target model is not removed from play, the target model and the firing model must both immediately roll a D6, and add their Strength Characteristic to the roll. The wielder does not use their Strength Characteristic, but instead uses the weapon’s Strength. The target should use their unmodified Strength value - models with no Strength value use their highest Armour Value instead. Compare the results, with the model with the highest result being the winner. If the target loses the test, it is immediately placed in base-to-base contact with the firing model by the shortest route, and is counted as if the firing model had just charged it in the following Assault phase. If the target wins the Strength test, it is freed from the harpoon, and no further effects occur. In the case of a drawn result, both players should re-roll their D6 and compare the results again. 
+
+
+Buildings and Zooming Flyers can never be affected by this Special Rule. In addition, if a model is pulled from unit coherency, its unit must move into coherency with it as soon as it is able. The whole unit counts as locked as in combat. If fired as part of an Overwatch Reaction, and a model is Snared and thus moved, the rest of the unit from which the model came may still make a Charge move, with the whole unit counted as having made a Disordered charge, and the Snared model as being the initial model for purposes of base-to-base contact. 
+
+
+In addition, all variants of this Special Rule will have a qualifier in brackets after the rule. These apply certain restrictions on what can or cannot be snared - or targeted - and can be found below:
+
+
+Minoris:
+This Special Rule cannot affect units with the Knight, Titan, or Gargantuan Unit Type or Sub-type.
+
+
+Majoris:
+A weapon with this Special Rule may only use it to affect a model that does not have a starting Hull Points or Wounds Characteristic of more than double the Firing Model’s Hull Point or Wounds Characteristic.
+
+
+Maxima:
+A weapon with this Special Rule may only target units with the Vehicle Unit Type or models with a Wounds Characteristic of 8 or greater. In addition, this Special Rule has no effect on any model with a starting Hull Points or Wounds Characteristic of more than double the Firing Model’s Hull Point or Wounds Characteristic.
+
+</description>
+    </rule>
   </sharedRules>
   <sharedSelectionEntries>
     <selectionEntry name="Loyalist" id="d0b6-712f-0b12-a308" collective="false" hidden="false" import="true" type="upgrade">
@@ -12629,6 +12655,28 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
         </profile>
       </profiles>
     </selectionEntry>
+    <selectionEntry name="Ursus Claw" id="43b9-65b0-be5c-1ef9" hidden="false" import="true" type="upgrade">
+      <infoLinks>
+        <infoLink name="Ordnance" id="f6ab-1c4c-4675-050a" hidden="false" targetId="6c55-22c8-1b01-2105" type="rule"/>
+        <infoLink name="Destructor" id="5fae-cd25-bac1-4670" hidden="false" targetId="1f93-c765-f7b2-a025" type="rule"/>
+        <infoLink name="Sniper" id="1ccb-b1fd-f589-74bd" hidden="false" targetId="9cd8-e726-5dbe-b106" type="rule"/>
+        <infoLink name="Prey-Snare (X)" id="86f9-3322-78b2-56f0" hidden="false" targetId="ada8-c310-6d71-47c2" type="rule">
+          <modifiers>
+            <modifier field="name" type="set" value="Prey-Snare (Maxima)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <profiles>
+        <profile name="Ursus Claw" id="b78a-761b-c2d1-584c" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">24&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">11</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Destructor, Sniper, Prey-Snare (Maxima)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="Legion" id="4a48-4935-246d-0c2e" collective="false" hidden="false" import="true">
@@ -15755,7 +15803,7 @@ Limitations
               <conditionGroups>
                 <conditionGroup type="or">
                   <conditions>
-                    <condition childId="3edc-a1b9-6dc6-b1ea" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="0"/>
+                    <condition childId="3edc-a1b9-6dc6-b1ea" childName="III: Emperor&apos;s Children" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="0"/>
                     <condition childId="c0df-c1fa-5ddc-9ee5" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="1"/>
                   </conditions>
                 </conditionGroup>
@@ -15785,8 +15833,7 @@ Limitations
                 <conditionGroup type="or">
                   <conditions>
                     <condition childId="c0df-c1fa-5ddc-9ee5" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="1"/>
-                    <condition childId="3edc-a1b9-6dc6-b1ea" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="268b-74a8-395f-6f27" childName="III: Emperor&apos;s Children (Legion Hereticus)" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="3edc-a1b9-6dc6-b1ea" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="lessThan" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -16383,6 +16430,62 @@ None.</description>
 
 
 Until Fulgrim Transfigured is placed on the battlefield in this manner, all models in a Detachment he is part of have the Stubborn special rule.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry name="The Maru Skara (EC Hereticus)" id="142d-1e82-dc96-b8a2" collective="false" hidden="false" import="true" page="153" publicationId="09c5-eeae-f398-b653" type="upgrade">
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+          <modifiers>
+            <modifier field="hidden" type="set" value="true">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="268b-74a8-395f-6f27" childName="III: Emperor&apos;s Children (Legion Hereticus)" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="0"/>
+                    <condition childId="c0df-c1fa-5ddc-9ee5" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule name="The Maru Skara" id="eb70-c36e-f70f-dc97" hidden="false" page="153" publicationId="09c5-eeae-f398-b653">
+              <description>Effects
+• Up to four units selected as Elites, Troops or Fast Attack choices in a Detachment with this Rite of War and that do not include any models with the Heavy, Slow or Bombard Unit Sub-type may be granted the Outflank special rule at the start of the battle, before any models are deployed.
+• All of the controlling player’s units made up entirely of models with the Legiones Astartes (Emperor’s Children) special rule that are part of a Detachment using this Rite of War and deployed on the battlefield at the start of the battle may add +1 to their Movement Characteristic until the start of any turn on which the controlling player chooses to bring any of their own units into play from Reserves, including those deployed as part of a Deep Strike Assault, Flanking Assault or Subterranean Assault.
+• The controlling player does not make Reserves rolls for any units assigned to a Flanking Assault or Subterranean Assault. Instead, the controlling player may choose to have all units assigned to a Flanking Assault or Subterranean Assault deploy onto the battlefield at the start of any of their turns after the first without making a Reserves roll.
+Limitations
+• Detachments using this Rite of War may not include models with a Movement Characteristic of 0 or any models with the Slow or Bombard Unit Sub-type.
+• No more than half of the total number of units in a Detachment using this Rite of War may be assigned to a Flanking Assault, Subterranean Assault or otherwise held in Reserve at the start of the battle.
+• Detachments using this Rite of War must take a Legion Centurion, Legion Cataphractii Centurion, or Legion Tartaros Centurion with the Legion Champion or Phoenix Warden Consul upgrade as a HQ choice.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry name="IIIrd Company Elite (EC Hereticus)" id="b440-caeb-ee86-d48b" collective="false" hidden="false" import="true" page="153" publicationId="09c5-eeae-f398-b653" type="upgrade">
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+          <modifiers>
+            <modifier field="hidden" type="set" value="true">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="c0df-c1fa-5ddc-9ee5" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="1"/>
+                    <condition childId="268b-74a8-395f-6f27" childName="III: Emperor&apos;s Children (Legion Hereticus)" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="lessThan" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule name="IIIrd Company Elite" id="fd13-4eb7-038b-7901" hidden="false" page="153" publicationId="09c5-eeae-f398-b653">
+              <description>Effects
+• Kakophoni Squads may be taken as Troops choices in a Detachment using this Rite of War and gain the Line subtype.
+• Any unit composed entirely of models with both the Legiones Astartes (Emperor’s Children) special rule and the Infantry Unit Type that is part of a Detachment using this Rite of War may select a single Surgical Augment at +30 points per unit. All models in the unit must be given the same Surgical Augment.
+Limitations
+• This Rite of War may only be used by a Detachment with the Traitor Allegiance.
+• All models with the Character Unit Sub-type in a Detachment using this Rite of War must have a Surgical Augment (either bought as part of an upgrade to the unit, using the rules for this Rite of War, or bought separately using the rules presented in The Armoury of the Emperor’s Children).</description>
             </rule>
           </rules>
         </selectionEntry>

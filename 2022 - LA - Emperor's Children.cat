@@ -3202,6 +3202,25 @@
         </modifier>
       </modifiers>
     </entryLink>
+    <entryLink name="Kakophoni Squad" id="f5e3-b912-0373-8b19" collective="false" hidden="true" import="false" targetId="8359-c463-9cde-4f21" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Unit:" id="a5f3-15be-e291-b8f1" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
+        <categoryLink name="Troops:" id="330d-d57f-41a9-ee3b" hidden="false" primary="true" targetId="9b5d-fac7-799b-d7e7"/>
+        <categoryLink name="Compulsory Troops:" id="5678-db1a-136f-25a7" hidden="false" primary="false" targetId="8f42-a824-fb5f-8fea"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="f9c0-0c5a-3e24-58c7" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="1"/>
+                <condition childId="b440-caeb-ee86-d48b" childName="IIIrd Company Elite (EC Hereticus)" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
   </entryLinks>
   <selectionEntries>
     <selectionEntry name="Legions Astartes or Hereticus" id="d744-9ab9-93ab-ce79" hidden="false" import="false" type="upgrade">

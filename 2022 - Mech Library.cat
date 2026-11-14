@@ -1118,6 +1118,7 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
               </constraints>
               <entryLinks>
                 <entryLink name="Apocalypse Missile Launcher" id="e134-8a55-0bb8-c02f" collective="false" hidden="false" import="true" targetId="e127-4c28-1a5b-e372" type="selectionEntry"/>
+                <entryLink name="Twin-linked Turbo Laser-Destructor" id="40f0-e48f-4dca-aae1" hidden="false" import="true" targetId="f947-d7f1-40bd-f425" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
@@ -1450,6 +1451,7 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
                 <entryLink name="Vulcan Mega-Bolter" id="d7e1-874e-679e-bb26" collective="false" hidden="false" import="true" targetId="b953-83d7-6cc1-5695" type="selectionEntry"/>
                 <entryLink name="Plasma Blastgun" id="b277-877d-220d-a685" collective="false" hidden="false" import="true" targetId="c666-29f6-42da-2e07" type="selectionEntry"/>
                 <entryLink name="Inferno Gun" id="bff0-1ef8-6b6f-e6a7" collective="false" hidden="false" import="true" targetId="aa57-fc73-86fe-217c" type="selectionEntry"/>
+                <entryLink name="Ursus Claw" id="2f34-4c4c-65c7-de4a" hidden="false" import="true" targetId="43b9-65b0-be5c-1ef9" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="Right Arm Weapon" id="2b18-4de0-85f9-e89b" collective="false" defaultSelectionEntryId="10b6-946d-d13e-c214" hidden="false" import="true">
@@ -1462,6 +1464,7 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
                 <entryLink name="Vulcan Mega-Bolter" id="10b6-946d-d13e-c214" collective="false" hidden="false" import="true" targetId="b953-83d7-6cc1-5695" type="selectionEntry"/>
                 <entryLink name="Plasma Blastgun" id="bc1f-f183-99db-a90b" collective="false" hidden="false" import="true" targetId="c666-29f6-42da-2e07" type="selectionEntry"/>
                 <entryLink name="Inferno Gun" id="7be4-7cd1-2c01-4cb4" collective="false" hidden="false" import="true" targetId="aa57-fc73-86fe-217c" type="selectionEntry"/>
+                <entryLink name="Ursus Claw" id="e2c3-bfe0-daad-3a2c" hidden="false" import="true" targetId="43b9-65b0-be5c-1ef9" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>

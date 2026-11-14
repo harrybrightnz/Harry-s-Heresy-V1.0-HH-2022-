@@ -7683,7 +7683,7 @@ This is a Damage Mitigation roll – any model may make only a single Damage Mit
             <entryLink name="Volkite Charger" id="a794-221a-c4d1-364a" collective="false" hidden="false" import="true" targetId="6f6e-ad55-e093-6503" type="selectionEntry"/>
             <entryLink name="Volkite Caliver" id="76f2-0903-e7dd-8cf3" collective="false" hidden="false" import="true" targetId="9250-490f-abeb-b901" type="selectionEntry">
               <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
               </costs>
               <modifiers>
                 <modifier field="d2ee-04cb-5f8a-2642" type="increment" value="10">
@@ -71308,7 +71308,7 @@ In addition, Kaedes Nex can be included as part of a Blackshields Detachment (se
                 </modifierGroup>
               </modifierGroups>
               <profiles>
-                <profile name="Cataphractii" id="81ab-254a-3fe7-fec0" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+                <profile name="Saturnine" id="81ab-254a-3fe7-fec0" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
                   <characteristics>
                     <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Heavy)</characteristic>
                     <characteristic name="Move" typeId="893e-2d76-8f04-44e5">5</characteristic>
@@ -71499,7 +71499,7 @@ In addition, Kaedes Nex can be included as part of a Blackshields Detachment (se
                 </modifierGroup>
               </modifierGroups>
               <profiles>
-                <profile name="Cataphractii Sergeant" id="c779-0dd6-4455-755e" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+                <profile name="Saturnine Sergeant" id="c779-0dd6-4455-755e" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
                   <characteristics>
                     <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Heavy, Character)</characteristic>
                     <characteristic name="Move" typeId="893e-2d76-8f04-44e5">5</characteristic>
