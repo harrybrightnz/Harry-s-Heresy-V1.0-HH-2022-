@@ -8512,9 +8512,25 @@ The Cybertheurgist may choose to make a Cybertheurgy check before using this Cyb
       <entryLinks>
         <entryLink name="Skitarii Legion Subfaction" id="89b1-f24f-b7b8-39e7" hidden="false" import="true" targetId="cb60-2d22-5f3e-54e7" type="selectionEntryGroup"/>
         <entryLink name="Warlord Traits" id="3d83-92a5-45ca-a67d" hidden="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
-        <entryLink name="Frag Grenades" id="c678-7e8d-fa44-98c9" hidden="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry"/>
-        <entryLink name="Krak Grenades" id="0286-0d57-f3ea-ce86" hidden="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry"/>
-        <entryLink name="Refractor Field" id="f612-90b5-2005-f7b4" hidden="false" import="true" targetId="a06a-55a5-070b-1d0e" type="selectionEntry"/>
+        <entryLink name="Frag Grenades" id="c678-7e8d-fa44-98c9" hidden="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
+          <constraints>
+            <constraint id="a594-016e-c1ea-413e" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="4b44-bd70-4707-51fb" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Krak Grenades" id="0286-0d57-f3ea-ce86" hidden="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+          <constraints>
+            <constraint id="95f6-ac4a-aabf-54d5" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="6e55-5526-38f5-a4ac" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Refractor Field" id="f612-90b5-2005-f7b4" hidden="false" import="true" targetId="a06a-55a5-070b-1d0e" type="selectionEntry">
+          <constraints>
+            <constraint id="e61e-6503-cfe6-baf5" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="b859-1d7d-0bfe-ebfc" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Warlord" id="a99e-3434-2737-2f11" hidden="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry"/>
       </entryLinks>
       <infoLinks>
         <infoLink name="Marshal Programming" id="bfd3-04cb-5f72-8464" hidden="false" targetId="1303-5913-0a6b-0a2d" type="rule"/>
@@ -8588,8 +8604,17 @@ The Cybertheurgist may choose to make a Cybertheurgy check before using this Cyb
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
               </costs>
             </entryLink>
-            <entryLink name="Power Weapon" id="f63b-c3af-4db6-d3bb" hidden="false" import="true" targetId="5ff5-48c0-b9f1-5a05" type="selectionEntryGroup"/>
           </entryLinks>
+          <selectionEntries>
+            <selectionEntry name="Power Weapon" id="2d4c-7520-6e91-15d1" hidden="false" import="true" type="upgrade">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+              </costs>
+              <entryLinks>
+                <entryLink name="Power Weapon" id="f63b-c3af-4db6-d3bb" hidden="false" import="true" targetId="5ff5-48c0-b9f1-5a05" type="selectionEntryGroup"/>
+              </entryLinks>
+            </selectionEntry>
+          </selectionEntries>
         </selectionEntryGroup>
         <selectionEntryGroup name="3). This model may take:" id="a6a0-a5f9-779c-f16f" defaultSelectionEntryId="86fd-bc7b-b789-ecea" hidden="false">
           <constraints>
@@ -8619,8 +8644,18 @@ The Cybertheurgist may choose to make a Cybertheurgy check before using this Cyb
       </costs>
       <entryLinks>
         <entryLink name="Skitarii Legion Subfaction" id="ba76-c6a0-bf50-bad4" hidden="false" import="true" targetId="cb60-2d22-5f3e-54e7" type="selectionEntryGroup"/>
-        <entryLink name="Frag Grenades" id="3141-7618-cbc3-dcc7" hidden="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry"/>
-        <entryLink name="Krak Grenades" id="cad1-77ff-a297-31a0" hidden="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry"/>
+        <entryLink name="Frag Grenades" id="3141-7618-cbc3-dcc7" hidden="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
+          <constraints>
+            <constraint id="3fd4-197f-ac15-b41e" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="5ba2-939c-f74e-8fb5" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Krak Grenades" id="cad1-77ff-a297-31a0" hidden="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+          <constraints>
+            <constraint id="284e-74c0-caba-0e6e" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="6ae4-2d0b-094f-e611" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
       </entryLinks>
       <infoLinks>
         <infoLink name="Skitarii Bionics" id="5922-b6f4-ea8b-9b71" hidden="false" targetId="8cde-3bb6-4f23-56cb" type="rule"/>
@@ -8675,7 +8710,12 @@ The Cybertheurgist may choose to make a Cybertheurgy check before using this Cyb
                   </costs>
                   <entryLinks>
                     <entryLink name="Power Weapon" id="71d7-d235-ea83-08f0" hidden="false" import="true" targetId="5ff5-48c0-b9f1-5a05" type="selectionEntryGroup"/>
-                    <entryLink name="Volkite Serpenta" id="2d85-31b1-5e17-ec5f" hidden="false" import="true" targetId="d535-1da8-290d-69a6" type="selectionEntry"/>
+                    <entryLink name="Volkite Serpenta" id="2d85-31b1-5e17-ec5f" hidden="false" import="true" targetId="d535-1da8-290d-69a6" type="selectionEntry">
+                      <constraints>
+                        <constraint id="de76-f4a3-14c5-7aec" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                        <constraint id="2fd6-dd16-dfe1-151a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                    </entryLink>
                   </entryLinks>
                 </selectionEntry>
               </selectionEntries>
@@ -8691,7 +8731,12 @@ The Cybertheurgist may choose to make a Cybertheurgy check before using this Cyb
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="8"/>
           </costs>
           <entryLinks>
-            <entryLink name="Voltlock Arquebus" id="a6f7-9502-e818-2287" hidden="false" import="true" targetId="1714-184c-cf55-10bd" type="selectionEntry"/>
+            <entryLink name="Voltlock Arquebus" id="a6f7-9502-e818-2287" hidden="false" import="true" targetId="1714-184c-cf55-10bd" type="selectionEntry">
+              <constraints>
+                <constraint id="5e1c-6fd9-5b0e-415b" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="5ac9-cfe9-26f3-c473" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
           <profiles>
             <profile name="Skitarii Battle Pilgrym" id="1854-0ce6-5571-329e" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">

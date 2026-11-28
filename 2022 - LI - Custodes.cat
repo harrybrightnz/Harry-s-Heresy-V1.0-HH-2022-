@@ -4517,10 +4517,6 @@ During a Reaction made in any Phase, a player may not choose to activate a model
           </entryLinks>
           <selectionEntries>
             <selectionEntry name="Kinetic Destoyer" id="c4ce-450d-df28-0698" collective="true" hidden="false" import="true" type="upgrade">
-              <constraints>
-                <constraint id="fd0f-244a-927f-1b60" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
-                <constraint id="305a-0c81-25d0-79c9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-              </constraints>
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
               </costs>
@@ -4543,10 +4539,6 @@ During a Reaction made in any Phase, a player may not choose to activate a model
               </profiles>
             </selectionEntry>
             <selectionEntry name="Venatari Lance" id="5770-ee65-31dd-140d" collective="true" hidden="false" import="true" type="upgrade">
-              <constraints>
-                <constraint id="c099-78a4-20c1-e1c0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
-                <constraint id="c9bd-8f26-d367-9223" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-              </constraints>
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
               </costs>
