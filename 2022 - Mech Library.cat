@@ -167,6 +167,25 @@ Treat Archmagos Anarcharis Scoria as an Archmagos Prime on Abeyant.</description
     <rule name="The Rite of Pure Thought" id="ce3-9a6b-4e7b-3614" hidden="false" page="108" publicationId="bde1-6db1-163b-3b76">
       <description>A unit with this special rule may not make any Reactions or Sweeping Advance moves.</description>
     </rule>
+    <rule name="Marshal Programming" id="1303-5913-0a6b-0a2d" hidden="false">
+      <description>A model with this special rule may choose to switch it’s subfaction rule at the beginning of it’s turn. All Skitarii models in the same unit as this model take on the same subfaction rule until this model leaves the unit, they then revert back to their original selected subfaction.</description>
+    </rule>
+    <rule name="Skitarii Legion" id="328f-debf-0426-a758" hidden="false">
+      <description>This unit gains one of the following Skitarii subfaction rules:
+Acquisitor: A unit that contains only models with this subfaction rule gains the ‘Heart of the Legion’ special rule
+
+
+Expurgator: A unit that contains only models with this subfaction rule gain both the ‘Infiltrate’ and ‘Scout’ special rules
+
+
+Vindictor: A unit that contains only models with this subfaction rule gain both the ‘Marked for Death’ and ‘Furious Charge (1)’ special rules
+
+
+Scourger: A unit that contains only models with this subfaction rule gain both the ‘Move through Cover’ and ‘Pathfinder’ special rules</description>
+    </rule>
+    <rule name="Skitarii Bionics" id="8cde-3bb6-4f23-56cb" hidden="false">
+      <description>Skitarii Bionics grant the model a 6+ invulnerable save.</description>
+    </rule>
   </sharedRules>
   <sharedSelectionEntries>
     <selectionEntry name="Photon Gauntlet" id="e825-c60e-e6c3-60f0" collective="false" hidden="false" import="true" page="117" publicationId="bde1-6db1-163b-3b76" type="upgrade">
@@ -8407,6 +8426,311 @@ The Cybertheurgist may choose to make a Cybertheurgy check before using this Cyb
         </modifier>
       </modifiers>
     </selectionEntry>
+    <selectionEntry name="Auctorit Sceptre" id="1989-5bf1-2978-ef16" hidden="false" import="true" type="upgrade">
+      <infoLinks>
+        <infoLink name="Reach (X)" id="af57-6838-9c73-0da3" hidden="false" targetId="19bf-62a2-5737-890b" type="rule">
+          <modifiers>
+            <modifier field="name" type="set" value="Reach (1)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <profiles>
+        <profile name="Auctorit Sceptre" id="320a-705b-3bf8-b69c" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Reach (1), Icon of Authority</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Icon of Authority" id="9f3c-4d68-34c8-9dbe" hidden="false">
+          <description>This model&apos;s unit gains the ‘Stubborn’ special rule</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="Phase Claw" id="8c82-8535-c750-0088" hidden="false" import="true" type="upgrade">
+      <infoLinks>
+        <infoLink name="Unwieldy" id="1eda-5b9b-ff0e-b637" hidden="false" targetId="1570-c21a-881f-8b8a" type="rule"/>
+        <infoLink name="Murderous Strike (X)" id="bc08-1735-b9fe-8092" hidden="false" targetId="93b9-1454-0e7c-42ae" type="rule">
+          <modifiers>
+            <modifier field="name" type="set" value="Murderous Strike (6+)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <profiles>
+        <profile name="Phase Claw" id="a594-7ded-9344-47b2" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">x2</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Unwieldy, Murderous Strike (6+)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Voltlock Arquebus" id="1714-184c-cf55-10bd" hidden="false" import="true" type="upgrade">
+      <infoLinks>
+        <infoLink name="Deflagrate" id="929e-3f91-b9f1-007e" hidden="false" targetId="60bc-f79a-67ae-be4f" type="rule"/>
+        <infoLink name="Two-handed" id="839a-9754-2222-38e0" hidden="false" targetId="4c23-e863-a569-7617" type="rule"/>
+        <infoLink name="Sudden Strike (X)" id="5a4a-ee13-489f-4d52" hidden="false" targetId="58b3-7d84-b92d-1363" type="rule">
+          <modifiers>
+            <modifier field="name" type="set" value="Sudden Strike (1)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <profiles>
+        <profile name="Voltlock Arquebus (Ranged)" id="54e0-e789-c381-444a" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">20&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 2, Deflagrate</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Voltlock Arquebus (Melee)" id="9cd7-e701-6051-5000" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Two Handed, Sudden Strike (1)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Skitarii Battle Pilgrym Marshal" id="d003-ba0a-4b5b-243e" hidden="false" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Infantry Unit Type" id="b25c-d8d1-6a03-6342" hidden="false" primary="false" targetId="8b4f-bfe2-ce7b-f1b1"/>
+        <categoryLink name="Light Sub-type" id="d4f9-572e-f4d6-0af4" hidden="false" primary="false" targetId="bff2-ae16-74a8-8712"/>
+        <categoryLink name="Independent Character" id="4677-eead-8f2b-c9fe" hidden="false" primary="false" targetId="4f07-3d45-4f28-a0c6"/>
+        <categoryLink name="Character" id="63ca-54c9-7c57-e6a9" hidden="false" primary="false" targetId="f75a-d5c1-59ba-5c5a"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="80"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Skitarii Legion Subfaction" id="89b1-f24f-b7b8-39e7" hidden="false" import="true" targetId="cb60-2d22-5f3e-54e7" type="selectionEntryGroup"/>
+        <entryLink name="Warlord Traits" id="3d83-92a5-45ca-a67d" hidden="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
+        <entryLink name="Frag Grenades" id="c678-7e8d-fa44-98c9" hidden="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry"/>
+        <entryLink name="Krak Grenades" id="0286-0d57-f3ea-ce86" hidden="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry"/>
+        <entryLink name="Refractor Field" id="f612-90b5-2005-f7b4" hidden="false" import="true" targetId="a06a-55a5-070b-1d0e" type="selectionEntry"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Marshal Programming" id="bfd3-04cb-5f72-8464" hidden="false" targetId="1303-5913-0a6b-0a2d" type="rule"/>
+        <infoLink name="Fleet (X)" id="773f-f8d6-4e77-b542" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
+          <modifiers>
+            <modifier field="name" type="set" value="Fleet (2)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <profiles>
+        <profile name="Skitarii Battle Pilgrym Marshal" id="3549-e8b8-5f6e-7782" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+          <characteristics>
+            <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character, Light)</characteristic>
+            <characteristic name="Move" typeId="893e-2d76-8f04-44e5">6</characteristic>
+            <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</characteristic>
+            <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+            <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+            <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+            <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+            <characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</characteristic>
+            <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+            <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">9</characteristic>
+            <characteristic name="Save" typeId="e593-6b3c-f169-04f0">4+</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="1). This Model may replace it&apos;s Volkite Serpenta with:" id="bc8f-db99-7991-f170" defaultSelectionEntryId="cce2-3a4b-5f47-4646" hidden="false">
+          <constraints>
+            <constraint id="1589-f337-6887-ff0a" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="62c0-1be0-398d-1fc8" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Volkite Serpenta" id="cce2-3a4b-5f47-4646" hidden="false" import="true" targetId="d535-1da8-290d-69a6" type="selectionEntry"/>
+            <entryLink name="Archaeotech Pistol" id="6c3b-b76d-a403-ce1a" hidden="false" import="true" targetId="c22a-ed4d-af68-bf00" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+              </costs>
+            </entryLink>
+            <entryLink name="Arc Pistol" id="bd67-6150-1620-1fca" hidden="false" import="true" targetId="3b42-4abf-0b7b-85be" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+              </costs>
+            </entryLink>
+            <entryLink name="Radium Pistol" id="7b24-ed28-d4ea-1f25" hidden="false" import="true" targetId="c3ab-36d1-f521-7ff1" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+              </costs>
+            </entryLink>
+            <entryLink name="Plasma Pistol" id="546d-9dd0-e0fc-7ee3" hidden="false" import="true" targetId="717f-cf0a-1593-4bd8" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </costs>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="2). This Model may replace it&apos;s Auctorit Sceptre with:" id="f1d9-f643-abd0-ba0b" defaultSelectionEntryId="5a5a-bc80-8dc5-511d" hidden="false">
+          <constraints>
+            <constraint id="cc25-1742-f5b1-f27f" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="c4f8-f529-5c3d-39cb" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Auctorit Sceptre" id="5a5a-bc80-8dc5-511d" hidden="false" import="true" targetId="1989-5bf1-2978-ef16" type="selectionEntry"/>
+            <entryLink name="Phase Claw" id="4bb3-1850-63f3-439d" hidden="false" import="true" targetId="8c82-8535-c750-0088" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+              </costs>
+            </entryLink>
+            <entryLink name="Corposant Stave" id="1cbd-8066-eaf4-e757" hidden="false" import="true" targetId="cfc3-0ca2-ebdc-e6b0" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+              </costs>
+            </entryLink>
+            <entryLink name="Power Weapon" id="f63b-c3af-4db6-d3bb" hidden="false" import="true" targetId="5ff5-48c0-b9f1-5a05" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="3). This model may take:" id="a6a0-a5f9-779c-f16f" defaultSelectionEntryId="86fd-bc7b-b789-ecea" hidden="false">
+          <constraints>
+            <constraint id="6fc0-f41c-71ae-6b89" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="1d08-3141-d665-95b5" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Rad Grenades" id="88db-a812-5134-465a" hidden="false" import="true" targetId="1b0b-3dfc-9521-b27e" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+              </costs>
+            </entryLink>
+          </entryLinks>
+          <selectionEntries>
+            <selectionEntry name="None" id="86fd-bc7b-b789-ecea" hidden="false" import="true" type="upgrade"/>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Skitarii Battle Pilgrym Corpus" id="1da9-a398-713b-607f" hidden="false" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Infantry Unit Type" id="f3dd-910f-b30d-d85c" hidden="false" primary="false" targetId="8b4f-bfe2-ce7b-f1b1"/>
+        <categoryLink name="Line Sub-type" id="eaa8-c314-5f30-6e44" hidden="false" primary="false" targetId="6399-5c65-7833-1025"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Skitarii Legion Subfaction" id="ba76-c6a0-bf50-bad4" hidden="false" import="true" targetId="cb60-2d22-5f3e-54e7" type="selectionEntryGroup"/>
+        <entryLink name="Frag Grenades" id="3141-7618-cbc3-dcc7" hidden="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry"/>
+        <entryLink name="Krak Grenades" id="cad1-77ff-a297-31a0" hidden="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Skitarii Bionics" id="5922-b6f4-ea8b-9b71" hidden="false" targetId="8cde-3bb6-4f23-56cb" type="rule"/>
+        <infoLink name="Fleet (X)" id="79dc-6592-c1ab-f07e" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
+          <modifiers>
+            <modifier field="name" type="set" value="Fleet (2)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry name="Skitarii Ordinatus" id="82eb-8372-b6c9-81f9" hidden="false" import="true" type="upgrade">
+          <categoryLinks>
+            <categoryLink name="Character" id="171d-d0a9-f3ef-26a2" hidden="false" primary="false" targetId="f75a-d5c1-59ba-5c5a"/>
+          </categoryLinks>
+          <constraints>
+            <constraint id="ac1a-3b26-fc17-a96d" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="a667-bb28-e0a5-2a39" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="8"/>
+          </costs>
+          <profiles>
+            <profile name="Skitarii Ordinatus" id="2529-d091-99e3-9705" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character, Light, Line)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">6</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">4</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">3</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">3</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">1</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">3</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">8</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">4+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntryGroups>
+            <selectionEntryGroup name="This model may take either:" id="7f0f-db9c-0b3a-4561" defaultSelectionEntryId="ade3-e514-dfaf-6b74" hidden="false">
+              <constraints>
+                <constraint id="738e-b776-d63d-e7bb" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="53f6-92b7-a90a-468d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <entryLinks>
+                <entryLink name="Voltlock Arquebus" id="ade3-e514-dfaf-6b74" hidden="false" import="true" targetId="1714-184c-cf55-10bd" type="selectionEntry"/>
+              </entryLinks>
+              <selectionEntries>
+                <selectionEntry name="Volkite Serpenta &amp; Power Weapon" id="7259-da3b-f410-1cce" hidden="false" import="true" type="upgrade">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                  <entryLinks>
+                    <entryLink name="Power Weapon" id="71d7-d235-ea83-08f0" hidden="false" import="true" targetId="5ff5-48c0-b9f1-5a05" type="selectionEntryGroup"/>
+                    <entryLink name="Volkite Serpenta" id="2d85-31b1-5e17-ec5f" hidden="false" import="true" targetId="d535-1da8-290d-69a6" type="selectionEntry"/>
+                  </entryLinks>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+        </selectionEntry>
+        <selectionEntry name="Skitarii Battle Pilgrym" id="f1f1-a85e-bd9b-c24a" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="c203-cc73-6cf5-e781" field="selections" scope="parent" shared="true" type="min" value="4"/>
+            <constraint id="1670-c926-d066-cd3f" field="selections" scope="parent" shared="true" type="max" value="14"/>
+          </constraints>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="8"/>
+          </costs>
+          <entryLinks>
+            <entryLink name="Voltlock Arquebus" id="a6f7-9502-e818-2287" hidden="false" import="true" targetId="1714-184c-cf55-10bd" type="selectionEntry"/>
+          </entryLinks>
+          <profiles>
+            <profile name="Skitarii Battle Pilgrym" id="1854-0ce6-5571-329e" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Light, Line)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">6</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">4</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">3</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">3</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">1</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">3</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">2</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">7</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">4+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="All models in the unit may be equipped with:" id="214a-e45c-acff-8013" defaultSelectionEntryId="c159-923d-a29c-4a46" hidden="false">
+          <constraints>
+            <constraint id="53af-3a1a-de45-79b9" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="7d37-2814-8c3f-425e" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Rad Grenades" id="c926-81ad-09cd-865d" hidden="false" import="true" targetId="1b0b-3dfc-9521-b27e" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+              </costs>
+            </entryLink>
+          </entryLinks>
+          <selectionEntries>
+            <selectionEntry name="None" id="c159-923d-a29c-4a46" hidden="false" import="true" type="upgrade"/>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="Household Ranks" id="1b29-a58e-296c-3946" collective="false" hidden="true" import="true">
@@ -9352,6 +9676,21 @@ A Psyker with this Discipline gains the listed Power, weapon and special rules b
             </rule>
           </rules>
         </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Skitarii Legion Subfaction" id="cb60-2d22-5f3e-54e7" defaultSelectionEntryId="08fd-135c-76c0-1edd" hidden="false">
+      <constraints>
+        <constraint id="8e67-8abf-7816-4fc2" field="selections" scope="parent" shared="true" type="min" value="1"/>
+        <constraint id="9063-e9e0-0fd2-dcf3" field="selections" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <infoLinks>
+        <infoLink name="Skitarii Legion" id="8fa8-eeb1-99a2-5d8b" hidden="false" targetId="328f-debf-0426-a758" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry name="Acquisitor" id="08fd-135c-76c0-1edd" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="Expurgator" id="cbe4-806b-4cf9-5b59" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="Vindictor" id="d123-2d74-0f54-226f" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="Scourger" id="6ccb-c372-42ef-f5f5" hidden="false" import="true" type="upgrade"/>
       </selectionEntries>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>

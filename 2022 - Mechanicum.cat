@@ -712,6 +712,20 @@
         </modifier>
       </modifiers>
     </entryLink>
+    <entryLink name="Skitarii Battle Pilgrym Marshal" id="af20-206f-8289-0b11" hidden="false" import="true" targetId="d003-ba0a-4b5b-243e" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ:" id="a7c6-7b57-366e-e5cd" hidden="false" primary="true" targetId="4f85-eb33-30c9-8f51"/>
+        <categoryLink name="Compulsory HQ:" id="73af-bf70-b71b-6638" hidden="false" primary="false" targetId="f823-8c1d-6a87-26a1"/>
+        <categoryLink name="Unit:" id="57ed-1b62-28e0-3f57" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Skitarii Battle Pilgrym Corpus" id="61a0-8ebc-83d1-84d6" hidden="false" import="true" targetId="1da9-a398-713b-607f" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Troops:" id="6b75-b303-61fa-3e5a" hidden="false" primary="true" targetId="9b5d-fac7-799b-d7e7"/>
+        <categoryLink name="Unit:" id="edec-86d9-b805-1e6f" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
+        <categoryLink name="Light Sub-type" id="79f4-188b-04bc-e2c2" hidden="false" primary="false" targetId="bff2-ae16-74a8-8712"/>
+      </categoryLinks>
+    </entryLink>
   </entryLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Archmagos Prime" id="d0f2-ee39-450c-39db" collective="false" hidden="false" import="true" page="20" publicationId="bde1-6db1-163b-3b76" type="unit">
@@ -7224,7 +7238,7 @@ Additionally, each time Inar Satarael makes a successful Invulnable Save on a ro
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Ordinatus Saggitar" id="b1a5-118b-f871-9284" collective="false" hidden="false" import="true" page="" type="unit">
+    <selectionEntry name="Ordinatus Saggitar" id="b1a5-118b-f871-9284" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Vehicle Unit:" id="9a1b-eb52-e050-982e" hidden="false" primary="false" targetId="23eb-0b9e-0857-e965"/>
         <categoryLink name="Vehicle:" id="241d-5256-c3d6-0b2d" hidden="false" primary="false" targetId="e2b6-b770-784c-9e95"/>

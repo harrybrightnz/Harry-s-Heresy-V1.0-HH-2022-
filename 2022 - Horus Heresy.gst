@@ -4116,9 +4116,7 @@ A weapon with this Special Rule may only use it to affect a model that does not 
 
 
 Maxima:
-A weapon with this Special Rule may only target units with the Vehicle Unit Type or models with a Wounds Characteristic of 8 or greater. In addition, this Special Rule has no effect on any model with a starting Hull Points or Wounds Characteristic of more than double the Firing Model’s Hull Point or Wounds Characteristic.
-
-</description>
+A weapon with this Special Rule may only target units with the Vehicle Unit Type or models with a Wounds Characteristic of 8 or greater. In addition, this Special Rule has no effect on any model with a starting Hull Points or Wounds Characteristic of more than double the Firing Model’s Hull Point or Wounds Characteristic.</description>
     </rule>
   </sharedRules>
   <sharedSelectionEntries>

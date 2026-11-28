@@ -257,6 +257,13 @@
         </modifier>
       </modifiers>
     </entryLink>
+    <entryLink name="Custodian Ephoroi Venatari Proconsul" id="c26d-615e-8611-08dc" hidden="false" import="true" targetId="1863-8045-b2f4-0059" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ:" id="93ae-996f-07ec-f639" hidden="false" primary="true" targetId="4f85-eb33-30c9-8f51"/>
+        <categoryLink name="Compulsory HQ:" id="6354-b465-06a8-e647" hidden="false" primary="false" targetId="f823-8c1d-6a87-26a1"/>
+        <categoryLink name="Unit:" id="2fd2-d619-b1c9-d3b4" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
+      </categoryLinks>
+    </entryLink>
   </entryLinks>
   <sharedProfiles>
     <profile name="Golden Exemplar (Warlord Trait)" id="3ddf-fb5c-220a-9581" hidden="false" page="17" publicationId="15a4-fc68-502d-48a9" typeId="a0e6-a7b4-d55d-85b8" typeName="Warlord Trait">
@@ -4385,6 +4392,194 @@ During a Reaction made in any Phase, a player may not choose to activate a model
           </characteristics>
         </profile>
       </profiles>
+    </selectionEntry>
+    <selectionEntry name="Custodian Ephoroi Venatari Proconsul" id="1863-8045-b2f4-0059" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Infantry Unit Type" id="9273-0b66-3ff0-3f3e" primary="false" targetId="8b4f-bfe2-ce7b-f1b1"/>
+        <categoryLink name="Character" id="8f95-8dd8-c77f-471c" primary="false" targetId="f75a-d5c1-59ba-5c5a"/>
+        <categoryLink name="Skirmish Sub-type" id="d124-5455-e3ee-603f" primary="false" targetId="59a4-7b61-600a-c457"/>
+        <categoryLink name="Independent Character" id="33da-2614-ad85-bafe" primary="false" targetId="4f07-3d45-4f28-a0c6"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="200"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Warlord" id="198f-00b1-71b7-a0fc" collective="false" hidden="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <infoLinks>
+            <infoLink name="Golden Exemplar (Warlord Trait)" id="6f6e-7e27-1a99-ff2d" hidden="false" targetId="3ddf-fb5c-220a-9581" type="profile"/>
+          </infoLinks>
+        </entryLink>
+        <entryLink name="Misericord" id="ce78-9b0b-a9a3-da16" collective="false" hidden="false" import="true" targetId="73cb-1501-d39e-4f24" type="selectionEntry">
+          <constraints>
+            <constraint id="2a15-c8f0-15f2-d673" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="3a0b-6e0e-587d-935a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Meltabombs" id="81f7-b4e7-6de4-0699" collective="false" hidden="false" import="true" targetId="b9dd-3b21-f3f8-78e3" type="selectionEntry">
+          <constraints>
+            <constraint id="d28b-d607-37f4-cc08" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="1752-dcff-3938-8d1e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Frag Grenades" id="9e99-d0ba-4b59-0c9f" collective="false" hidden="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
+          <constraints>
+            <constraint id="f4a9-4911-9a7c-f63f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="9795-44a2-0af2-4b01" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Auric Battleplate" id="b9b3-183b-e51a-c72d" collective="false" hidden="false" import="true" targetId="4e8b-1f42-cea6-d3f4" type="selectionEntry">
+          <constraints>
+            <constraint id="d4fc-8584-7eff-6222" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="56bd-0a52-912c-6e0b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Arae-shrike" id="574f-1a04-4dc5-e94f" collective="false" hidden="false" import="true" targetId="fb25-cf83-cbb1-c7c8" type="selectionEntry">
+          <constraints>
+            <constraint id="0a48-e949-bf2f-b030" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="55b4-ebf4-5b28-0ba0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Venatari Jump Harness" id="daae-51eb-77d7-2bf6" hidden="false" import="true" targetId="7cf8-3f52-2876-60e9" type="selectionEntry"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Loyalist" id="1aa7-4b9f-8408-7d05" hidden="false" targetId="d1de-a45d-2b9b-c878" type="rule"/>
+        <infoLink name="Stubborn" id="2d39-2feb-ec4e-e0e8" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
+        <infoLink name="Relentless" id="abd6-a065-7eb1-f1dc" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
+        <infoLink name="Bulky (X)" id="ffce-b2b3-82d6-00ac" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+          <modifiers>
+            <modifier field="name" type="set" value="Bulky (4)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Legio Custodes" id="8546-984c-202b-96d8" hidden="false" targetId="6998-b328-c080-5341" type="rule"/>
+        <infoLink name="Precision Shots (X)" id="f705-9ee1-a5ff-9eac" hidden="false" targetId="4b71-81ee-31f4-fa09" type="rule">
+          <modifiers>
+            <modifier field="name" type="set" value="Precision Shots (5+)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <profiles>
+        <profile name="Custodian Ephoroi Venetari Proconsul" id="ccca-9892-0765-4370" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+          <characteristics>
+            <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character, Skirmish)</characteristic>
+            <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8</characteristic>
+            <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">6</characteristic>
+            <characteristic name="BS" typeId="74ae-c840-0036-d244">7</characteristic>
+            <characteristic name="S" typeId="e478-41d4-a092-48a8">5</characteristic>
+            <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">5</characteristic>
+            <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+            <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+            <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</characteristic>
+            <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+            <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntries>
+        <selectionEntry name="Kinetic Destoyer" id="6e3c-b14d-f2b2-e91a" collective="true" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="2a6d-9a59-52ad-0ce2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="05c5-1b03-4007-710c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Rending (X)" id="87d3-7968-ecd6-957c" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Rending (6+)"/>
+              </modifiers>
+            </infoLink>
+          </infoLinks>
+          <profiles>
+            <profile name="Kinetic Destoyer" id="3dc3-e9f6-f4ca-3521" hidden="false" page="140" publicationId="15a4-fc68-502d-48a9" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">12&quot;</characteristic>
+                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
+                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Pistol 3, Rending (6+)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="May Swap one Kinetic Destroyer for:" id="cd0e-f993-fa7b-6632" collective="false" defaultSelectionEntryId="c4ce-450d-df28-0698" hidden="false" import="true">
+          <constraints>
+            <constraint id="3d40-15c3-0a58-8aba" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="1f84-b50e-8dc2-7d4f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Paragon Blade" id="8761-cfba-7d1b-6d28" collective="false" hidden="false" import="true" targetId="2ab9-0e45-405e-056b" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+              </costs>
+            </entryLink>
+          </entryLinks>
+          <selectionEntries>
+            <selectionEntry name="Kinetic Destoyer" id="c4ce-450d-df28-0698" collective="true" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="fd0f-244a-927f-1b60" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="305a-0c81-25d0-79c9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Rending (X)" id="2b49-e5dc-bc96-062b" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule">
+                  <modifiers>
+                    <modifier field="name" type="set" value="Rending (6+)"/>
+                  </modifiers>
+                </infoLink>
+              </infoLinks>
+              <profiles>
+                <profile name="Kinetic Destoyer" id="fae7-dab5-a149-4905" hidden="false" page="140" publicationId="15a4-fc68-502d-48a9" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">12&quot;</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Pistol 3, Rending (6+)</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+            <selectionEntry name="Venatari Lance" id="5770-ee65-31dd-140d" collective="true" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="c099-78a4-20c1-e1c0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="c9bd-8f26-d367-9223" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Rending (X)" id="76bc-6999-e738-b970" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule">
+                  <modifiers>
+                    <modifier field="name" type="set" value="Rending (6+)"/>
+                  </modifiers>
+                </infoLink>
+                <infoLink name="Two-handed" id="bda2-4185-773a-2eb0" hidden="false" targetId="4c23-e863-a569-7617" type="rule"/>
+              </infoLinks>
+              <profiles>
+                <profile name="Venatari Lance (Shooting)" id="ab14-07dc-24b4-c71b" hidden="false" page="147" publicationId="15a4-fc68-502d-48a9" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">12&quot;</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 3, Rending (6+)</characteristic>
+                  </characteristics>
+                </profile>
+                <profile name="Venatari Lance (Melee)" id="72fc-d643-5f8d-2a01" hidden="false" page="147" publicationId="15a4-fc68-502d-48a9" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
+                    <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Two-handed</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>

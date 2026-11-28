@@ -693,6 +693,23 @@
         </modifier>
       </modifiers>
     </entryLink>
+    <entryLink name="IM - All Terrain Patrol Squadron" id="7f6b-c972-0357-fd32" hidden="false" import="true" targetId="f7ac-7f92-7bcb-7f43" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Unit:" id="1227-0762-cd33-5541" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="IM - Venator Scout Car Squadron" id="6057-a960-a029-917a" hidden="false" import="true" targetId="a63f-e8d9-1e41-1409" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Fast Attack:" id="6c5d-8d90-10ab-8d72" hidden="false" primary="true" targetId="20ef-cd01-a8da-376e"/>
+        <categoryLink name="Unit:" id="9e76-1d65-c9ee-e807" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="IM - Ridgerunner Scout Car Squadron" id="b9f9-4db7-69fb-79ea" hidden="false" import="true" targetId="3ed4-a771-4e63-17cf" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Fast Attack:" id="3081-70c5-f6c7-3319" hidden="false" primary="true" targetId="20ef-cd01-a8da-376e"/>
+        <categoryLink name="Unit:" id="8e86-362f-7b45-8485" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
+      </categoryLinks>
+    </entryLink>
   </entryLinks>
   <selectionEntries>
     <selectionEntry name="Provenances of War" id="37de-ba3c-f798-5bcb" collective="false" hidden="false" import="false" type="upgrade">
@@ -7156,7 +7173,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         <categoryLink name="SA or IM Unit" id="82a2-cd04-8cb1-47a6" hidden="false" primary="false" targetId="4aca-2849-7f41-0200"/>
       </categoryLinks>
       <costs>
-        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="26"/>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="1"/>
       </costs>
       <entryLinks>
         <entryLink name="Provenance Options" id="d424-2660-1a6e-ae95" collective="false" hidden="false" import="true" targetId="5fb4-282e-7957-1492" type="selectionEntryGroup"/>
@@ -12635,6 +12652,505 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           </constraints>
         </entryLink>
       </entryLinks>
+    </selectionEntry>
+    <selectionEntry name="IM - All Terrain Patrol Squadron" id="f7ac-7f92-7bcb-7f43" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="Fast Attack:" id="688f-70de-15ad-dade" hidden="false" primary="true" targetId="20ef-cd01-a8da-376e"/>
+        <categoryLink name="Cavalry Unit Type" id="889b-0dcf-318e-9037" hidden="false" primary="false" targetId="6d79-a3e4-381f-7b0f"/>
+        <categoryLink name="Skirmish Sub-type" id="ae89-998c-9c8b-200e" hidden="false" primary="false" targetId="59a4-7b61-600a-c457"/>
+        <categoryLink name="Militia Unit Sub-type" id="053e-b251-8e49-c0d6" hidden="false" primary="false" targetId="66b2-c457-4d5e-8041"/>
+        <categoryLink name="SA or IM Unit" id="0d9c-f520-c200-97d6" hidden="false" primary="false" targetId="4aca-2849-7f41-0200"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Provenance Options" id="acb0-aa2f-bf96-7f38" collective="false" hidden="false" import="true" targetId="5fb4-282e-7957-1492" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Battle-Hardened (X)" id="fa9d-b8a5-0ec6-29e9" hidden="false" targetId="5c3b-ed0b-4ad0-d547" type="rule">
+          <modifiers>
+            <modifier field="name" type="set" value="Battle-Hardened (1)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Relentless" id="7d2c-a34e-3fdd-174c" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
+        <infoLink name="Scout" id="3dc6-a142-5119-d950" hidden="false" targetId="aacf-9a7e-982d-b793" type="rule"/>
+        <infoLink name="Hammer of Wrath (X)" id="5d50-1cbc-1177-e18c" hidden="false" targetId="aec0-c3aa-1e4e-1779" type="rule">
+          <modifiers>
+            <modifier field="name" type="set" value="Hammer of Wrath (1)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Bulky (X)" id="4c4e-5032-9e08-baab" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+          <modifiers>
+            <modifier field="name" type="set" value="Bulky (3)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Firing Protocols (X)" id="e4d7-1495-bfd5-c530" hidden="false" targetId="32a3-f599-5c92-2945" type="rule">
+          <modifiers>
+            <modifier field="name" type="set" value="Firing Protocols (2)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Crusader" id="ea98-81e9-ba15-f756" hidden="false" targetId="c705-0829-75f6-a785" type="rule">
+          <modifiers>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="8d80-c401-0303-d0f9" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="0"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Fear (X)" id="c4e2-e441-d3b5-61d5" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule">
+          <modifiers>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="d5e5-b44b-5db6-ab16" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="0"/>
+              </conditions>
+            </modifier>
+            <modifier field="name" type="set" value="Fear (1)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Feel No Pain (X)" id="e69e-04e1-7feb-afa8" hidden="false" targetId="ec46-ff29-32e0-c2aa" type="rule">
+          <modifiers>
+            <modifier field="name" type="set" value="Feel No Pain (6+)"/>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="ec5e-00ea-dd9c-3313" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="0"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Furious Charge (X)" id="fe42-b9e0-5006-9bfa" hidden="false" targetId="2821-9269-862f-0554" type="rule">
+          <modifiers>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="d5e5-b44b-5db6-ab16" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="0"/>
+              </conditions>
+            </modifier>
+            <modifier field="name" type="set" value="Furious Charge (1)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Hatred (X)" id="3e6d-5093-9660-c8db" hidden="false" targetId="dc0b-fe69-6b71-e0a4" type="rule">
+          <modifiers>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="8d80-c401-0303-d0f9" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="0"/>
+              </conditions>
+            </modifier>
+            <modifier field="name" type="set" value="Hatred (Everything)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Slow and Purposeful" id="89a0-87d5-2e72-c589" hidden="false" targetId="d69a-cfb3-db43-32c5" type="rule">
+          <modifiers>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="ec5e-00ea-dd9c-3313" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="0"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry name="1) All Terrain Vehicle" id="a2a6-0ec7-7b05-a2c1" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="b0ef-adc4-5392-6362" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="2abd-111d-6403-8376" field="selections" scope="parent" shared="true" type="max" value="10"/>
+          </constraints>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+          </costs>
+          <entryLinks>
+            <entryLink name="Close Combat Weapon" id="5bbd-65a6-da8e-9338" collective="false" hidden="false" import="true" targetId="3d50-2f85-06ff-6aee" type="selectionEntry">
+              <constraints>
+                <constraint id="e42a-1d29-7296-015b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="2674-9d6c-77cf-1156" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <profiles>
+            <profile name="All Terrain Vehicle" id="fe7f-2124-f8b2-0d82" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Cavalry (Skirmish)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">12</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">3</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">3</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">3</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">3</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">3</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">2</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">7</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">5+</characteristic>
+              </characteristics>
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <conditions>
+                    <condition childId="2bd7-54d3-b0a9-1e44" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="1"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier field="c32b-5fdd-3fbe-9b1f" type="increment" value="1"/>
+                    <modifier field="62d3-22d7-2d49-52dc" type="decrement" value="1"/>
+                    <modifier field="893e-2d76-8f04-44e5" type="decrement" value="1"/>
+                  </modifiers>
+                </modifierGroup>
+                <modifierGroup type="and">
+                  <modifiers>
+                    <modifier field="e478-41d4-a092-48a8" type="increment" value="1">
+                      <conditions>
+                        <condition childId="d15d-c66d-d47f-8aee" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="1"/>
+                      </conditions>
+                    </modifier>
+                    <modifier field="74ae-c840-0036-d244" type="decrement" value="1">
+                      <conditions>
+                        <condition childId="d15d-c66d-d47f-8aee" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="1"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </modifierGroup>
+              </modifierGroups>
+              <modifiers>
+                <modifier field="e593-6b3c-f169-04f0" type="set" value="4+">
+                  <conditions>
+                    <condition childId="9ba1-7b0c-23d0-2e6b" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="f7ac-7f92-7bcb-7f43" shared="true" type="equalTo" value="1"/>
+                  </conditions>
+                </modifier>
+                <modifier field="e8a6-1da9-d384-8727" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d029-ac65-0ade-0c32" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </modifier>
+                <modifier field="e8a6-1da9-d384-8727" type="increment" value="1">
+                  <conditions>
+                    <condition childId="b192-2b6f-ad8c-959f" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+          <rules>
+            <rule name="Militia All Terrain Vehicle" id="cc10-8960-9e49-9013" hidden="false">
+              <description>A model with a Militia All Terrain Vehicle that chooses to Run gains the Shrouded (5+) special rule until the start of the controlling player’s next turn.
+
+
+A model equipped with a Militia All Terrain Vehicle is equipped with a Heavy Stubber and gains the Relentless, Battle Hardened (1), Hammer of Wrath (1), Bulky (3) and Firing Protocols (2) special rules.</description>
+            </rule>
+          </rules>
+          <selectionEntryGroups>
+            <selectionEntryGroup name="1.1) Weapon (Laspistol/Autopistol)" id="4a5b-2e43-e642-8b34" collective="false" defaultSelectionEntryId="f52f-9556-369c-6cb5" hidden="false" import="true">
+              <constraints>
+                <constraint id="c08e-152a-880e-89bc" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="dbd6-0a31-d7f1-ecdf" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <entryLinks>
+                <entryLink name="Autopistol" id="a689-eb9f-304d-bda3" collective="false" hidden="false" import="true" targetId="6ae1-a373-ee8e-79e5" type="selectionEntry"/>
+                <entryLink name="Laspistol" id="77da-95ef-356d-d991" collective="false" hidden="false" import="true" targetId="654d-be88-b0a8-7ae5" type="selectionEntry"/>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup name="1.2) Any model may exchange their Heavy Stubber for:" id="73aa-10ca-f418-bd80" defaultSelectionEntryId="545c-b0bc-0a78-ae44" hidden="false">
+              <constraints>
+                <constraint id="d7e2-da15-1da9-bccf" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="90f9-e967-bd29-575a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <entryLinks>
+                <entryLink name="Heavy Stubber" id="545c-b0bc-0a78-ae44" hidden="false" import="true" targetId="f227-a61a-3215-932b" type="selectionEntry"/>
+                <entryLink name="Multi-Laser" id="9ba4-3a8c-820d-f663" hidden="false" import="true" targetId="003b-af4b-0094-f5c3" type="selectionEntry"/>
+                <entryLink name="Heavy Bolter" id="5e1b-2f9a-9e72-eb4c" hidden="false" import="true" targetId="07fd-c24a-9235-4206" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Missile Launcher w/Frag &amp; Krak Missiles" id="002a-2363-5703-18b3" hidden="false" import="true" targetId="536a-06f1-e49b-8c6b" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup name="1.3) Any Model may take:" id="cc43-a3da-bec3-6920" defaultSelectionEntryId="94fc-0740-168c-edd4" hidden="false">
+              <constraints>
+                <constraint id="d105-5d6d-3a1a-c1da" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                <constraint id="a064-3b4e-2d61-e433" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
+              <entryLinks>
+                <entryLink name="Flamer" id="4438-8d9d-7875-4c1b" hidden="false" import="true" targetId="9f41-82e2-90f6-973a" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Grenade Launcher" id="e43c-0ff0-9fba-359d" hidden="false" import="true" targetId="e0f3-3743-a9d0-f5f1" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Heavy Stubber" id="c58a-3c2f-5d10-c81a" hidden="false" import="true" targetId="f227-a61a-3215-932b" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Multi-Laser" id="f53c-dfdf-f54e-726b" hidden="false" import="true" targetId="003b-af4b-0094-f5c3" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Plasma Gun" id="a8a2-4e4d-9520-0a4d" hidden="false" import="true" targetId="f0d1-332b-c719-ede7" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Meltagun" id="3c64-c92d-3141-a7ed" hidden="false" import="true" targetId="4ebd-57e0-3560-e568" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+              <selectionEntries>
+                <selectionEntry name="None" id="94fc-0740-168c-edd4" hidden="false" import="true" type="upgrade"/>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="2) Squad Armour" id="a070-62dd-c47a-7b8a" collective="false" defaultSelectionEntryId="91eb-8107-6977-b74a" hidden="false" import="true">
+          <constraints>
+            <constraint id="5bba-6471-ddcc-59c7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="8942-519d-e561-5705" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Flak Armour" id="abfd-8b94-c40d-927e" collective="false" hidden="false" import="true" targetId="f02b-00e7-b68c-3be0" type="selectionEntry"/>
+            <entryLink name="Carapace Armour" id="aaed-d881-cb2d-c995" collective="false" hidden="false" import="true" targetId="9ba1-7b0c-23d0-2e6b" type="selectionEntry">
+              <modifiers>
+                <modifier field="d2ee-04cb-5f8a-2642" type="increment" value="5">
+                  <repeats>
+                    <repeat childId="model" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="f7ac-7f92-7bcb-7f43" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+              </modifiers>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="IM - Venator Scout Car Squadron" id="a63f-e8d9-1e41-1409" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="Vehicle:" id="3acd-a42e-6d1a-c551" hidden="false" primary="false" targetId="e2b6-b770-784c-9e95"/>
+        <categoryLink name="Vehicle Unit:" id="dc46-ab6b-3877-4ede" hidden="false" primary="false" targetId="23eb-0b9e-0857-e965"/>
+        <categoryLink name="SA or IM Unit" id="ef9c-b9ab-6672-2e69" hidden="false" primary="false" targetId="4aca-2849-7f41-0200"/>
+        <categoryLink name="Fast Sub-type" id="ed63-e32c-e56a-82a6" hidden="false" primary="false" targetId="0ea2-efb5-b7af-226e"/>
+        <categoryLink name="Third-line Unit Sub-type" id="bc55-1a71-6a0a-acba" hidden="false" primary="false" targetId="cdaa-645b-fda7-8556"/>
+      </categoryLinks>
+      <infoLinks>
+        <infoLink name="Move Through Cover" id="5e67-dedd-3571-45f6" hidden="false" targetId="2b6f-bfec-759e-1746" type="rule"/>
+        <infoLink name="Outflank" id="dffe-75d0-e1c7-3c5e" hidden="false" targetId="bfbf-e75c-49a2-0285" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry name="IM - Venator Scout Car" id="7e32-4666-70f9-e4fc" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="cae7-96bc-f653-463c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="c865-9471-d4d0-af98" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="3"/>
+          </constraints>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="50"/>
+          </costs>
+          <entryLinks>
+            <entryLink name="Smoke Launchers" id="20cc-a48b-276b-db22" hidden="false" import="true" targetId="0873-34dd-e52d-d33c" type="selectionEntry"/>
+          </entryLinks>
+          <profiles>
+            <profile name="Venator Scout Car" id="ab72-b90e-0eeb-fd3e" hidden="false" typeId="2fae-b053-3f78-e7b2" typeName="Vehicle">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="e555-4aed-dfcc-c0b4">Vehicle</characteristic>
+                <characteristic name="Move" typeId="3614-4a2d-bffb-90e4">16</characteristic>
+                <characteristic name="BS" typeId="51fb-b7d9-aa59-863d">3</characteristic>
+                <characteristic name="Front" typeId="0ef8-a648-01d0-08ee">10</characteristic>
+                <characteristic name="Side" typeId="f150-c0dc-c192-9cb3">10</characteristic>
+                <characteristic name="Rear" typeId="8d4e-2aea-fffc-d556">10</characteristic>
+                <characteristic name="HP" typeId="a76c-83b1-602f-9e62">3</characteristic>
+                <characteristic name="Transport Capacity" typeId="0c90-79e2-f768-e547">-</characteristic>
+                <characteristic name="Access Points" typeId="e217-1b1e-9494-3e3e">-</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntryGroups>
+            <selectionEntryGroup name="1) May take:" id="3b5e-fea2-da54-fba2" hidden="false">
+              <entryLinks>
+                <entryLink name="Searchlights" id="3b25-07b7-375a-f8b6" hidden="false" import="true" targetId="4ae3-79b4-6051-505e" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Hunter-Killer Missile" id="956b-a766-2f59-9118" hidden="false" import="true" targetId="1bf8-72f8-c331-6900" type="selectionEntry">
+                  <constraints>
+                    <constraint id="1295-71f0-fe29-7890" field="selections" scope="parent" shared="true" type="max" value="2"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup name="May exchange Turret Mounted Heavy Stubbers for:" id="c0e2-f96b-26a3-0b2c" defaultSelectionEntryId="5be5-0348-7d5e-0338" hidden="false">
+              <constraints>
+                <constraint id="77b2-fbc3-addf-a64d" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="5438-30aa-bd3a-d9dc" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <entryLinks>
+                <entryLink name="Heavy Stubber" id="5be5-0348-7d5e-0338" hidden="false" import="true" targetId="f227-a61a-3215-932b" type="selectionEntry">
+                  <modifiers>
+                    <modifier field="name" type="set" value="2x Heavy Stubbers"/>
+                  </modifiers>
+                </entryLink>
+                <entryLink name="Multi-Laser" id="e934-0328-e004-7e72" hidden="false" import="true" targetId="003b-af4b-0094-f5c3" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="name" type="set" value="2x Multi-Lasers"/>
+                  </modifiers>
+                </entryLink>
+                <entryLink name="Gravis Bolt Cannon" id="1636-aa25-d370-05e7" hidden="false" import="true" targetId="3b5f-52ab-6534-94a3" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Gravis Autocannon" id="04f4-be93-d93d-8de0" hidden="false" import="true" targetId="8a23-e57d-b4a8-14a9" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Gravis Lascannon" id="1037-f74b-79c3-853a" hidden="false" import="true" targetId="1fe0-7c96-5200-0e39" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="IM - Ridgerunner Scout Car Squadron" id="3ed4-a771-4e63-17cf" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="Vehicle:" id="fdc1-6727-1258-bfe8" hidden="false" primary="false" targetId="e2b6-b770-784c-9e95"/>
+        <categoryLink name="Vehicle Unit:" id="5af7-4c5f-dae0-4765" hidden="false" primary="false" targetId="23eb-0b9e-0857-e965"/>
+        <categoryLink name="SA or IM Unit" id="9f48-bba4-dd47-f9c0" hidden="false" primary="false" targetId="4aca-2849-7f41-0200"/>
+        <categoryLink name="Fast Sub-type" id="9097-0f30-e39a-7ab3" hidden="false" primary="false" targetId="0ea2-efb5-b7af-226e"/>
+        <categoryLink name="Third-line Unit Sub-type" id="ccf8-af27-ac2d-7819" hidden="false" primary="false" targetId="cdaa-645b-fda7-8556"/>
+      </categoryLinks>
+      <infoLinks>
+        <infoLink name="Move Through Cover" id="d11a-ee22-a4dc-abd6" hidden="false" targetId="2b6f-bfec-759e-1746" type="rule"/>
+        <infoLink name="Outflank" id="bd52-135a-9e0a-4959" hidden="false" targetId="bfbf-e75c-49a2-0285" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry name="IM - Ridgerunner Scout Car" id="c24e-3795-3359-9dcf" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="512f-c7ae-0f66-1a31" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="a376-64bd-909a-5a64" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="3"/>
+          </constraints>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="50"/>
+          </costs>
+          <entryLinks>
+            <entryLink name="Smoke Launchers" id="14d8-2ea5-e3d5-d889" hidden="false" import="true" targetId="0873-34dd-e52d-d33c" type="selectionEntry"/>
+            <entryLink name="Heavy Stubber" id="0f45-4d04-daca-18c9" hidden="false" import="true" targetId="f227-a61a-3215-932b" type="selectionEntry">
+              <modifiers>
+                <modifier field="name" type="set" value="2x Hull Front Mounted Heavy Stubbers"/>
+              </modifiers>
+            </entryLink>
+          </entryLinks>
+          <profiles>
+            <profile name="Ridgerunner Scout Car" id="7417-0712-4527-1939" hidden="false" typeId="2fae-b053-3f78-e7b2" typeName="Vehicle">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="e555-4aed-dfcc-c0b4">Vehicle</characteristic>
+                <characteristic name="Move" typeId="3614-4a2d-bffb-90e4">14</characteristic>
+                <characteristic name="BS" typeId="51fb-b7d9-aa59-863d">3</characteristic>
+                <characteristic name="Front" typeId="0ef8-a648-01d0-08ee">11</characteristic>
+                <characteristic name="Side" typeId="f150-c0dc-c192-9cb3">10</characteristic>
+                <characteristic name="Rear" typeId="8d4e-2aea-fffc-d556">10</characteristic>
+                <characteristic name="HP" typeId="a76c-83b1-602f-9e62">3</characteristic>
+                <characteristic name="Transport Capacity" typeId="0c90-79e2-f768-e547">-</characteristic>
+                <characteristic name="Access Points" typeId="e217-1b1e-9494-3e3e">-</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntryGroups>
+            <selectionEntryGroup name="1) May take:" id="f219-4a4e-25b2-e5dd" hidden="false">
+              <entryLinks>
+                <entryLink name="Searchlights" id="ce83-74f6-88c0-ad9f" hidden="false" import="true" targetId="4ae3-79b4-6051-505e" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Hunter-Killer Missile" id="a146-bc04-947c-5136" hidden="false" import="true" targetId="1bf8-72f8-c331-6900" type="selectionEntry">
+                  <constraints>
+                    <constraint id="6226-6633-3d71-6b95" field="selections" scope="parent" shared="true" type="max" value="2"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup name="May take additional Hull Front mounted weapon:" id="2923-c3f6-182d-a11f" defaultSelectionEntryId="bdda-c523-6248-fb99" hidden="false">
+              <constraints>
+                <constraint id="7f52-d63a-a855-a2c7" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="c9f7-a080-67a0-802c" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <entryLinks>
+                <entryLink name="Multi-Laser" id="96b6-de65-923c-04a9" hidden="false" import="true" targetId="003b-af4b-0094-f5c3" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="name" type="set" value="2x Multi-Lasers"/>
+                  </modifiers>
+                </entryLink>
+                <entryLink name="Heavy Flamer" id="d430-36ec-f79d-f3f1" hidden="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Havoc Launcher" id="7c5b-b1fc-58f4-00bd" hidden="false" import="true" targetId="bde9-5abf-ec3d-2273" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Mortar" id="8de8-a46d-982f-bef9" hidden="false" import="true" targetId="e91e-0073-4c8f-42b4" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Heavy Bolter" id="452b-bad7-ca1e-872e" hidden="false" import="true" targetId="07fd-c24a-9235-4206" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Missile Launcher w/Frag &amp; Krak Missiles" id="9fad-d14f-3e4d-5f59" hidden="false" import="true" targetId="536a-06f1-e49b-8c6b" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Autocannon" id="2de0-ed4a-5a10-0d22" hidden="false" import="true" targetId="56b3-de09-9fea-deb6" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Lascannon" id="12a7-41e5-7365-8172" hidden="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Multi-Melta" id="c91b-0d62-8145-5f6d" hidden="false" import="true" targetId="9332-3834-cf3a-56b4" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+              <selectionEntries>
+                <selectionEntry name="None" id="bdda-c523-6248-fb99" hidden="false" import="true" type="upgrade"/>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+        </selectionEntry>
+      </selectionEntries>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
