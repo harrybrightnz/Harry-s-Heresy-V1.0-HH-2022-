@@ -3180,6 +3180,29 @@
         </modifier>
       </modifiers>
     </entryLink>
+    <entryLink name="Nassir Amit" id="073d-bba5-fab1-f9b2" hidden="false" import="true" targetId="a951-085a-efad-9692" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ:" id="5f89-7bf1-ae43-08f4" hidden="false" primary="true" targetId="4f85-eb33-30c9-8f51"/>
+        <categoryLink name="Compulsory HQ:" id="31ad-ca8e-e477-6644" hidden="false" primary="false" targetId="f823-8c1d-6a87-26a1"/>
+        <categoryLink name="Unit:" id="0c55-4e4e-06cf-6311" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="true">
+          <conditions>
+            <condition childId="d0b6-712f-0b12-a308" childName="Loyalist" field="selections" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Azkaellon" id="86c3-719a-caff-dfad" hidden="false" import="true" targetId="d2c9-fadf-bb14-edba" type="selectionEntry">
+      <modifiers>
+        <modifier field="hidden" type="set" value="true">
+          <conditions>
+            <condition childId="d0b6-712f-0b12-a308" childName="Loyalist" field="selections" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
   </entryLinks>
   <selectionEntries>
     <selectionEntry name="Rite of War" id="2494-402e-655d-d47f" collective="false" hidden="false" import="false" type="upgrade">
@@ -6722,6 +6745,282 @@ One Sanguinary Guard in a Sanguinary Guard Squad selected as a Retinue Squad may
           </modifiers>
         </selectionEntryGroup>
       </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Nassir Amit" id="a951-085a-efad-9692" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="Legiones Astartes" id="d5f1-a67f-cdd9-c432" hidden="false" primary="false" targetId="11f2-472f-c1d1-9ae9"/>
+        <categoryLink name="Infantry Unit Type" id="8759-0fbe-e220-8bc1" hidden="false" primary="false" targetId="8b4f-bfe2-ce7b-f1b1"/>
+        <categoryLink name="Independent Character" id="a48c-1979-6ad3-b17f" hidden="false" primary="false" targetId="4f07-3d45-4f28-a0c6"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="f646-f727-694d-e7c7" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="200"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Frag Grenades" id="000d-cf68-b361-6d4d" hidden="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
+          <constraints>
+            <constraint id="ac93-f238-b884-6cb7" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="715c-b717-a119-58d8" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Krak Grenades" id="4a5b-9f4c-d64f-367f" hidden="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+          <constraints>
+            <constraint id="5481-1613-d7ed-2d46" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="a193-449a-2c56-02db" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Warlord" id="1911-947c-f872-9816" hidden="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <profiles>
+            <profile name="The Flesh Tearer" id="5b5e-a0f2-163f-108b" hidden="false" typeId="a0e6-a7b4-d55d-85b8" typeName="Warlord Trait">
+              <characteristics>
+                <characteristic name="Text" typeId="c68e-2cda-b67b-baca">If chosen as the army&apos;s Warlord, Nassir Amit automatically has The Flesh Tearer as his Warlord Trait and may not select any other Warlord Trait.
+
+
+In a Detachment with Nassir Amit as your Warlord, Nassir Amit and any unit he has joined may reroll all failed to Wound or Armour Penetration rolls on a turn in which they charge.
+
+
+In addition, an army with Nassir Amit as the warlord gains an additional reaction in the Opposing Player’s Movement phase as long as Nassir Amit has not been removed as a casualty.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </entryLink>
+        <entryLink name="Iron Halo" id="4adc-d86f-a167-bf30" hidden="false" import="true" targetId="b081-bf3c-f43d-4bd5" type="selectionEntry">
+          <constraints>
+            <constraint id="f586-32bb-ed11-d1c2" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="0553-4c80-0118-9ccf" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Bolt Pistol" id="2723-c23d-1d14-ce63" hidden="false" import="true" targetId="e5ae-6872-37aa-8600" type="selectionEntry">
+          <constraints>
+            <constraint id="699a-a7c0-cecc-39ac" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="6b4b-30c0-b3fc-eae2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Paragon Blade" id="4454-e350-ff50-97ec" hidden="false" import="true" targetId="2ab9-0e45-405e-056b" type="selectionEntry">
+          <constraints>
+            <constraint id="3d6a-3b3f-4e42-cef0" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="0c0e-ae44-f76c-98a1" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Retinue" id="5c66-21aa-f66d-2130" hidden="false" import="true" targetId="6307-ed53-0ac4-0212" type="selectionEntryGroup"/>
+      </entryLinks>
+      <selectionEntries>
+        <selectionEntry name="Nassir Amit" id="3682-d512-9d64-f139" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="930c-f718-a434-e15a" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="ad52-d761-22b8-62a2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Master of the Legion" id="073f-9f3c-3d35-a090" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <infoLinks>
+                <infoLink name="Inexorable" id="d634-a1cb-8820-7f93" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>
+              </infoLinks>
+            </entryLink>
+          </entryLinks>
+          <infoLinks>
+            <infoLink name="Relentless" id="7bce-54c1-5eb2-78a4" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
+            <infoLink name="Legiones Astartes (Blood Angels)" id="c08c-fb90-4885-a23c" hidden="false" targetId="b0d1-ccab-8708-500f" type="rule"/>
+            <infoLink name="Rage (X)" id="3d88-eeba-4ea1-7f3d" hidden="false" targetId="564d-3550-ae44-2f99" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Rage (2)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink name="Rampage (X)" id="560f-a39c-2e89-e2f2" hidden="false" targetId="3efb-2a2c-2d0b-92fc" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Rampage (2)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink name="Stubborn" id="e831-af34-a503-b185" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
+          </infoLinks>
+          <profiles>
+            <profile name="Nassir Amit" id="f015-26fd-fda6-fac1" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character, Unique)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">7</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">6</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="893e-2d76-8f04-44e5" type="set" value="15*">
+                  <conditions>
+                    <condition childId="567d-4386-3196-ca89" childName="Shamshir Jetbike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Flaying Knife" id="c98b-2585-067a-1d9d" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="5462-5e52-6f33-aab0" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="e1d6-c2fa-2e96-3dab" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <infoLinks>
+            <infoLink name="Breaching (X)" id="e1e5-c562-1ec8-d932" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Breaching (6+)"/>
+              </modifiers>
+            </infoLink>
+          </infoLinks>
+          <profiles>
+            <profile name="Flaying Knife" id="e553-271e-0fee-2b2a" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Breaching (6+), Versatile</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <rules>
+            <rule name="Versatile" id="f2f2-3a94-6672-8809" hidden="false">
+              <description>A weapon with this Special Rule grants a bonus attack to a model if they are armed with two close combat weapons, regardless of whether their second weapon has the Specialist Weapon
+Special Rule.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Azkaellon" id="d2c9-fadf-bb14-edba" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="Legiones Astartes" id="62b6-6fb5-cbe5-5d0c" hidden="false" primary="false" targetId="11f2-472f-c1d1-9ae9"/>
+        <categoryLink name="Infantry Unit Type" id="a4ea-9492-5156-1e9e" hidden="false" primary="false" targetId="8b4f-bfe2-ce7b-f1b1"/>
+        <categoryLink name="Independent Character" id="5673-2284-d1cd-87e1" hidden="false" primary="false" targetId="4f07-3d45-4f28-a0c6"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="7a58-a4e1-09b8-441c" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="225"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Frag Grenades" id="5367-1fc2-ec0d-af7b" hidden="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
+          <constraints>
+            <constraint id="8fd6-c384-e110-c178" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="a9c0-61bf-15cc-19cc" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Krak Grenades" id="796c-fe1f-995a-a752" hidden="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+          <constraints>
+            <constraint id="bfd8-5dad-00d5-bdd5" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="78b6-fb48-4ab0-5697" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Warlord" id="0aee-fbe5-329c-74bf" hidden="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <profiles>
+            <profile name="Encarmine Paladin" id="6c04-63bf-7e9e-6da4" hidden="false" typeId="a0e6-a7b4-d55d-85b8" typeName="Warlord Trait">
+              <characteristics>
+                <characteristic name="Text" typeId="c68e-2cda-b67b-baca">A Warlord with this Trait gains the Fear (1) special rule when the enemy army has the Traitor Allegiance.
+Whenever a Warlord with this Trait is on the winning side of a combat in which the Warlord was Engaged and that includes at least one enemy model with the Traitor Allegiance, he increases the value of his Fear special rule by one point at the end of the Assault phase in which the combat is won, to a maximum of Fear (4). For example, if a Warlord with this Trait and the Fear (1) special rule is locked in combat with an enemy unit with the Traitor Allegiance and wins the resulting combat, his Fear special rule would become Fear (2) at the end of that Assault phase. In addition, an army whose Warlord has this Trait may make an additional Reaction during the opposing player&apos;s Assault phase as long as the Warlord has not been removed as a casualty.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </entryLink>
+        <entryLink name="Iron Halo" id="840e-38cf-3298-089c" hidden="false" import="true" targetId="b081-bf3c-f43d-4bd5" type="selectionEntry">
+          <constraints>
+            <constraint id="1c3b-c352-9ee7-39c4" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="9b4c-a00c-21b4-51ed" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Retinue" id="6751-1e50-cdeb-3094" hidden="false" import="true" targetId="6307-ed53-0ac4-0212" type="selectionEntryGroup"/>
+        <entryLink name="Warhawk Jump Pack" id="52b6-5ac3-6dc2-1400" hidden="false" import="true" targetId="a298-8584-70ed-18ce" type="selectionEntry"/>
+        <entryLink name="Bolt Pistol" id="702a-6ca1-37cb-87a4" hidden="false" import="true" targetId="e5ae-6872-37aa-8600" type="selectionEntry">
+          <constraints>
+            <constraint id="fb02-5f27-33bc-e229" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="77a7-b97f-495e-934a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <selectionEntries>
+        <selectionEntry name="Azkaellon" id="ac6e-78ad-0525-feab" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="962a-d072-f049-8a8f" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="1c09-7f69-903a-32eb" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Master of the Legion" id="6ef0-278f-1eba-459e" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <infoLinks>
+                <infoLink name="Inexorable" id="c572-4510-9871-3375" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>
+              </infoLinks>
+            </entryLink>
+          </entryLinks>
+          <infoLinks>
+            <infoLink name="Relentless" id="a23b-666c-d015-5ec9" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
+            <infoLink name="Legiones Astartes (Blood Angels)" id="0db3-67fc-9639-b28a" hidden="false" targetId="b0d1-ccab-8708-500f" type="rule"/>
+            <infoLink name="Fearless" id="b03c-f270-e47e-1a44" hidden="false" targetId="b48c-d7e1-2a83-2f5b" type="rule"/>
+            <infoLink name="Furious Charge (X)" id="3a55-a81c-54d5-9f89" hidden="false" targetId="2821-9269-862f-0554" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Furious Charge (1)"/>
+              </modifiers>
+            </infoLink>
+          </infoLinks>
+          <profiles>
+            <profile name="Azkaellon" id="96fe-ce14-591e-e74b" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character, Unique)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">7</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">6</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="893e-2d76-8f04-44e5" type="set" value="15*">
+                  <conditions>
+                    <condition childId="567d-4386-3196-ca89" childName="Shamshir Jetbike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+          <rules>
+            <rule name="Herald of the Primarch" id="fe47-ebc4-7fed-d3b1" hidden="false">
+              <description>A model with this Special Rule must always issue or accept challenges whenever possible. When fighting in a challenge Azkaellon increases his Weapon Skill by 1 and his melee attacks gain the Brutal (2) Special Rule.</description>
+            </rule>
+            <rule name="Artisan of War" id="c73f-461b-1d18-a1ce" hidden="false">
+              <description>When a model with this Special Rule fights in the Assault phase, it may re-roll all to Hit rolls of 1.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry name="Encarmine Broadsword" id="0b34-1b05-7b2b-d99b" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="3d0a-3920-b1b5-e286" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="7202-ea7d-ff88-f5db" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <infoLinks>
+            <infoLink name="Two-handed" id="cc94-6b22-ea7b-93bb" hidden="false" targetId="4c23-e863-a569-7617" type="rule"/>
+            <infoLink name="Duellist’s Edge (X)" id="67fb-0281-21bf-deb7" hidden="false" targetId="7bf3-86ce-04c2-e6ba" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Duellist&apos;s Edge (1)"/>
+              </modifiers>
+            </infoLink>
+          </infoLinks>
+          <profiles>
+            <profile name="Encarmine Broadsword" id="c82f-3bab-fa9c-1903" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+2</characteristic>
+                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Two-handed, Duellist&apos;s Edge (1)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>

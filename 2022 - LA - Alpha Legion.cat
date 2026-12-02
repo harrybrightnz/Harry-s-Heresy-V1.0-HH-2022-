@@ -5525,6 +5525,13 @@
         </modifier>
       </modifiers>
     </entryLink>
+    <entryLink name="Omegon" id="a1d3-b827-9753-508b" hidden="false" import="true" targetId="8128-7b17-f135-f159" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Primarch:" id="aae7-1204-4fed-b91d" hidden="false" primary="true" targetId="e031-3c2-e3f8-d40a"/>
+        <categoryLink name="Primarch Unit Type" id="afc3-28f7-5539-f0f1" hidden="false" primary="false" targetId="ad5f-31db-8bc7-5c46"/>
+        <categoryLink name="Unit:" id="cb0b-fecc-f0db-a89f" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
+      </categoryLinks>
+    </entryLink>
   </entryLinks>
   <selectionEntries>
     <selectionEntry name="The Rewards of Treachery" id="3a38-5dc9-c9b3-4643" collective="false" hidden="false" import="false" type="upgrade">
@@ -7413,6 +7420,228 @@ A weapon with this special rule may not be used to make Shooting Attacks as part
         </infoLink>
         <infoLink name="Banestrike Shotgun" id="adf8-3304-14c8-1808" targetId="18ca-5c09-5fe5-a246" type="profile"/>
       </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="Omegon" id="8128-7b17-f135-f159" collective="false" hidden="false" import="true" page="336" publicationId="09c5-eeae-f398-b653" type="model">
+      <categoryLinks>
+        <categoryLink name="Legiones Astartes" id="484f-a29d-0872-329f" hidden="false" primary="false" targetId="11f2-472f-c1d1-9ae9"/>
+        <categoryLink name="LoW &amp; Primarchs (25% Limit)" id="f6cb-3863-3ac7-14e6" hidden="false" primary="false" targetId="2eaf-32d6-9d1d-d906"/>
+        <categoryLink name="Skirmish Sub-type" id="55ed-b1d7-772d-f9de" hidden="false" primary="false" targetId="59a4-7b61-600a-c457"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="b238-bbb2-3750-8204" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="450"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Master of the Legion" id="7032-0874-adaa-7a4d" collective="false" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+          <constraints>
+            <constraint id="d438-94f4-c0ea-c4e1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="c043-579b-49bc-1690" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Frag Grenades" id="d4dd-3cd2-7c6f-758d" collective="false" hidden="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
+          <constraints>
+            <constraint id="4705-baab-3dec-8ffb" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="8b0e-4a10-8b52-0a05" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Venom Spheres" id="e0a4-46bc-5812-f6a6" collective="false" hidden="false" import="true" targetId="82f5-cca1-51a0-31dd" type="selectionEntry">
+          <constraints>
+            <constraint id="4f23-f85e-c9c1-347c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="3"/>
+            <constraint id="ba40-9a95-bd06-66fc" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="3"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Warlord" id="2142-d63c-eb90-02f7" collective="false" hidden="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <constraints>
+            <constraint id="dd1a-7753-f7d6-83f1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="c1dd-5091-54e8-90f7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Marksman’s Tutelage" id="481a-b359-0eaa-e40e" hidden="false" typeId="a0e6-a7b4-d55d-85b8" typeName="Warlord Trait">
+              <characteristics>
+                <characteristic name="Text" typeId="c68e-2cda-b67b-baca">Whenever Omegon, or any member of a unit he has joined, makes any attacks as part of a Shooting Attack, the range of any Weapons is not restricted or affected by the Night Fighting rules, Shroud Bombs, or any other Special Rule. In addition, no model may make Shrouded rolls to negate Wounds inflicted by Omegon’s Shooting attacks.
+
+
+In addition, an army with Alpharius as its Warlord may declare a single Phase at the start of any turn in which Alpharius&apos; controlling player is the Reactive player, gaining an additional Reaction in the chosen Phase as long as Alpharius has not been removed as casualty.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </entryLink>
+        <entryLink name="Meltabombs" id="23ae-cee2-ed83-7e5d" hidden="false" import="true" targetId="b9dd-3b21-f3f8-78e3" type="selectionEntry">
+          <constraints>
+            <constraint id="da36-4696-38f7-f79b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="39ef-a1b2-bcae-dc11" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Krak Grenades" id="f96b-1890-da31-63ad" hidden="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+          <constraints>
+            <constraint id="fefb-f673-26e2-44fa" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="9f57-5c29-eaaf-e3d8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Shroud Bombs" id="3242-c5a7-df8d-dd17" hidden="false" import="true" targetId="5d4d-36b7-6bf5-fc92" type="selectionEntry">
+          <constraints>
+            <constraint id="5ede-ce7b-c359-2781" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="414b-3154-81a5-1c85" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Adamantium Will (X+)" id="290b-cf16-425b-aa8e" hidden="false" targetId="4380-44a5-f01a-d964" type="rule">
+          <modifiers>
+            <modifier field="name" type="set" value="Adamantium Will (3+)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Legiones Astartes (Alpha Legion)" id="97bb-d0f2-28b5-5e53" hidden="false" targetId="2a9e-be1f-d6c1-0ec4" type="rule"/>
+        <infoLink name="Pathfinder" id="0a89-79c0-41ad-509e" hidden="false" targetId="ec97-7aa8-49f5-b298" type="rule"/>
+        <infoLink name="Move Through Cover" id="ec5d-cf96-137d-1e4a" hidden="false" targetId="2b6f-bfec-759e-1746" type="rule"/>
+        <infoLink name="Shrouded (X)" id="1d6a-f700-e252-a818" hidden="false" targetId="10c3-fdb0-089f-ca65" type="rule">
+          <modifiers>
+            <modifier field="name" type="set" value="Shrouded (5+)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Deep Strike" id="c785-37d0-429b-4fb8" hidden="false" targetId="f1e1-986f-c783-ca9e" type="rule"/>
+        <infoLink name="Scout" id="8541-0114-0581-5ddb" hidden="false" targetId="aacf-9a7e-982d-b793" type="rule"/>
+        <infoLink name="Infiltrate" id="381c-60c0-b5b7-1481" hidden="false" targetId="0e32-5b92-a95a-8464" type="rule"/>
+      </infoLinks>
+      <rules>
+        <rule name="Walker in Shadow" id="51d2-1ea8-abf4-a0b0" hidden="false">
+          <description>This Special Rule grants Omegon the Deep Strike, Scout, and Infiltrate Special Rules. These Special Rules may be conferred to a single unit which must join Omegon via the chosen deployment method. On the turn in which a unit which uses this Special Rule enters the battle, they also gain the Shrouded (4+) Special Rule for the duration of the turn.</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="The Hydra&apos;s Spite" id="6738-3217-1dab-b3c4" collective="false" hidden="false" import="true" page="337" publicationId="09c5-eeae-f398-b653" type="upgrade">
+          <constraints>
+            <constraint id="e001-3bce-1951-b22d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="fc07-bed6-5b65-c449" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Rending (X)" id="0976-5e9c-4586-186b" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Rending (4+)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink name="Master-crafted" id="7ed5-fa8b-252c-3e58" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule"/>
+          </infoLinks>
+          <profiles>
+            <profile name="The Hydra&apos;s Spite" id="e2dd-f1b2-342b-cbe3" hidden="false" page="337" publicationId="09c5-eeae-f398-b653" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">18&quot;</characteristic>
+                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>
+                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 2, Rending (4+), Master-crafted</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="The Pale Sword" id="ee89-e14a-329a-d2d7" collective="false" hidden="false" import="true" page="337" publicationId="09c5-eeae-f398-b653" type="upgrade">
+          <constraints>
+            <constraint id="a453-8aab-f4f6-4a9d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="c9e4-f094-849c-cb93" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Instant Death" id="9a55-cae3-af0c-d25a" hidden="false" targetId="9e96-fff1-b916-d9a3" type="rule"/>
+            <infoLink name="Duellist’s Edge (X)" id="3be1-7bcc-f3d2-dd1e" hidden="false" targetId="7bf3-86ce-04c2-e6ba" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Duellist&apos;s Edge (1)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink name="Fleshbane" id="1973-7d90-7512-91ea" hidden="false" targetId="40cd-9505-253c-e76f" type="rule"/>
+          </infoLinks>
+          <profiles>
+            <profile name="The Pale Sword" id="9897-f6c7-ee44-fe6d" hidden="false" page="337" publicationId="09c5-eeae-f398-b653" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Fleshbane, Instant Death, Duellist&apos;s Edge (1)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="The Basilisk’s Raiment" id="6e72-c98c-3093-6364" collective="false" hidden="false" import="true" page="337" publicationId="09c5-eeae-f398-b653" type="upgrade">
+          <constraints>
+            <constraint id="0ca3-aa02-913c-992f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="8d57-1c8c-3277-6f81" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="The Basilisk’s Raiment" id="04ad-409f-66f9-cc36" hidden="false" page="337" publicationId="09c5-eeae-f398-b653" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+              <characteristics>
+                <characteristic name="Description" typeId="347e-ee4a-764f-6be3">The Basilisk’s Raiment provides Omegon with a 2+ Armour Save and a 4+ Invulnerable Save. In addition, whenever Omegon makes a Cover Save, add +1 to the roll.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Omegon" id="f486-cad1-4de0-6010" hidden="false" import="true" type="model">
+          <categoryLinks>
+            <categoryLink name="Independent Character" id="1291-1aee-2d28-eb3f" primary="false" targetId="4f07-3d45-4f28-a0c6"/>
+            <categoryLink name="Primarch Unit Type" id="8fce-3b55-8672-9094" primary="false" targetId="ad5f-31db-8bc7-5c46"/>
+            <categoryLink name="Unique Sub-type" id="45c2-d00c-6499-4b91" primary="false" targetId="aa94-5c65-d1f1-46a4"/>
+          </categoryLinks>
+          <constraints>
+            <constraint id="397d-4aaa-dc1e-bd22" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="815c-bbc2-83a3-f406" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Omegon" id="0b33-c9e6-8b73-26bd" hidden="false" page="336" publicationId="09c5-eeae-f398-b653" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Primarch (Skirmish, Unique)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8&quot;</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">7</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">7</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">6</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">6</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">6</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">6</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">6</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="The Whispering Death" id="9c9d-8359-8c2d-402a" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="6eca-9c33-70f4-18c5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="cb0d-379e-9ec1-e727" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <infoLinks>
+            <infoLink name="Sniper" id="3acc-95eb-43b2-40db" hidden="false" targetId="9cd8-e726-5dbe-b106" type="rule"/>
+            <infoLink name="Pinning" id="db01-ca56-a976-aa92" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule"/>
+            <infoLink name="Sunder" id="36da-845c-d8b3-f2bd" hidden="false" targetId="20e2-75cf-bc16-cd8f" type="rule"/>
+            <infoLink name="Shell Shock (X)" id="011a-4f4f-d7c0-00cd" hidden="false" targetId="46b7-63a1-941c-96a5" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Shell Shock (2)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink name="Brutal (X)" id="c1c6-e264-aeee-d7c9" hidden="false" targetId="5079-1fec-d32b-8b84" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Brutal (2)"/>
+              </modifiers>
+            </infoLink>
+          </infoLinks>
+          <profiles>
+            <profile name="The Whispering Death" id="cba6-330a-8983-4e09" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">72&quot;</characteristic>
+                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
+                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 3, Sniper, Sunder, Pinning, Shellshock (2), Brutal (2)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>

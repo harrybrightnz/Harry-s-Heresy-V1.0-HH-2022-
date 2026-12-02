@@ -3502,6 +3502,34 @@
         </modifier>
       </modifiers>
     </entryLink>
+    <entryLink name="Sor Talgron" id="35e5-532c-0275-739f" hidden="false" import="true" targetId="b7c2-c085-c3a7-673a" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ:" id="d4aa-6fa3-cad5-f41a" hidden="false" primary="true" targetId="4f85-eb33-30c9-8f51"/>
+        <categoryLink name="Compulsory HQ:" id="51cb-b9b3-45f0-2ecd" hidden="false" primary="false" targetId="f823-8c1d-6a87-26a1"/>
+        <categoryLink name="Unit:" id="0d47-63a5-d9ed-2f43" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="true">
+          <conditions>
+            <condition childId="f9c0-0c5a-3e24-58c7" childName="Traitor" field="selections" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Hol Beloth" id="867b-9bea-5dcb-456d" hidden="false" import="true" targetId="f908-1f95-4973-2c72" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ:" id="387e-da7e-1c3a-d565" hidden="false" primary="true" targetId="4f85-eb33-30c9-8f51"/>
+        <categoryLink name="Compulsory HQ:" id="b0ae-e569-677b-cd54" hidden="false" primary="false" targetId="f823-8c1d-6a87-26a1"/>
+        <categoryLink name="Unit:" id="fe02-a087-cb45-7556" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="true">
+          <conditions>
+            <condition childId="f9c0-0c5a-3e24-58c7" childName="Traitor" field="selections" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
   </entryLinks>
   <selectionEntries>
     <selectionEntry name="Rite of War" id="2494-402e-655d-d47f" collective="false" hidden="false" import="false" type="upgrade">
@@ -7721,6 +7749,267 @@ Finally, when a model with this wargear is removed as a casualty, roll a dice an
           </characteristics>
         </profile>
       </profiles>
+    </selectionEntry>
+    <selectionEntry name="Hol Beloth" id="f908-1f95-4973-2c72" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="Legiones Astartes" id="7d26-ccaf-8ec1-8073" hidden="false" primary="false" targetId="11f2-472f-c1d1-9ae9"/>
+        <categoryLink name="Infantry Unit Type" id="6083-e5f3-dccb-88fe" hidden="false" primary="false" targetId="8b4f-bfe2-ce7b-f1b1"/>
+        <categoryLink name="Independent Character" id="b4a8-e972-3f3d-7402" hidden="false" primary="false" targetId="4f07-3d45-4f28-a0c6"/>
+        <categoryLink name="Corrupted Sub-type" id="752e-eda2-215d-c239" hidden="false" primary="false" targetId="9055-7410-8ffd-b8e7"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="b386-d9d3-176c-8ae4" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="215"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Frag Grenades" id="b948-ac30-95ad-3f34" hidden="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
+          <constraints>
+            <constraint id="26a0-ecb6-538f-a982" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="5aae-8980-5ed4-e619" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Krak Grenades" id="edd4-94ab-f2d6-615a" hidden="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+          <constraints>
+            <constraint id="5b37-a4c7-5754-1207" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="3e4b-c29a-85fc-2f84" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Warlord" id="228a-3e2e-bcb3-e6a1" hidden="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <profiles>
+            <profile name="Exhortation of Battle" id="0478-efea-841e-2444" hidden="false" typeId="a0e6-a7b4-d55d-85b8" typeName="Warlord Trait">
+              <characteristics>
+                <characteristic name="Text" typeId="c68e-2cda-b67b-baca">If chosen as the army&apos;s Warlord, Hol Beloth automatically has Exhortation of Battle as his Warlord Trait and may not select any other Warlord Trait.
+
+
+Once per game, at the start of any of the Controlling Player’s Assault Phases, you may declare you will activate Hol Beloth’s Exhortations. Until the end of the turn, Hol Beloth and any unit he has joined gain +1 to their Weapon Skill Characteristic.
+
+
+In addition, an army with Hol Beloth as its Warlord may make an additional Reaction during their opponent’s Assault phase as long as Hol Beloth has not been removed as a casualty</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </entryLink>
+        <entryLink name="Iron Halo" id="1407-27b5-5775-3582" hidden="false" import="true" targetId="b081-bf3c-f43d-4bd5" type="selectionEntry">
+          <constraints>
+            <constraint id="2532-705d-fff2-b9a4" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="dc4e-ec04-6f06-1485" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Warpfire Pistol" id="3b3d-359f-a7f7-e20f" hidden="false" import="true" targetId="a94d-1f53-2902-0237" type="selectionEntry">
+          <constraints>
+            <constraint id="1d70-e3f3-d938-a0c0" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="3dde-1db9-8f0f-8279" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Tainted Blade" id="b37b-e98c-45a7-42c5" hidden="false" import="true" targetId="e4fb-34d5-6565-b8c6" type="selectionEntry">
+          <constraints>
+            <constraint id="fc3b-e8a5-aec0-707c" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="64c0-bf93-40a5-c142" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Power Fist" id="e363-55d4-e282-438d" hidden="false" import="true" targetId="768d-b89b-7328-d749" type="selectionEntry">
+          <constraints>
+            <constraint id="7c1d-f88a-46ad-2ae5" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="b96a-ef87-79e3-c6f5" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <infoLinks>
+            <infoLink name="Master-crafted" id="2529-de6f-7f66-e3b0" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule"/>
+          </infoLinks>
+          <modifiers>
+            <modifier field="name" type="set" value="Master-crafted Power Fist"/>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Retinue" id="48de-e66f-d24f-a86d" hidden="false" import="true" targetId="bda8-b52d-c914-4ac2" type="selectionEntryGroup"/>
+      </entryLinks>
+      <selectionEntries>
+        <selectionEntry name="Hol Beloth" id="f031-4764-5e67-b1f8" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="9ae1-4e8d-fb84-216b" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="7757-fbc4-1e77-c56e" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Master of the Legion" id="7244-47d2-3de7-fe4e" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <infoLinks>
+                <infoLink name="Inexorable" id="cf72-e2c1-2cf4-e65d" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>
+              </infoLinks>
+            </entryLink>
+          </entryLinks>
+          <infoLinks>
+            <infoLink name="Relentless" id="faf0-408c-7d42-4d92" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
+            <infoLink name="Legiones Astartes (Word Bearers)" id="be9f-c62f-ea67-3657" hidden="false" targetId="21ba-24fc-3fad-00fe" type="rule"/>
+          </infoLinks>
+          <profiles>
+            <profile name="Hol Beloth" id="d9e3-cc80-9ac2-071f" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Corrupted, Character, Unique)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">7</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">6</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="893e-2d76-8f04-44e5" type="set" value="15*">
+                  <conditions>
+                    <condition childId="567d-4386-3196-ca89" childName="Shamshir Jetbike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+          <rules>
+            <rule name="Hexapentic Ward" id="ea99-6f0c-ea74-778b" hidden="false">
+              <description>Hol Beloth may ignore the first wound suffered during the game as a result of any failed Save, even if that wound would normally inflict Instant Death.</description>
+            </rule>
+            <rule name="Goading to Slaughter" id="9c02-bc12-01d5-6287" hidden="false">
+              <description>So long as Hol Beloth is on the table and not Falling Back, then once per game his controlling player can declare the use of this ability at the beginning of their Assault phase. All models in the army with the Legiones Astartes (Word Bearers) Special Rule may choose to set their Weapon Skill as 5 for the duration of the Assault phase.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Sor Talgron" id="b7c2-c085-c3a7-673a" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="Legiones Astartes" id="930b-4c81-2070-7d4d" hidden="false" primary="false" targetId="11f2-472f-c1d1-9ae9"/>
+        <categoryLink name="Infantry Unit Type" id="2c05-e843-69b4-f6ec" hidden="false" primary="false" targetId="8b4f-bfe2-ce7b-f1b1"/>
+        <categoryLink name="Independent Character" id="5779-1aea-0f42-79df" hidden="false" primary="false" targetId="4f07-3d45-4f28-a0c6"/>
+        <categoryLink name="Corrupted Sub-type" id="2236-924f-c266-2ac3" hidden="false" primary="false" targetId="9055-7410-8ffd-b8e7"/>
+        <categoryLink name="Psyker:" id="4aaa-57c2-f9c9-047c" hidden="false" primary="false" targetId="6e0c-29ba-a445-8321"/>
+        <categoryLink name="Esoterist Daemons Restriction" id="be5e-0027-00ff-3463" hidden="false" primary="false" targetId="9af6-1288-bcaa-9e25"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="73ad-79a4-0a12-716e" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="175"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Frag Grenades" id="021b-7f19-3682-5d20" hidden="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
+          <constraints>
+            <constraint id="4d2e-ac85-4b41-a1a9" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="66d9-7948-cc2e-53ec" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Krak Grenades" id="40b6-730e-7f1d-674f" hidden="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+          <constraints>
+            <constraint id="571b-ec9b-b300-8070" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="ea4c-4cb7-ef75-ca04" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Warlord" id="ab72-ab1b-52f6-ac68" hidden="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <profiles>
+            <profile name="Enslaved by Darkness" id="5ae1-c83d-79bb-f477" hidden="false" typeId="a0e6-a7b4-d55d-85b8" typeName="Warlord Trait">
+              <characteristics>
+                <characteristic name="Text" typeId="c68e-2cda-b67b-baca">This Warlord Trait may only be selected by a model with the Traitor Allegiance and the Corrupted Unit Sub-type.
+A Warlord with this Trait modifies his Strength and Toughness by a value determined by the current Game Turn: +1 on Game Turns 1, 2 &amp; 3 , no modifier on turns 4 &amp; 5, and -1 on Game Turns 6+. When targeted by any weapon or special rule that targets the Daemon Unit Type, this Warlord is counted as though it had that Unit Type. In addition, an army whose Warlord has this Trait may make an additional Reaction during the opposing player’s Movement phase as long as the Warlord has not been removed as a casualty.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </entryLink>
+        <entryLink name="Iron Halo" id="5718-549a-4d43-9a2a" hidden="false" import="true" targetId="b081-bf3c-f43d-4bd5" type="selectionEntry">
+          <constraints>
+            <constraint id="0bc0-23de-c963-4408" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="c195-d69a-5070-418c" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Bolt Pistol" id="43f1-cb55-469b-9daa" hidden="false" import="true" targetId="e5ae-6872-37aa-8600" type="selectionEntry">
+          <constraints>
+            <constraint id="ff5e-b7b8-d6db-a32a" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="0225-e2b0-8b8f-e689" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Psychic Discipline: Diabolism" id="4ae9-deaa-d226-2565" hidden="false" import="true" targetId="7517-a238-aecb-60e9" type="selectionEntry">
+          <constraints>
+            <constraint id="67ed-5540-7063-3f4d" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="6eb8-3802-aa45-9522" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Psychic Discipline: Anathemata" id="37da-b2e9-cd79-f5dc" hidden="false" import="true" targetId="c6ec-edc0-034e-ed45" type="selectionEntry">
+          <constraints>
+            <constraint id="97ba-fc45-ab10-7d71" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="779f-a5e5-ded2-d72d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <selectionEntries>
+        <selectionEntry name="Sor Talgron" id="db78-a40c-be4e-659c" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="a4c1-2416-147f-e972" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="b08e-175d-bc1a-74d0" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Master of the Legion" id="4754-0b48-c42a-946a" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <infoLinks>
+                <infoLink name="Inexorable" id="6533-d153-adec-243f" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>
+              </infoLinks>
+            </entryLink>
+          </entryLinks>
+          <infoLinks>
+            <infoLink name="Relentless" id="dfe4-1f7a-fdbb-066c" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
+            <infoLink name="Legiones Astartes (Word Bearers)" id="07f4-e092-f6c3-8bd6" hidden="false" targetId="21ba-24fc-3fad-00fe" type="rule"/>
+          </infoLinks>
+          <profiles>
+            <profile name="Sor Talgron" id="1a1d-338f-36b2-2aee" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Corrupted, Psyker, Character, Unique)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">7</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">6</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="893e-2d76-8f04-44e5" type="set" value="15*">
+                  <conditions>
+                    <condition childId="567d-4386-3196-ca89" childName="Shamshir Jetbike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+          <rules>
+            <rule name="Fires of Faith" id="54ca-a033-402a-e5e5" hidden="false">
+              <description>Sor Talgron gains the Anathemata and Diabolism disciplines (see pages 106 and 309 of Liber Hereticus, respectively). In addition, Sor Talgron counts as an Esoterist and therefore allows any army with the Traitor allegiance that he is part of to select Ruinstorm Daemon units as described by the Esoterist entry on page 106 of Liber Hereticus.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry name="Tenebrum" id="9b22-af08-44f4-7090" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="c27d-126d-de85-4ed2" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="f1a4-23d9-cac5-1c70" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <infoLinks>
+            <infoLink name="Force" id="f5cd-f2a1-32b9-76dd" hidden="false" targetId="f39e-4c3b-38e0-0050" type="rule"/>
+            <infoLink name="Rending (X)" id="be0e-3427-33b8-4f2d" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Rending (5+)"/>
+              </modifiers>
+            </infoLink>
+          </infoLinks>
+          <profiles>
+            <profile name="Tenebrum" id="4180-9db4-e791-e6a3" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+2</characteristic>
+                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Rending (5+), Force</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>

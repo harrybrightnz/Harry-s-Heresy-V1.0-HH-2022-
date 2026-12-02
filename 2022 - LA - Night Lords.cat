@@ -3309,6 +3309,20 @@
         </modifier>
       </modifiers>
     </entryLink>
+    <entryLink name="Gendor Skraivok" id="d20d-c83f-8e4c-d761" hidden="false" import="true" targetId="91fe-5b11-750e-119d" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ:" id="fb71-518b-ba19-e4f5" hidden="false" primary="true" targetId="4f85-eb33-30c9-8f51"/>
+        <categoryLink name="Compulsory HQ:" id="1d2a-f07b-c5ce-bfe9" hidden="false" primary="false" targetId="f823-8c1d-6a87-26a1"/>
+        <categoryLink name="Unit:" id="a3e5-f05f-d215-c416" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="true">
+          <conditions>
+            <condition childId="f9c0-0c5a-3e24-58c7" childName="Traitor" field="selections" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
   </entryLinks>
   <selectionEntries>
     <selectionEntry name="Rite of War" id="2494-402e-655d-d47f" collective="false" hidden="false" import="false" type="upgrade">
@@ -5908,6 +5922,131 @@ Additionally, all models with the Infantry or Cavalry Unit Types in a unit that 
         <infoLink name="Two-handed" id="eb02-ec6c-4eb2-028f" hidden="false" targetId="4c23-e863-a569-7617" type="rule"/>
         <infoLink name="Chainglaive" id="fb36-db47-7034-0d1b" targetId="75df-3045-75ec-b516" type="profile"/>
       </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="Gendor Skraivok" id="91fe-5b11-750e-119d" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="Legiones Astartes" id="50b7-4447-d509-05a1" hidden="false" primary="false" targetId="11f2-472f-c1d1-9ae9"/>
+        <categoryLink name="Infantry Unit Type" id="c5e9-235b-d561-3b8d" hidden="false" primary="false" targetId="8b4f-bfe2-ce7b-f1b1"/>
+        <categoryLink name="Independent Character" id="1193-3bc8-bd2a-a49d" hidden="false" primary="false" targetId="4f07-3d45-4f28-a0c6"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="b3fa-1629-38a7-37f3" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="200"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Frag Grenades" id="3e97-5c75-8e56-d0d7" hidden="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
+          <constraints>
+            <constraint id="8ca3-4e47-2a36-b563" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="1fe3-08b8-db50-1e3d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Krak Grenades" id="2c1a-b722-624d-4ceb" hidden="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+          <constraints>
+            <constraint id="0856-ab6a-0d25-1985" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="09c5-c99b-f8c9-3a87" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Warlord" id="224a-94e3-06af-483b" hidden="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry"/>
+        <entryLink name="Iron Halo" id="5a02-b2fe-bf9c-f1bd" hidden="false" import="true" targetId="b081-bf3c-f43d-4bd5" type="selectionEntry">
+          <constraints>
+            <constraint id="c349-0391-48f3-8f74" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="0493-95ee-4582-fba3" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Bolt Pistol" id="af44-33c7-0dd9-c929" hidden="false" import="true" targetId="e5ae-6872-37aa-8600" type="selectionEntry">
+          <constraints>
+            <constraint id="d9b9-c21e-a788-2a58" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="b3dc-afd9-55e0-ffc1" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Trophies of Judgement" id="e425-e83e-00ab-4d09" hidden="false" import="true" targetId="bde7-7c77-5973-cd52" type="selectionEntry">
+          <constraints>
+            <constraint id="9fdf-3132-ab31-aa58" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="53de-1934-5237-3609" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Warlord Traits" id="7f74-4ce2-b9e0-5201" hidden="false" import="true" targetId="7923-f342-c07f-4967" type="selectionEntryGroup"/>
+        <entryLink name="Retinue" id="9eb2-b706-6453-8241" hidden="false" import="true" targetId="f728-26bf-3c99-1529" type="selectionEntryGroup"/>
+      </entryLinks>
+      <selectionEntries>
+        <selectionEntry name="Gendor Skraivok" id="4a21-bff9-df21-24e9" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="0642-aacd-d928-0c86" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="3d72-58eb-6391-12b3" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Master of the Legion" id="6fef-4536-c8e6-f7c6" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <infoLinks>
+                <infoLink name="Inexorable" id="c172-f6e3-4fe0-29be" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>
+              </infoLinks>
+            </entryLink>
+          </entryLinks>
+          <infoLinks>
+            <infoLink name="Relentless" id="4fbf-17a9-5ce7-b8ad" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
+            <infoLink name="Legiones Astartes (Night Lords)" id="0800-ff23-320f-979e" hidden="false" targetId="8280-d4ea-b131-4970" type="rule"/>
+          </infoLinks>
+          <profiles>
+            <profile name="Gendor Skraivok" id="8ae9-0b7c-3487-4af4" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character, Unique)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">7</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">6</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">6</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">9</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="893e-2d76-8f04-44e5" type="set" value="15*">
+                  <conditions>
+                    <condition childId="567d-4386-3196-ca89" childName="Shamshir Jetbike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+          <rules>
+            <rule name="Dirty Fighter" id="dbec-98af-5109-a444" hidden="false">
+              <description>When engaged in a Challenge with a model whose Weapon Skill is 5 or more, Gendor Skraivok gains the Murderous Strike (5+) special rule on all attacks made during that Challenge.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry name="The Daemon Sword" id="e803-6b46-9135-14e9" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="98cc-5c84-fcbb-dbd7" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="9ea5-449a-7ec5-c190" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <infoLinks>
+            <infoLink name="Master-crafted" id="37ed-2ab4-e084-7fac" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule"/>
+            <infoLink name="Duellist’s Edge (X)" id="b3e9-6b7e-2b9e-7d9d" hidden="false" targetId="7bf3-86ce-04c2-e6ba" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Duellist&apos;s Edge (1)"/>
+              </modifiers>
+            </infoLink>
+          </infoLinks>
+          <profiles>
+            <profile name="The Daemon Sword" id="4785-7df8-a100-ff96" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
+                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Master-crafted, Duellist&apos;s Edge (1), Spiteful Binding</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <rules>
+            <rule name="Spiteful Binding" id="511a-b325-f69e-3d02" hidden="false">
+              <description>At the end of any Player’s Assault phase, if Skraivok has attacked in Melee against an enemy model with a higher WS than his own, his controlling player must roll a D6. On the roll of a 6, Skraivok is immediately removed from play as a casualty. If he is removed in this way, the opposing player may not claim VP towards Slay the Warlord.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>

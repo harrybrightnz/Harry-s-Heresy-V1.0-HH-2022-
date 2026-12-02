@@ -7101,6 +7101,11 @@ This is a Damage Mitigation roll – any model may make only a single Damage Mit
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
               </costs>
             </entryLink>
+            <entryLink name="Sonic Blaster" id="02af-a1c9-9101-3a8b" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+              </costs>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -9336,6 +9341,11 @@ This is a Damage Mitigation roll – any model may make only a single Damage Mit
                   </costs>
                 </entryLink>
                 <entryLink name="Dragon&apos;s Breath Heavy Flamer" id="6e7e-665a-48e8-32a3" collective="false" hidden="false" import="true" targetId="1a5c-0c5f-d798-a067" type="selectionEntry"/>
+                <entryLink name="Sonic Blaster" id="7b07-f9cc-850a-ae83" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="2) Sponson Mounted Weapons:" id="fe9f-b75d-7913-d80b" collective="false" defaultSelectionEntryId="1fbe-5706-be0d-8d99" hidden="false" import="true">
@@ -9402,6 +9412,14 @@ This is a Damage Mitigation roll – any model may make only a single Damage Mit
                   </costs>
                   <modifiers>
                     <modifier field="name" type="set" value="2x Shrapnel Cannons"/>
+                  </modifiers>
+                </entryLink>
+                <entryLink name="Sonic Blaster" id="483c-2da5-955d-24b0" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="name" type="set" value="2x Sonic Blasters"/>
                   </modifiers>
                 </entryLink>
               </entryLinks>
@@ -9742,6 +9760,11 @@ This is a Damage Mitigation roll – any model may make only a single Damage Mit
                     <modifier field="name" type="set" value="Pintle Mounted Iliastus Assault Cannon"/>
                   </modifiers>
                 </entryLink>
+                <entryLink name="Sonic Blaster" id="9512-d9f6-ff83-9129" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
               <modifiers>
                 <modifier field="cdc8-5cd5-1622-5b19" type="set" value="0">
@@ -9795,6 +9818,11 @@ This is a Damage Mitigation roll – any model may make only a single Damage Mit
                   </costs>
                 </entryLink>
                 <entryLink name="Dragon&apos;s Breath Heavy Flamer" id="c943-3873-42c4-b00d" collective="false" hidden="false" import="true" targetId="1a5c-0c5f-d798-a067" type="selectionEntry"/>
+                <entryLink name="Sonic Blaster" id="fe11-3f74-36b9-c71a" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="2) Sponson Mounted Weapons:" id="3b1a-f2e5-5187-6004" collective="false" defaultSelectionEntryId="a46c-c7b7-fe9b-6caf" hidden="false" import="true">
@@ -9861,6 +9889,14 @@ This is a Damage Mitigation roll – any model may make only a single Damage Mit
                   </costs>
                   <modifiers>
                     <modifier field="name" type="set" value="2x Shrapnel Cannons"/>
+                  </modifiers>
+                </entryLink>
+                <entryLink name="Sonic Blaster" id="df68-f802-5176-6998" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="name" type="set" value="2x Sonic Blasters"/>
                   </modifiers>
                 </entryLink>
               </entryLinks>
@@ -10001,6 +10037,16 @@ This is a Damage Mitigation roll – any model may make only a single Damage Mit
             <constraint id="d87c-bed4-5265-05b3" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
             <constraint id="a152-92e4-cebf-5093" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
+          <entryLinks>
+            <entryLink name="Sonic Decimator" id="024c-6b18-1615-9ddf" hidden="false" import="true" targetId="2482-0415-509f-acc4" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+              </costs>
+              <modifiers>
+                <modifier field="name" type="set" value="Two Sponson Mounter Sonic Decimators"/>
+              </modifiers>
+            </entryLink>
+          </entryLinks>
           <selectionEntries>
             <selectionEntry name="Two Sponson Mounted Gravis Heavy Bolter Batteries:" id="4d2b-52f9-1638-8239" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
@@ -10227,6 +10273,11 @@ This is a Damage Mitigation roll – any model may make only a single Damage Mit
                   </costs>
                 </entryLink>
                 <entryLink name="Anvilus Autocannon Battery" id="bf48-29c5-e0d0-56d0" collective="false" hidden="false" import="true" targetId="7093-4576-dea1-90dc" type="selectionEntry"/>
+                <entryLink name="Sonic Decimator" id="b2fd-1993-92fa-22be" hidden="false" import="true" targetId="2482-0415-509f-acc4" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="2) Hull Weapon Choice:" id="f6c6-76a9-9a71-2971" collective="false" defaultSelectionEntryId="9cb4-7a6b-d7a3-8c16" hidden="false" import="true">
@@ -10238,6 +10289,19 @@ This is a Damage Mitigation roll – any model may make only a single Damage Mit
                 <entryLink name="Twin-linked Heavy Flamer" id="0056-bbd4-b8bb-d1a1" collective="false" hidden="false" import="true" targetId="18ea-34ad-326b-281b" type="selectionEntry"/>
                 <entryLink name="Twin-linked Heavy Bolter" id="9cb4-7a6b-d7a3-8c16" collective="false" hidden="false" import="true" targetId="d03c-9f7e-84fa-d6e8" type="selectionEntry"/>
                 <entryLink name="Twin-linked Heavy Dragon&apos;s Breath Flamer" id="c6aa-2c75-2a05-25f3" collective="false" hidden="false" import="true" targetId="8dbf-d9fa-6fbc-07af" type="selectionEntry"/>
+                <entryLink name="Twin-linked Iliastus Assault Cannon" id="ce30-04d5-8c15-c1ba" hidden="false" import="true" targetId="6575-5c45-c419-9b47" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Sonic Blaster" id="6045-ad8d-5041-a10a" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="name" type="set" value="Twin-linked Sonic Blaster"/>
+                  </modifiers>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="3) Missile Options:" id="e17b-1c8b-e853-3880" collective="false" defaultSelectionEntryId="cbc5-b9b9-3996-1669" hidden="false" import="true">
@@ -10618,6 +10682,11 @@ This is a Damage Mitigation roll – any model may make only a single Damage Mit
             <entryLink name="Iliastus Assault Cannon" id="1e8b-189d-b6f1-dfec" collective="false" hidden="false" import="true" targetId="10aa-3c70-2bbe-9509" type="selectionEntry">
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+              </costs>
+            </entryLink>
+            <entryLink name="Sonic Blaster" id="740a-733f-8ff6-eeaa" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
               </costs>
             </entryLink>
           </entryLinks>
@@ -11428,6 +11497,11 @@ This is a Damage Mitigation roll – any model may make only a single Damage Mit
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
                   </costs>
                 </entryLink>
+                <entryLink name="Sonic Pulveriser" id="f00a-472a-7e7e-4fa4" hidden="false" import="true" targetId="0688-28c2-7e2a-30e3" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="2) Weapon Option 2" id="21fb-114c-112f-8aa2" collective="false" defaultSelectionEntryId="d51b-8b7b-4a23-fa59" hidden="false" import="true">
@@ -11514,6 +11588,11 @@ This is a Damage Mitigation roll – any model may make only a single Damage Mit
                 <entryLink name="Warpfire Cannon" id="fae3-c1ab-7419-42b7" collective="false" hidden="false" import="true" targetId="2d54-6e68-4830-4ef3" type="selectionEntry">
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Sonic Pulveriser" id="9378-f879-b49c-b720" hidden="false" import="true" targetId="0688-28c2-7e2a-30e3" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -11950,6 +12029,11 @@ This is a Damage Mitigation roll – any model may make only a single Damage Mit
                     <modifier field="name" type="set" value="Hull (Front) Mounted Twin-linked Heavy Dragon&apos;s Breath Flamer"/>
                   </modifiers>
                 </entryLink>
+                <entryLink name="Sonic Blaster" id="5215-23eb-bf7b-54eb" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <modifiers>
+                    <modifier field="name" type="set" value="Twin-linked Sonic Blaster"/>
+                  </modifiers>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="4) May take any of the following:" id="be67-b0f6-da64-d628" collective="false" hidden="false" import="true">
@@ -12096,6 +12180,11 @@ This is a Damage Mitigation roll – any model may make only a single Damage Mit
                 <entryLink name="Iliastus Assault Cannon" id="dc92-bd60-7a68-6078" collective="false" hidden="false" import="true" targetId="10aa-3c70-2bbe-9509" type="selectionEntry">
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Sonic Blaster" id="988b-ddc6-dcca-8442" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -13741,6 +13830,11 @@ This is a Damage Mitigation roll – any model may make only a single Damage Mit
                       </conditions>
                     </modifier>
                   </modifiers>
+                </entryLink>
+                <entryLink name="Sonic Blaster" id="4e00-427a-fa9f-f34e" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
                 </entryLink>
               </entryLinks>
               <modifiers>
@@ -17309,6 +17403,11 @@ This is a Damage Mitigation roll – any model may make only a single Damage Mit
                       </conditions>
                     </modifier>
                   </modifiers>
+                </entryLink>
+                <entryLink name="Sonic Blaster" id="d008-5e1b-c90e-3d74" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
                 </entryLink>
               </entryLinks>
               <modifiers>
@@ -26358,6 +26457,11 @@ If one or more Wounds is discounted due to this special rule, and the unit that 
                     </modifier>
                   </modifiers>
                 </entryLink>
+                <entryLink name="Sonic Blaster" id="defd-8f68-3325-c99f" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
               <modifiers>
                 <modifier field="hidden" type="set" value="true">
@@ -26851,6 +26955,11 @@ If one or more Wounds is discounted due to this special rule, and the unit that 
                       </conditions>
                     </modifier>
                   </modifiers>
+                </entryLink>
+                <entryLink name="Sonic Blaster" id="72c0-0b3f-52cf-a17e" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
                 </entryLink>
               </entryLinks>
               <modifiers>
@@ -35356,6 +35465,14 @@ If one or more Wounds is discounted due to this special rule, and the unit that 
                     <modifier field="name" type="set" value="2x Shrapnel Cannons"/>
                   </modifiers>
                 </entryLink>
+                <entryLink name="Sonic Blaster" id="1a09-d3f1-068b-0f80" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="name" type="set" value="2x Sonic Blasters"/>
+                  </modifiers>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="3) Pintle-weaponry" id="eede-d691-d242-40c4" collective="false" hidden="false" import="true">
@@ -35451,6 +35568,11 @@ If one or more Wounds is discounted due to this special rule, and the unit that 
                 <entryLink name="Iliastus Assault Cannon" id="1567-9c73-f860-c518" collective="false" hidden="false" import="true" targetId="10aa-3c70-2bbe-9509" type="selectionEntry">
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Sonic Blaster" id="4876-e679-32b3-c0c5" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -35759,6 +35881,14 @@ If one or more Wounds is discounted due to this special rule, and the unit that 
                     <modifier field="name" type="set" value="2x Heavy Alchem Flamers"/>
                   </modifiers>
                 </entryLink>
+                <entryLink name="Sonic Blaster" id="675f-28e4-0b5b-dbc6" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="name" type="set" value="2x Sonic Blasters"/>
+                  </modifiers>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="2) Hull (Front) Mounted Weapon" id="b5e1-a654-0c74-97b4" collective="false" defaultSelectionEntryId="1efc-7e50-812e-e8b7" hidden="false" import="true">
@@ -35785,6 +35915,11 @@ If one or more Wounds is discounted due to this special rule, and the unit that 
                   </costs>
                 </entryLink>
                 <entryLink name="Dragon&apos;s Breath Heavy Flamer" id="fdc4-c037-4366-5a9a" collective="false" hidden="false" import="true" targetId="1a5c-0c5f-d798-a067" type="selectionEntry"/>
+                <entryLink name="Sonic Blaster" id="093f-bce0-e43f-2be4" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
@@ -35978,6 +36113,14 @@ If one or more Wounds is discounted due to this special rule, and the unit that 
                     <modifier field="name" type="set" value="2x Shrapnel Cannons"/>
                   </modifiers>
                 </entryLink>
+                <entryLink name="Sonic Blaster" id="801e-5dfd-9af4-8293" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="name" type="set" value="2x Sonic Blasters"/>
+                  </modifiers>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="4) May take:" id="9ac2-321d-6149-548d" collective="false" hidden="false" import="true">
@@ -36166,6 +36309,11 @@ If one or more Wounds is discounted due to this special rule, and the unit that 
                     <modifier field="name" type="set" value="Pintle Mounted Iliastus Assault Cannon"/>
                   </modifiers>
                 </entryLink>
+                <entryLink name="Sonic Blaster" id="3c12-03b6-cd19-3085" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
               <modifiers>
                 <modifier field="612d-f0f8-8435-e0af" type="set" value="1">
@@ -36219,6 +36367,11 @@ If one or more Wounds is discounted due to this special rule, and the unit that 
                   </costs>
                 </entryLink>
                 <entryLink name="Dragon&apos;s Breath Heavy Flamer" id="9052-8961-c651-dce7" collective="false" hidden="false" import="true" targetId="1a5c-0c5f-d798-a067" type="selectionEntry"/>
+                <entryLink name="Sonic Blaster" id="ab73-efe3-e236-3146" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
@@ -36468,6 +36621,14 @@ If one or more Wounds is discounted due to this special rule, and the unit that 
                     <modifier field="name" type="set" value="2x Shrapnel Cannons"/>
                   </modifiers>
                 </entryLink>
+                <entryLink name="Sonic Blaster" id="ae89-53b5-ed42-0f72" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="name" type="set" value="2x Sonic Blasters"/>
+                  </modifiers>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="1) Pintle Mounted Weapon" id="9417-c094-89fc-15b0" collective="false" defaultSelectionEntryId="05a6-0e63-8ef9-b113" hidden="false" import="true">
@@ -36494,6 +36655,11 @@ If one or more Wounds is discounted due to this special rule, and the unit that 
                   </costs>
                 </entryLink>
                 <entryLink name="Dragon&apos;s Breath Heavy Flamer" id="7ec0-2220-42a1-ad7c" collective="false" hidden="false" import="true" targetId="1a5c-0c5f-d798-a067" type="selectionEntry"/>
+                <entryLink name="Sonic Blaster" id="14c8-2696-b803-8cda" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
@@ -36753,6 +36919,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
             <entryLink name="Iliastus Assault Cannon" id="656d-3c7d-0aed-0ba9" collective="false" hidden="false" import="true" targetId="10aa-3c70-2bbe-9509" type="selectionEntry">
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+              </costs>
+            </entryLink>
+            <entryLink name="Sonic Blaster" id="8b42-c321-93aa-76b0" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
               </costs>
             </entryLink>
           </entryLinks>
@@ -37175,6 +37346,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                     <modifier field="name" type="set" value="Pintle Mounted Iliastus Assault Cannon"/>
                   </modifiers>
                 </entryLink>
+                <entryLink name="Sonic Blaster" id="c0e6-7e1c-d462-8543" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="Combi-Bolter" id="a62a-6c68-4180-7387" defaultSelectionEntryId="4639-bf4f-4b65-4ec5" hidden="false">
@@ -37413,6 +37589,14 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                     <modifier field="name" type="set" value="2x Dragon&apos;s Breath Heavy Flamers"/>
                   </modifiers>
                 </entryLink>
+                <entryLink name="Sonic Blaster" id="707a-e51f-0007-fb04" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="name" type="set" value="2x Sonic Blasters"/>
+                  </modifiers>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="2) Pintle mounted Weapon:" id="26d6-9cec-367e-3574" collective="false" hidden="false" import="true">
@@ -37500,6 +37684,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                 <entryLink name="Iliastus Assault Cannon" id="1c13-24c1-8a76-f714" collective="false" hidden="false" import="true" targetId="10aa-3c70-2bbe-9509" type="selectionEntry">
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Sonic Blaster" id="3999-f298-ba87-5bc7" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -38891,6 +39080,14 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                 </modifier>
               </modifiers>
             </entryLink>
+            <entryLink name="Sonic Blaster" id="c08e-0742-cb26-cc6d" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+              </costs>
+              <modifiers>
+                <modifier field="d2ee-04cb-5f8a-2642" type="increment" value="5"/>
+              </modifiers>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="2) Dedicated Transport:" id="f20c-0dc7-e4bd-d795" collective="false" hidden="false" import="true">
@@ -39560,6 +39757,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
                   </costs>
                 </entryLink>
+                <entryLink name="Sonic Blaster" id="8dca-9a19-392b-35e6" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="3) Pintle Mounted Weapon" id="e167-4993-a586-4f51" collective="false" hidden="false" import="true">
@@ -39925,6 +40127,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                   </costs>
                 </entryLink>
                 <entryLink name="Dragon&apos;s Breath Heavy Flamer" id="0345-160b-f523-152d" collective="false" hidden="false" import="true" targetId="1a5c-0c5f-d798-a067" type="selectionEntry"/>
+                <entryLink name="Sonic Blaster" id="76c4-95b0-c5a9-369b" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="3) Pistol Options" id="1d53-74dd-b1c1-1c7c" collective="false" defaultSelectionEntryId="e103-cab9-9570-72ba" hidden="false" import="true">
@@ -40333,6 +40540,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                   </costs>
                 </entryLink>
                 <entryLink name="Dragon&apos;s Breath Heavy Flamer" id="134e-aee9-fec1-7c5e" collective="false" hidden="false" import="true" targetId="1a5c-0c5f-d798-a067" type="selectionEntry"/>
+                <entryLink name="Sonic Blaster" id="bc96-d5c9-4c42-784a" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="3) Pistol Options" id="b11f-3568-5f5c-2f47" collective="false" defaultSelectionEntryId="6571-3e97-2a87-7cd5" hidden="false" import="true">
@@ -40552,6 +40764,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
               </entryLinks>
             </entryLink>
             <entryLink name="Gravis Bolt Cannon" id="b808-639b-af47-671d" hidden="false" import="true" targetId="3b5f-52ab-6534-94a3" type="selectionEntry"/>
+            <entryLink name="Sonic Pulveriser" id="02e6-f8d5-58a7-bf63" hidden="false" import="true" targetId="0688-28c2-7e2a-30e3" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </costs>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="2) Wing Weapon Options" id="5cc4-976e-f5c1-49d9" collective="false" defaultSelectionEntryId="96da-5850-ce9e-180d" hidden="false" import="true">
@@ -40996,6 +41213,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                   </costs>
                 </entryLink>
                 <entryLink name="Dragon&apos;s Breath Heavy Flamer" id="026a-1e86-0d22-ba16" hidden="false" import="true" targetId="1a5c-0c5f-d798-a067" type="selectionEntry"/>
+                <entryLink name="Sonic Blaster" id="9ba3-2101-ad90-4397" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="4) Hunter-Killer Missiles" id="07ba-e7d7-5bd8-c0a5" collective="false" hidden="false" import="true">
@@ -41072,6 +41294,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                 <entryLink name="Warpfire Cannon" id="0949-221e-3b94-716f" collective="false" hidden="false" import="true" targetId="2d54-6e68-4830-4ef3" type="selectionEntry">
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Sonic Blaster" id="6e95-8db6-6b41-d43b" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -41308,6 +41535,14 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                     <modifier field="name" type="set" value="2x Heavy Bolters"/>
                   </modifiers>
                 </entryLink>
+                <entryLink name="Sonic Blaster" id="c6b3-f565-526e-87b7" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="name" type="set" value="2x Sonic Blaster"/>
+                  </modifiers>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="2) Heavy Bolter Options" id="f59d-a754-55a6-a413" collective="false" defaultSelectionEntryId="5092-4226-8e27-28dc" hidden="false" import="true">
@@ -41337,6 +41572,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                   </costs>
                 </entryLink>
                 <entryLink name="Dragon&apos;s Breath Heavy Flamer" id="a19d-3e7e-9f3e-7a85" hidden="false" import="true" targetId="1a5c-0c5f-d798-a067" type="selectionEntry"/>
+                <entryLink name="Sonic Blaster" id="1984-1565-503c-a412" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="5) Hunter-Killer Missiles" id="37b0-947a-1514-c1fb" collective="false" hidden="false" import="true">
@@ -41650,6 +41890,14 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                     <modifier field="name" type="set" value="2x Shrapnel Cannons"/>
                   </modifiers>
                 </entryLink>
+                <entryLink name="Sonic Blaster" id="ef66-0594-99ce-b113" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="name" type="set" value="2x Sonic Blasters"/>
+                  </modifiers>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="2) Pintle Mounted Weapon:" id="ce97-a8a4-184f-74a1" collective="false" defaultSelectionEntryId="ee19-5e5d-30fd-8484" hidden="false" import="true">
@@ -41781,6 +42029,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                   <modifiers>
                     <modifier field="name" type="set" value="Pintle Mounted Iliastus Assault Cannon"/>
                   </modifiers>
+                </entryLink>
+                <entryLink name="Sonic Blaster" id="b309-88b6-1edc-a86c" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
@@ -42051,6 +42304,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
                   </costs>
                 </entryLink>
+                <entryLink name="Sonic Blaster" id="6b1d-cbc1-66b0-8ada" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="1) Sponson Mounted Weapons:" id="2b83-1bab-9c24-8b89" collective="false" defaultSelectionEntryId="5fc0-626d-cf47-0e3f" hidden="false" import="true">
@@ -42114,6 +42372,14 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                   </costs>
                   <modifiers>
                     <modifier field="name" type="set" value="2x Shrapnel Cannons"/>
+                  </modifiers>
+                </entryLink>
+                <entryLink name="Sonic Blaster" id="be40-0075-a2d5-4552" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="name" type="set" value="2x Sonic Blasters"/>
                   </modifiers>
                 </entryLink>
               </entryLinks>
@@ -42437,6 +42703,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
               </costs>
             </entryLink>
+            <entryLink name="Sonic Blaster" id="7f50-a3fc-9e14-e806" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+              </costs>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="1) Hull Weapon Options" id="ae7a-d184-328c-516a" collective="false" defaultSelectionEntryId="5f29-269b-8f8e-aeaf" hidden="false" import="true">
@@ -42458,6 +42729,14 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
             <entryLink name="Twin-linked Heavy Dragon&apos;s Breath Flamer" id="30ee-db7c-a970-092b" collective="false" hidden="false" import="true" targetId="8dbf-d9fa-6fbc-07af" type="selectionEntry">
               <modifiers>
                 <modifier field="name" type="set" value="Hull (Front) Mounted twin-linkedTwin-linked Heavy Dragon&apos;s Breath Flamer"/>
+              </modifiers>
+            </entryLink>
+            <entryLink name="Sonic Blaster" id="0964-c493-7827-d669" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+              </costs>
+              <modifiers>
+                <modifier field="name" type="set" value="Twin-linked Sonic Blaster"/>
               </modifiers>
             </entryLink>
           </entryLinks>
@@ -42794,6 +43073,14 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                 <modifier field="name" type="set" value="Hull (Front) Mounted twin-linked Heavy Dragon&apos;s Breath Flamer"/>
               </modifiers>
             </entryLink>
+            <entryLink name="Sonic Blaster" id="60fb-1f5b-93d7-ba16" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+              </costs>
+              <modifiers>
+                <modifier field="name" type="set" value="Twin-linked Sonic Blaster"/>
+              </modifiers>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="4) May take:" id="23d9-2170-f7fe-1369" collective="false" hidden="false" import="true">
@@ -43004,6 +43291,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
               </constraints>
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+              </costs>
+            </entryLink>
+            <entryLink name="Sonic Blaster" id="ad96-10c8-d0da-203b" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
               </costs>
             </entryLink>
           </entryLinks>
@@ -43242,6 +43534,14 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                 <modifier field="name" type="set" value="2x Sponson Mounted Volkite Culverins"/>
               </modifiers>
             </entryLink>
+            <entryLink name="Sonic Blaster" id="b006-a3de-1e2e-806d" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </costs>
+              <modifiers>
+                <modifier field="name" type="set" value="2x Sonic Blasters"/>
+              </modifiers>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="2) Sponson Mounted Weapons" id="a325-db65-8bf4-1c33" collective="false" defaultSelectionEntryId="b48f-f138-7023-031d" hidden="false" import="true">
@@ -43292,6 +43592,14 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
               </costs>
               <modifiers>
                 <modifier field="name" type="set" value="2x Sponson Mounted Volkite Culverins"/>
+              </modifiers>
+            </entryLink>
+            <entryLink name="Sonic Blaster" id="6bfd-3040-39e1-7d90" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </costs>
+              <modifiers>
+                <modifier field="name" type="set" value="2x Sonic Blasters"/>
               </modifiers>
             </entryLink>
           </entryLinks>
@@ -43609,6 +43917,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
               </constraints>
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+              </costs>
+            </entryLink>
+            <entryLink name="Sonic Blaster" id="a80d-e962-1e17-26c6" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
               </costs>
             </entryLink>
           </entryLinks>
@@ -44251,6 +44564,14 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
             <entryLink name="Twin-linked Heavy Flamer" id="bb49-c8b3-ac6d-66d4" collective="false" hidden="false" import="true" targetId="18ea-34ad-326b-281b" type="selectionEntry"/>
             <entryLink name="Twin-linked Heavy Bolter" id="9d6b-4a72-62ea-1317" collective="false" hidden="false" import="true" targetId="d03c-9f7e-84fa-d6e8" type="selectionEntry"/>
             <entryLink name="Twin-linked Heavy Dragon&apos;s Breath Flamer" id="2569-5380-0841-fe7d" collective="false" hidden="false" import="true" targetId="8dbf-d9fa-6fbc-07af" type="selectionEntry"/>
+            <entryLink name="Sonic Blaster" id="e0cb-7940-9706-cad4" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+              </costs>
+              <modifiers>
+                <modifier field="name" type="set" value="Twin-linked Sonic Blaster"/>
+              </modifiers>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="3) May take:" id="1aff-f646-45aa-9c37" collective="false" hidden="false" import="true">
@@ -44398,6 +44719,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
               </costs>
             </entryLink>
+            <entryLink name="Sonic Blaster" id="8cb0-8b98-13f8-ab4d" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+              </costs>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -44516,6 +44842,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
               </modifiers>
             </entryLink>
             <entryLink name="Gravis Heavy Bolter Battery" id="beaa-2d73-874a-0897" collective="false" hidden="false" import="true" targetId="a160-9267-67ac-4546" type="selectionEntry"/>
+            <entryLink name="Sonic Decimator" id="1992-7039-540b-0572" hidden="false" import="true" targetId="2482-0415-509f-acc4" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </costs>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="2) Quad Launcher Shell Options" id="1626-ca1e-12bf-300f" collective="false" hidden="true" import="true">
@@ -45838,6 +46169,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
                   </costs>
                 </entryLink>
+                <entryLink name="Sonic Pulveriser" id="3a73-5c96-349c-d55e" hidden="false" import="true" targetId="0688-28c2-7e2a-30e3" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="2) Weapon Option 2" id="d276-79d0-2989-80dd" collective="false" defaultSelectionEntryId="0f35-46b7-e7fb-9d8d" hidden="false" import="true">
@@ -45926,6 +46262,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                 <entryLink name="Alchem Cannon" id="e157-a5a6-4384-f3dd" collective="false" hidden="false" import="true" targetId="4f69-44d0-3b45-13e4" type="selectionEntry">
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Sonic Pulveriser" id="b45b-2d4f-e397-8540" hidden="false" import="true" targetId="0688-28c2-7e2a-30e3" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -47553,6 +47894,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                     <modifier field="name" type="set" value="Pintle Mounted Iliastus Assault Cannon"/>
                   </modifiers>
                 </entryLink>
+                <entryLink name="Sonic Blaster" id="c774-8e4e-cc58-121a" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
@@ -47691,6 +48037,7 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                 <entryLink name="Kratos Battlecannon" id="270d-03a1-1122-8540" collective="false" hidden="false" import="true" targetId="d19e-7f5a-06d3-8152" type="selectionEntry"/>
                 <entryLink name="Volkite Cardanelle" id="0f12-bf37-c1b1-c814" collective="false" hidden="false" import="true" targetId="10a8-d867-bb48-31bf" type="selectionEntry"/>
                 <entryLink name="Melta Blast-Gun" id="052a-c799-d9b7-55af" collective="false" hidden="false" import="true" targetId="b747-d051-0f75-6d4b" type="selectionEntry"/>
+                <entryLink name="Sonic Decimator" id="7055-b223-9ef7-60bf" hidden="false" import="true" targetId="2482-0415-509f-acc4" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="3) Hull (Front Right/Left) Mounted Weapons:" id="b649-e13d-a699-d0ad" collective="false" defaultSelectionEntryId="6573-a5df-ab3c-cddd" hidden="false" import="true">
@@ -47744,6 +48091,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                 <entryLink name="Dragon&apos;s Breath Heavy Flamer" id="7233-8ec0-4e8c-d462" collective="false" hidden="false" import="true" targetId="1a5c-0c5f-d798-a067" type="selectionEntry">
                   <modifiers>
                     <modifier field="name" type="set" value="Hull (Front, Right/Left) Mounted Heavy Dragon&apos;s Breath Flamers"/>
+                  </modifiers>
+                </entryLink>
+                <entryLink name="Sonic Blaster" id="3af7-40d5-8084-56db" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <modifiers>
+                    <modifier field="name" type="set" value="2x Sonic Blasters"/>
                   </modifiers>
                 </entryLink>
               </entryLinks>
@@ -47809,6 +48161,14 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                   </costs>
                   <modifiers>
                     <modifier field="name" type="set" value="2x Shrapnel Cannons"/>
+                  </modifiers>
+                </entryLink>
+                <entryLink name="Sonic Blaster" id="fb5c-e2be-ddff-d5e3" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="name" type="set" value="2x Sonic Blasters"/>
                   </modifiers>
                 </entryLink>
               </entryLinks>
@@ -47943,6 +48303,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                   <modifiers>
                     <modifier field="name" type="set" value="Pintle Mounted Iliastus Assault Cannon"/>
                   </modifiers>
+                </entryLink>
+                <entryLink name="Sonic Blaster" id="102f-5c38-541c-cfab" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
                 </entryLink>
               </entryLinks>
               <modifiers>
@@ -48890,6 +49255,11 @@ Additionally, at the end of any Phase in which a model with Gorgon Terminator ar
             <entryLink name="Heavy Alchem Flamer" id="3c0f-883a-0088-f61e" collective="false" hidden="false" import="true" targetId="2a3d-a4bb-5326-a16a" type="selectionEntry"/>
             <entryLink name="Dragon&apos;s Breath Heavy Flamer" id="5933-0e86-c10f-5f07" collective="false" hidden="false" import="true" targetId="1a5c-0c5f-d798-a067" type="selectionEntry"/>
             <entryLink name="Heavy Flamer" id="4dec-b767-c96b-fdbb" collective="false" hidden="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry"/>
+            <entryLink name="Sonic Blaster" id="f6f5-ee0e-3ced-c462" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+              </costs>
+            </entryLink>
           </entryLinks>
           <modifiers>
             <modifier field="929d-7e0e-c2ea-d4b6" type="increment" value="1">
@@ -50608,6 +50978,11 @@ Additionally, at the end of any Phase in which a model with Gorgon Terminator ar
             <entryLink name="Heavy Flamer" id="5b9c-6418-86b9-6006" collective="false" hidden="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+              </costs>
+            </entryLink>
+            <entryLink name="Sonic Blaster" id="c440-170b-cc06-ea0a" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
               </costs>
             </entryLink>
           </entryLinks>
@@ -52699,6 +53074,11 @@ Pinning, One Use</characteristic>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
                   </costs>
                 </entryLink>
+                <entryLink name="Sonic Blaster" id="b49f-e255-8064-ee5a" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="3) May take:" id="6d0a-5b19-c8b0-b435" collective="false" hidden="false" import="true">
@@ -52783,6 +53163,14 @@ Pinning, One Use</characteristic>
                   </costs>
                   <modifiers>
                     <modifier field="name" type="set" value="Hull (Front) Mounted twin-linked Lascannon"/>
+                  </modifiers>
+                </entryLink>
+                <entryLink name="Sonic Blaster" id="1c62-1088-9f32-2dc4" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="name" type="set" value="Twin-linked Sonic Blaster"/>
                   </modifiers>
                 </entryLink>
               </entryLinks>
@@ -53041,6 +53429,11 @@ Pinning, One Use</characteristic>
                 <entryLink name="Iliastus Assault Cannon" id="632d-8fb6-7886-e62b" collective="false" hidden="false" import="true" targetId="10aa-3c70-2bbe-9509" type="selectionEntry">
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                  </costs>
+                </entryLink>
+                <entryLink name="Sonic Blaster" id="2669-eb47-19db-e03c" hidden="false" import="true" targetId="8206-3407-ba10-6c6c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -61318,6 +61711,11 @@ Pinning, One Use</characteristic>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
               </costs>
             </entryLink>
+            <entryLink name="Sonic Pulveriser" id="a738-a6ff-4a47-9446" hidden="false" import="true" targetId="0688-28c2-7e2a-30e3" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </costs>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="2) Weapon Option 2" id="6ab5-36c7-ca64-eeeb" collective="false" defaultSelectionEntryId="6cdb-a5c9-3886-eeca" hidden="false" import="true">
@@ -61404,6 +61802,11 @@ Pinning, One Use</characteristic>
             <entryLink name="Warpfire Cannon" id="74e5-acb9-eb09-8c18" collective="false" hidden="false" import="true" targetId="2d54-6e68-4830-4ef3" type="selectionEntry">
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+              </costs>
+            </entryLink>
+            <entryLink name="Sonic Pulveriser" id="3fd8-5fc8-f14d-591b" hidden="false" import="true" targetId="0688-28c2-7e2a-30e3" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
               </costs>
             </entryLink>
           </entryLinks>
@@ -64128,6 +64531,11 @@ Invulnerable saves granted by a combat shield or boarding shield do not stack wi
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
               </costs>
             </entryLink>
+            <entryLink name="Sonic Pulveriser" id="d360-9cd4-9501-fc77" hidden="false" import="true" targetId="0688-28c2-7e2a-30e3" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </costs>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="2) Weapon Option 2" id="af8e-bdad-6a5b-a5fd" collective="false" defaultSelectionEntryId="5bee-009c-57ae-f21e" hidden="false" import="true">
@@ -64214,6 +64622,11 @@ Invulnerable saves granted by a combat shield or boarding shield do not stack wi
             <entryLink name="Warpfire Cannon" id="61cd-2874-b7c1-51a9" collective="false" hidden="false" import="true" targetId="2d54-6e68-4830-4ef3" type="selectionEntry">
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+              </costs>
+            </entryLink>
+            <entryLink name="Sonic Pulveriser" id="5b77-c633-cf32-6d0a" hidden="false" import="true" targetId="0688-28c2-7e2a-30e3" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
               </costs>
             </entryLink>
           </entryLinks>
@@ -72103,6 +72516,279 @@ In addition, Kaedes Nex can be included as part of a Blackshields Detachment (se
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Sonic Blaster" id="8206-3407-ba10-6c6c" hidden="false" import="true" type="upgrade">
+      <infoLinks>
+        <infoLink name="Gets Hot" id="b268-0afa-f2df-6346" hidden="false" targetId="679f-9d97-5ace-a652" type="rule"/>
+        <infoLink name="Pinning" id="a8f0-978e-a0d4-873d" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule"/>
+        <infoLink name="Shell Shock (X)" id="55fd-f1e2-0597-eb47" hidden="false" targetId="46b7-63a1-941c-96a5" type="rule">
+          <modifiers>
+            <modifier field="name" type="set" value="Shell Shock (1)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Deflagrate" id="ce93-a428-ab30-5eb4" hidden="false" targetId="60bc-f79a-67ae-be4f" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="3edc-a1b9-6dc6-b1ea" childName="III: Emperor&apos;s Children" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="86de-f3f9-3a2d-5a2e" childName="Marius Vairosean" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Sonic Blaster" id="9718-3ea4-c8b5-3b16" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">36&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 3, Gets Hot, Pinning, Shell Shock (1), Deflagrate</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Sonic Pulveriser" id="0688-28c2-7e2a-30e3" hidden="false" import="true" type="upgrade">
+      <infoLinks>
+        <infoLink name="Gets Hot" id="9d5a-d139-ca67-0e62" hidden="false" targetId="679f-9d97-5ace-a652" type="rule"/>
+        <infoLink name="Pinning" id="1bbe-7240-8b81-c296" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule"/>
+        <infoLink name="Shell Shock (X)" id="e74d-1f44-181f-b18b" hidden="false" targetId="46b7-63a1-941c-96a5" type="rule">
+          <modifiers>
+            <modifier field="name" type="set" value="Shell Shock (1)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Deflagrate" id="2607-9858-320d-9ecf" hidden="false" targetId="60bc-f79a-67ae-be4f" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="3edc-a1b9-6dc6-b1ea" childName="III: Emperor&apos;s Children" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="86de-f3f9-3a2d-5a2e" childName="Marius Vairosean" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Sonic Pulveriser" id="617f-3af0-2385-967a" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">36&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 5, Gets Hot, Pinning, Shell Shock (1), Deflagrate</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Sonic Decimator" id="2482-0415-509f-acc4" hidden="false" import="true" type="upgrade">
+      <infoLinks>
+        <infoLink name="Gets Hot" id="d15d-fc03-17ad-fc96" hidden="false" targetId="679f-9d97-5ace-a652" type="rule"/>
+        <infoLink name="Pinning" id="3118-8c84-132a-09dd" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule"/>
+        <infoLink name="Shell Shock (X)" id="56b6-e329-6125-3540" hidden="false" targetId="46b7-63a1-941c-96a5" type="rule">
+          <modifiers>
+            <modifier field="name" type="set" value="Shell Shock (1)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Deflagrate" id="c215-2515-1476-74f5" hidden="false" targetId="60bc-f79a-67ae-be4f" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="3edc-a1b9-6dc6-b1ea" childName="III: Emperor&apos;s Children" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="86de-f3f9-3a2d-5a2e" childName="Marius Vairosean" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Sonic Decimator" id="8bbb-4411-3581-9836" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">36&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 8, Gets Hot, Pinning, Shell Shock (1), Deflagrate</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Marius Vairosean" id="86de-f3f9-3a2d-5a2e" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="Legiones Astartes" id="292e-dfd1-29a7-f415" hidden="false" primary="false" targetId="11f2-472f-c1d1-9ae9"/>
+        <categoryLink name="Infantry Unit Type" id="be70-f35a-9f2f-44c6" hidden="false" primary="false" targetId="8b4f-bfe2-ce7b-f1b1"/>
+        <categoryLink name="Heavy Sub-type" id="7341-982a-e22a-067e" hidden="false" primary="false" targetId="9231-183c-b97b-63f9"/>
+        <categoryLink name="Independent Character" id="b075-4582-6a01-1048" hidden="false" primary="false" targetId="4f07-3d45-4f28-a0c6"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="391a-100c-b12c-289e" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="160"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Frag Grenades" id="77fc-24ec-fd7f-84e5" hidden="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
+          <constraints>
+            <constraint id="314e-8dd5-1fa4-f078" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="1734-a157-c5d6-7adc" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Krak Grenades" id="5c04-543e-91ca-9539" hidden="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+          <constraints>
+            <constraint id="6637-ce55-3b0e-3f8f" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="b5c8-3857-7ac0-7371" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Warlord" id="bb57-3ac1-e257-7439" hidden="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <profiles>
+            <profile name="Concert of the Damned" id="eb7b-271d-2e09-af0b" hidden="false" page="152" publicationId="09c5-eeae-f398-b653" typeId="a0e6-a7b4-d55d-85b8" typeName="Warlord Trait">
+              <characteristics>
+                <characteristic name="Text" typeId="c68e-2cda-b67b-baca">When making an attack with an Assault Weapon, Marius and any unit he has joined may increase the number of attacks made with that weapon by +1 (for example, a Shooting Attack with a Assault 5 weapon would be counted as Assault 6 instead).
+
+In addition, any Kakophoni Squad unit Marius is a part of gains the Line Sub-type.
+
+
+In addition, an army with Marius Vairosean as its Warlord may make one additional Reaction in the Shooting Phase Phase – but this additional Reaction must be made by Marius Vairosean and any unit he has joined.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </entryLink>
+        <entryLink name="Bolt Pistol" id="25bd-520e-2b6a-7381" hidden="false" import="true" targetId="e5ae-6872-37aa-8600" type="selectionEntry">
+          <constraints>
+            <constraint id="41a1-4ea0-719b-b5c5" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="de00-5ea7-8bd1-5fc6" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Iron Halo" id="7c21-8ce7-0b2c-8a6d" hidden="false" import="true" targetId="b081-bf3c-f43d-4bd5" type="selectionEntry">
+          <constraints>
+            <constraint id="61ef-2174-7bdb-9402" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="6624-8f01-30e6-beff" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Phoenix Rapier" id="4e06-4065-4379-67d6" hidden="false" import="true" targetId="868d-b957-c9ae-d3f2" type="selectionEntry">
+          <constraints>
+            <constraint id="8e1d-9ebc-c41d-0317" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="3fb1-b1a5-7346-9837" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Sonic Shriekers" id="8f07-80ac-35cc-65fc" hidden="false" import="true" targetId="3f61-86fe-eecf-aed7" type="selectionEntry">
+          <constraints>
+            <constraint id="99e3-61bd-6fc1-66ec" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="b267-f543-9a9d-0b5d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <modifiers>
+        <modifier field="category" type="remove" value="11f2-472f-c1d1-9ae9">
+          <conditions>
+            <condition childId="268b-74a8-395f-6f27" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="category" type="add" value="d684-5b63-caa7-adc4">
+          <conditions>
+            <condition childId="268b-74a8-395f-6f27" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <selectionEntries>
+        <selectionEntry name="Marius Vairosean" id="095d-e596-c33b-131d" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="6293-5722-dd93-4a6d" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="7d3a-0998-e75c-f674" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Master of the Legion" id="17f5-0b08-2aae-786b" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry"/>
+          </entryLinks>
+          <infoLinks>
+            <infoLink name="Relentless" id="01bc-aabd-5514-7d2b" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
+            <infoLink name="Legiones Astartes (Emperor&apos;s Children)" id="e907-fb35-c893-7edb" hidden="false" targetId="4a36-8b9d-6b6c-51e1" type="rule"/>
+            <infoLink name="Feel No Pain (X)" id="592c-fd72-67aa-a4a3" hidden="false" targetId="ec46-ff29-32e0-c2aa" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Feel No Pain (5+)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink name="Fearless" id="90b3-c0f6-eb0a-e63d" hidden="false" targetId="b48c-d7e1-2a83-2f5b" type="rule"/>
+          </infoLinks>
+          <profiles>
+            <profile name="Marius Vairosean" id="3852-6976-91bb-01a0" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Heavy, Character, Unique)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">7</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <rules>
+            <rule name="Choir of Screams" id="dcc7-cb89-c9f3-c017" hidden="false">
+              <description>Any unit composed entirely of models with the Legiones Astartes (Emperor’s Children) Special Rule in a Detachment that contains a Marius Vairosean may exchange all Heavy Bolters in the unit for Sonic Blasters, at a cost of +5 points per weapon.
+
+
+Any unit composed entirely of models with the Legiones Astartes (Emperor’s Children) Special Rule in a Detachment that contains a Marius Vairosean may exchange a Gravis Bolt Cannon for a Sonic Pulveriser for +10 points per weapon.
+
+
+Any unit composed entirely of models with the Legiones Astartes (Emperor’s Children) Special Rule in a Detachment that contains a Marius Vairosean may exchange a Gravis Heavy Bolter Battery or Anvilus Autocannon Battery for a Sonic Decimator for +10 points per weapon.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry name="Cacophony Supreme" id="9925-0828-eaa6-1958" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="8376-9489-401e-3822" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="7a4d-dbf1-a54e-5352" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <infoLinks>
+            <infoLink name="Gets Hot" id="f0f2-20fb-cdd6-4b5f" hidden="false" targetId="679f-9d97-5ace-a652" type="rule"/>
+            <infoLink name="Rending (X)" id="f7a8-ef1f-cc22-08e1" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Rending (5+)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink name="Concussive (X)" id="1873-0946-6996-20fa" hidden="false" targetId="7ce5-1bfb-64e6-f826" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Concussive (2)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink name="Pinning" id="b8b6-3765-04f6-9a4a" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule"/>
+            <infoLink name="Shell Shock (X)" id="d1ec-3776-d1ea-77cf" hidden="false" targetId="46b7-63a1-941c-96a5" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Shell Shock (2)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink name="Deflagrate" id="0cc5-38a9-6d41-68d9" hidden="false" targetId="60bc-f79a-67ae-be4f" type="rule"/>
+          </infoLinks>
+          <profiles>
+            <profile name="Cacophony Supreme (Blasting Screech)" id="56e9-31cc-4344-c37d" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">Template</characteristic>
+                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>
+                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Gets Hot, Rending (5+), Concussive (2), Pinning, Shell Shock (2), Deflagrate</characteristic>
+              </characteristics>
+            </profile>
+            <profile name="Cacophony Supreme (Shattering Wail)" id="069f-0b68-e730-f53c" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">36&quot;</characteristic>
+                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic>
+                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 5, Gets Hot, Pinning, Shell Shock (2), Deflagrate</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>

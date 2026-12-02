@@ -3107,6 +3107,34 @@
         </modifier>
       </modifiers>
     </entryLink>
+    <entryLink name="Barabas Dantioch" id="fbd6-d26f-4cc1-f208" hidden="false" import="true" targetId="63d0-54c1-7d20-2f28" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ:" id="53d8-2cd6-8d29-b766" hidden="false" primary="true" targetId="4f85-eb33-30c9-8f51"/>
+        <categoryLink name="Compulsory HQ:" id="b33e-8757-14b3-f1e8" hidden="false" primary="false" targetId="f823-8c1d-6a87-26a1"/>
+        <categoryLink name="Unit:" id="1e05-d0a5-dc13-92ee" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="true">
+          <conditions>
+            <condition childId="d0b6-712f-0b12-a308" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="0"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Aeonid Thiel" id="2974-c246-09bc-3be1" hidden="false" import="true" targetId="90ed-82ff-d093-5107" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ:" id="95cd-a7da-1a6c-67b3" hidden="false" primary="true" targetId="4f85-eb33-30c9-8f51"/>
+        <categoryLink name="Compulsory HQ:" id="9efb-0c71-e2c2-af56" hidden="false" primary="false" targetId="f823-8c1d-6a87-26a1"/>
+        <categoryLink name="Unit:" id="daa1-ed6d-a36b-29f6" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="true">
+          <conditions>
+            <condition childId="d0b6-712f-0b12-a308" childName="Loyalist" field="selections" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
   </entryLinks>
   <selectionEntries>
     <selectionEntry name="Rite of War" id="2494-402e-655d-d47f" collective="false" hidden="false" import="false" type="upgrade">
@@ -5636,6 +5664,268 @@
           </characteristics>
         </profile>
       </profiles>
+    </selectionEntry>
+    <selectionEntry name="Barabas Dantioch" id="63d0-54c1-7d20-2f28" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="Legiones Astartes" id="b0f9-729f-5d15-1a93" hidden="false" primary="false" targetId="11f2-472f-c1d1-9ae9"/>
+        <categoryLink name="Infantry Unit Type" id="c941-5f01-38c3-949d" hidden="false" primary="false" targetId="8b4f-bfe2-ce7b-f1b1"/>
+        <categoryLink name="Siege Breaker:" id="f905-8574-0e63-57e0" hidden="false" primary="false" targetId="8247-54dc-9194-948f"/>
+        <categoryLink name="Hammer of Olympia (Warsmith or Perturabo)" id="34f6-346f-34c5-c636" hidden="false" primary="false" targetId="7a92-1a29-c087-51c6"/>
+        <categoryLink name="Independent Character" id="4899-01d3-bc81-a8ca" hidden="false" primary="false" targetId="4f07-3d45-4f28-a0c6"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="e2d3-d2b1-5bbb-9fd8" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="175"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Frag Grenades" id="73c9-27a8-5ab5-5185" hidden="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
+          <constraints>
+            <constraint id="d3a4-4ff1-a6a8-f7b6" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="884a-f0ae-eb59-4520" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Krak Grenades" id="32c9-b2a1-024d-4567" hidden="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+          <constraints>
+            <constraint id="f19c-4bbe-bead-7f12" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="1543-81cc-f926-4fdb" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Iron Halo" id="caba-e2e6-339f-6ca5" hidden="false" import="true" targetId="b081-bf3c-f43d-4bd5" type="selectionEntry">
+          <constraints>
+            <constraint id="ea43-d91a-864d-b117" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="8d3d-9097-872b-aae5" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Thunder Hammer" id="75c7-0495-ff7c-dda6" hidden="false" import="true" targetId="838c-4002-713d-d7c6" type="selectionEntry">
+          <constraints>
+            <constraint id="05a0-1a7c-3212-59ef" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="60fd-3064-d748-9286" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <infoLinks>
+            <infoLink name="Master-crafted" id="aa19-eb0f-3fba-4448" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule"/>
+          </infoLinks>
+          <modifiers>
+            <modifier field="name" type="set" value="Master-Crafted Thunder Hammer"/>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Plasma Pistol" id="11cb-6060-6720-3b98" hidden="false" import="true" targetId="717f-cf0a-1593-4bd8" type="selectionEntry">
+          <constraints>
+            <constraint id="9a46-25d3-ccb0-17f4" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="c1d3-8a11-b5cb-a472" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Retinue" id="9308-51e4-6787-4388" hidden="false" import="true" targetId="f822-e866-658f-a875" type="selectionEntryGroup"/>
+      </entryLinks>
+      <selectionEntries>
+        <selectionEntry name="Barabas Dantioch" id="ed49-c9b1-7a3a-3d56" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="59b0-c7ae-29d6-fb98" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="3c56-05c0-46a4-0454" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Master of the Legion" id="c0a5-3bf2-b55e-cd06" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry"/>
+          </entryLinks>
+          <infoLinks>
+            <infoLink name="Relentless" id="3e1f-6a90-53a7-a62d" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
+            <infoLink name="Master of Automata" id="a296-1b13-f2d0-e6ff" hidden="false" targetId="8eef-f84b-37cb-554b" type="rule"/>
+            <infoLink name="Hatred (X)" id="89b9-36b4-d395-429a" hidden="false" targetId="dc0b-fe69-6b71-e0a4" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Hatred (Traitors)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink name="Battlesmith (X)" id="2adf-de87-a3ff-b50b" hidden="false" targetId="5d57-4d02-1e36-4a82" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Battlesmith (3+)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink name="Feel No Pain (X)" id="7b4e-a958-d432-b90f" hidden="false" targetId="ec46-ff29-32e0-c2aa" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Feel No Pain (5+)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink name="Legiones Astartes (Iron Warriors)" id="3ba4-057e-709d-49c5" hidden="false" targetId="c77b-f3fc-5dc8-1330" type="rule"/>
+          </infoLinks>
+          <profiles>
+            <profile name="Barabas Dantioch" id="e702-0fd0-5976-17b8" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character, Unique)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">6</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <rules>
+            <rule name="Tetrach’s Chosen" id="c1cc-bffc-dd26-5cb5" hidden="false">
+              <description>Barabas Dantioch may be included in an Iron Warriors detachment, or a detachment that has either the Legiones Astartes (Ultramarines) or (Imperial Fists) Special Rules. Barabas Dantioch retains his Legiones Astartes (Iron Warriors) rule, but may not be your Warlord in such a detachment. All units in such a detachment treat Barabas Dantioch as Sworn Brothers - however Barabas Dantioch may embark in Transports from the detachment.</description>
+            </rule>
+            <rule name="Lord of the Schadenhold" id="9b18-dfd7-58a8-4c09" hidden="false">
+              <description>Before the game begins, nominate up to two Fortifications or Terrain features in your deployment zone. The cover saves offered by these are increased by 1.
+
+
+For the purposes of Rites of War and mandatory unit selections only, Barabas Dantioch counts as a Warsmith and a Siege Breaker.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry name="The Death Mask" id="b65e-63da-9ff0-72dd" hidden="false" import="true" type="upgrade">
+          <infoLinks>
+            <infoLink name="Fear (X)" id="acf9-3eb5-c322-fce4" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Fear (2)"/>
+              </modifiers>
+            </infoLink>
+          </infoLinks>
+          <profiles>
+            <profile name="The Death Mask" id="e18b-da2f-2527-b171" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+              <characteristics>
+                <characteristic name="Description" typeId="347e-ee4a-764f-6be3">Barabas Dantioch has the Fear (2) Special Rule, but this only applies to enemy units which contain Legiones Astartes (Iron Warriors).</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Aeonid Thiel" id="90ed-82ff-d093-5107" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="Legiones Astartes" id="b022-ea29-cbd9-7b10" hidden="false" primary="false" targetId="11f2-472f-c1d1-9ae9"/>
+        <categoryLink name="Infantry Unit Type" id="13bb-0112-db83-2340" hidden="false" primary="false" targetId="8b4f-bfe2-ce7b-f1b1"/>
+        <categoryLink name="Independent Character" id="bb45-38ed-7b88-04e0" hidden="false" primary="false" targetId="4f07-3d45-4f28-a0c6"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="05c6-5203-d16d-a6b2" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="115"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Frag Grenades" id="75a7-8ba4-002a-f4d6" hidden="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
+          <constraints>
+            <constraint id="f57a-e13c-e091-3918" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="331c-ab5e-7e16-d59f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Krak Grenades" id="c0ae-8cab-2fbe-f61e" hidden="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+          <constraints>
+            <constraint id="83a1-6f7c-021d-db9c" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="88b2-ad74-5e6a-fa90" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Bolt Pistol" id="b957-b1f7-0c10-e384" hidden="false" import="true" targetId="e5ae-6872-37aa-8600" type="selectionEntry">
+          <constraints>
+            <constraint id="e218-d289-fd8c-7631" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="c623-667a-fdb9-2575" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Bolter" id="1bea-8452-5291-5c99" hidden="false" import="true" targetId="1ade-0c02-5612-252b" type="selectionEntry">
+          <constraints>
+            <constraint id="d844-421c-2836-4681" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="9323-37b1-0b42-c567" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Power Sword" id="75a6-bbb2-a2da-efa1" hidden="false" import="true" targetId="a3cd-aa97-a148-2309" type="selectionEntry">
+          <constraints>
+            <constraint id="a86c-d608-f13e-f25d" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="5c41-7122-feb7-73e9" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Warlord" id="b38b-b338-a7d4-360c" hidden="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <profiles>
+            <profile name="The Aegis of Wisdom" id="d9f4-62ca-8724-59c5" hidden="false" page="292" publicationId="817a-6288-e016-7469" typeId="a0e6-a7b4-d55d-85b8" typeName="Warlord Trait">
+              <characteristics>
+                <characteristic name="Text" typeId="c68e-2cda-b67b-baca">Any friendly unit made up entirely of models with the Legiones Astartes (Ultramarines) special rule that can draw a line of sight to a Warlord with this Warlord Trait, may, when called upon to Regroup, use the Warlord’s Leadership Characteristic for that test, and if successful the unit may make Shooting Attacks and declare Charges as normal, ignoring the normal restrictions for units that have Regrouped in the same turn. In addition, an army whose Warlord has this Trait may make an additional Reaction during the opposing player’s Shooting phase as long as the Warlord has not been removed as a casualty.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </entryLink>
+      </entryLinks>
+      <selectionEntries>
+        <selectionEntry name="Aeonid Thiel" id="3714-41ee-c157-ba0d" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="0627-be9d-4225-c963" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="0479-8eec-5629-3ce0" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Master of the Legion" id="3392-39b0-aca3-0d82" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry"/>
+          </entryLinks>
+          <infoLinks>
+            <infoLink name="Relentless" id="d30c-f22a-9e37-7bd4" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
+            <infoLink name="Legiones Astartes (Ultramarines)" id="d7e1-9216-e106-a082" hidden="false" targetId="519d-a6ed-f57f-3642" type="rule"/>
+            <infoLink name="Stubborn" id="2b57-583b-5456-5fbb" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
+            <infoLink name="Concussive (X)" id="b1e9-040e-89c0-49b7" hidden="false" targetId="7ce5-1bfb-64e6-f826" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Concussive (1)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink name="Preferred Enemy (X)" id="aafa-a878-4e48-6386" hidden="false" targetId="37ab-d4db-891a-de8c" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Preferred Enemy (Legiones Astartes)"/>
+              </modifiers>
+            </infoLink>
+          </infoLinks>
+          <profiles>
+            <profile name="Aeonid Thiel" id="f406-bd86-1026-2596" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character, Unique)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">7</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">2</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">9</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <rules>
+            <rule name="Every Door a New Horror" id="8ee2-0af1-516f-4fa1" hidden="false">
+              <description>Whilst Aeonid Thiel is locked in combat with an enemy unit that has the Corrupted or Daemon Unit Sub-type, he gains a 5+ Invulnerable Save.</description>
+            </rule>
+            <rule name="There’s No Room for Honour Here" id="69a6-f772-7a5c-73d0" hidden="false">
+              <description>Whenever an enemy model accepts a challenge issued by Aeonid Thiel or Aeonid Thiel accepts a challenge, he may make a Shooting attack at his opponent with his Bolt Pistol before the combat begins. The Bolt Pistol gains the Concussive (1) Special Rule for that Shooting attack. Any wound inflicted from this attack is resolved before the combat begins.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry name="Electromagnetic Longsword" id="58d2-e094-2640-2012" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="8841-546b-6202-364a" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="c360-57b7-3712-f541" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <infoLinks>
+            <infoLink name="Murderous Strike (X)" id="6f47-e940-a2cb-c11b" hidden="false" targetId="93b9-1454-0e7c-42ae" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Murderous Strike (6+)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink name="Duellist’s Edge (X)" id="a648-d50a-ac79-3372" hidden="false" targetId="7bf3-86ce-04c2-e6ba" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Duellist&apos;s Edge (1)"/>
+              </modifiers>
+            </infoLink>
+          </infoLinks>
+          <profiles>
+            <profile name="Electromagnetic Longsword" id="a643-ab7a-b1e7-305b" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
+                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Murderous Strike (6+), Duellist&apos;s Edge (1)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>

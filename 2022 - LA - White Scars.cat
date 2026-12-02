@@ -3412,6 +3412,34 @@
         </modifier>
       </modifiers>
     </entryLink>
+    <entryLink name="Targutai Yesugei" id="7328-47b7-4cfd-b8a0" hidden="false" import="true" targetId="b832-d71e-3bbe-c947" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ:" id="931b-3134-8a07-982e" hidden="false" primary="true" targetId="4f85-eb33-30c9-8f51"/>
+        <categoryLink name="Compulsory HQ:" id="6611-c3c3-d3ef-598a" hidden="false" primary="false" targetId="f823-8c1d-6a87-26a1"/>
+        <categoryLink name="Unit:" id="76e1-3892-739f-63fa" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="true">
+          <conditions>
+            <condition childId="d0b6-712f-0b12-a308" childName="Loyalist" field="selections" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Shiban Khan" id="bbe4-49f6-5aa3-d3c5" hidden="false" import="true" targetId="33bf-bbd4-0e57-a89c" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ:" id="d7ce-1e81-f818-1f5d" hidden="false" primary="true" targetId="4f85-eb33-30c9-8f51"/>
+        <categoryLink name="Compulsory HQ:" id="95d9-1900-6b12-2a79" hidden="false" primary="false" targetId="f823-8c1d-6a87-26a1"/>
+        <categoryLink name="Unit:" id="9d8e-0e19-6a10-13dd" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="true">
+          <conditions>
+            <condition childId="d0b6-712f-0b12-a308" childName="Loyalist" field="selections" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
   </entryLinks>
   <selectionEntries>
     <selectionEntry name="Rite of War" id="2494-402e-655d-d47f" collective="false" hidden="false" import="false" type="upgrade">
@@ -5527,6 +5555,384 @@ May join units that include models with the Cavalry Unit Type despite the usual 
                   </conditions>
                 </modifier>
               </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Targutai Yesugei" id="b832-d71e-3bbe-c947" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="Legiones Astartes" id="7e3b-4fb2-74ec-4edf" hidden="false" primary="false" targetId="11f2-472f-c1d1-9ae9"/>
+        <categoryLink name="Infantry Unit Type" id="4833-b4ec-38f1-95c0" hidden="false" primary="false" targetId="8b4f-bfe2-ce7b-f1b1"/>
+        <categoryLink name="Independent Character" id="604e-9b74-bd64-1a02" hidden="false" primary="false" targetId="4f07-3d45-4f28-a0c6"/>
+        <categoryLink name="Psyker:" id="18ab-86f7-e2c3-bdbb" hidden="false" primary="false" targetId="6e0c-29ba-a445-8321"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="62fa-2fc8-54a4-8c31" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="225"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Frag Grenades" id="8dff-8b53-55a6-3bda" hidden="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
+          <constraints>
+            <constraint id="3df6-e246-cca1-eab7" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="7982-10b4-4820-eff3" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Krak Grenades" id="a976-b040-7f2c-c4d4" hidden="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+          <constraints>
+            <constraint id="6f7c-df9a-5f31-697a" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="953a-39b1-ac64-0491" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Warlord" id="9a2f-d94a-1fb3-ea08" hidden="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <profiles>
+            <profile name="Stormseer’s Fury" id="9c23-457f-498a-99c5" hidden="false" page="152" publicationId="09c5-eeae-f398-b653" typeId="a0e6-a7b4-d55d-85b8" typeName="Warlord Trait">
+              <characteristics>
+                <characteristic name="Text" typeId="c68e-2cda-b67b-baca">If chosen as the army&apos;s Warlord, Targutai Yesugei automatically has Stormseer’s Fury as his Warlord Trait and may not select any other Warlord Trait.
+
+
+Targutai Yesugei and any unit he has joined gain the Hatred (Traitors) Special Rule.
+
+
+In addition, an army with Targutai Yesugei as the warlord gains an additional reaction in the Opposing Player’s Shooting phase as long as Targutai Yesugei has not been removed as a casualty.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </entryLink>
+        <entryLink name="Iron Halo" id="0e08-cf53-2f78-3e5b" hidden="false" import="true" targetId="b081-bf3c-f43d-4bd5" type="selectionEntry">
+          <constraints>
+            <constraint id="946a-a1ad-b30a-f2c8" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="ec89-1005-516b-c08b" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Force Staff" id="867c-a8b1-bf6f-f969" hidden="false" import="true" targetId="5132-9034-5e79-13c8" type="selectionEntry">
+          <constraints>
+            <constraint id="891f-1c15-3be0-7e84" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="b1d5-babe-9b5d-b81a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <infoLinks>
+            <infoLink name="Master-crafted" id="04b0-94e4-4616-be28" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule"/>
+          </infoLinks>
+          <modifiers>
+            <modifier field="name" type="set" value="Master-crafted Force Staff"/>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Bolt Pistol" id="9460-0c64-208c-46f3" hidden="false" import="true" targetId="e5ae-6872-37aa-8600" type="selectionEntry">
+          <constraints>
+            <constraint id="3dab-b051-db97-287e" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="5bb4-4f8d-554d-3bf6" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Psychic Hood" id="8f1d-1a21-a77e-4200" hidden="false" import="true" targetId="4df2-d42b-504d-3ec5" type="selectionEntry">
+          <constraints>
+            <constraint id="7b6e-6bc2-eb97-5685" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="9950-3948-4ce7-10c6" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Cyber Hawk" id="6483-fb75-fb81-8c3c" hidden="false" import="true" targetId="2284-3de0-0f73-a311" type="selectionEntry">
+          <constraints>
+            <constraint id="c33a-f3f7-00f1-a11a" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="0309-446d-4a2f-6505" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Psychic Discipline: The Storm&apos;s Fury" id="33e6-20e7-14ac-f361" hidden="false" import="true" targetId="23ca-7d98-98bc-cb70" type="selectionEntry">
+          <constraints>
+            <constraint id="783a-9778-9653-a987" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="004d-c6cd-80da-bb2a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Psychic Discipline: Telepathy" id="fd8b-514e-c50f-ea8e" hidden="false" import="true" targetId="b751-a605-75e8-dd6f" type="selectionEntry">
+          <constraints>
+            <constraint id="5fa0-612b-6ed1-0887" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="3efd-1ad3-ee45-dd6e" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Retinue" id="970c-f8ff-d67c-7cec" hidden="false" import="true" targetId="f874-317d-d582-11d5" type="selectionEntryGroup">
+          <modifiers>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="731a-210c-8b49-1f26" childName="Retinue (Stormseer)" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Retinue (Stormseer)" id="1099-f7b5-3bdb-5e22" hidden="false" import="true" targetId="0dfa-aefe-956c-6178" type="selectionEntryGroup">
+          <modifiers>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="970c-f8ff-d67c-7cec" childName="Retinue" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
+      <modifiers>
+        <modifier field="category" type="add" value="6d79-a3e4-381f-7b0f">
+          <conditions>
+            <condition childId="567d-4386-3196-ca89" childName="Shamshir Jetbike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="category" type="remove" value="8b4f-bfe2-ce7b-f1b1">
+          <conditions>
+            <condition childId="567d-4386-3196-ca89" childName="Shamshir Jetbike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="category" type="add" value="4303-1348-cce4-9501">
+          <conditions>
+            <condition childId="567d-4386-3196-ca89" childName="Shamshir Jetbike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <selectionEntries>
+        <selectionEntry name="Targutai Yesugei" id="ad7e-ac6a-d2b2-4e4c" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="d36a-42a4-be54-6714" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="2ab7-af17-1aeb-bf69" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Master of the Legion" id="c0ba-32b9-b779-80eb" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry"/>
+          </entryLinks>
+          <infoLinks>
+            <infoLink name="Relentless" id="4332-f985-afbd-6a80" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
+            <infoLink name="Legiones Astartes (White Scars)" id="046b-5d83-5e26-553f" hidden="false" targetId="4b54-8bd0-9fdd-cbc4" type="rule"/>
+            <infoLink name="Adamantium Will (X+)" id="2870-6fe7-f2fd-e29b" hidden="false" targetId="4380-44a5-f01a-d964" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Adamantium Will (3+)"/>
+              </modifiers>
+            </infoLink>
+          </infoLinks>
+          <profiles>
+            <profile name="Targutai Yesugei" id="b4e3-370f-0d13-0a83" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character, Unique)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8*</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">6</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">4</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="893e-2d76-8f04-44e5" type="set" value="15*">
+                  <conditions>
+                    <condition childId="567d-4386-3196-ca89" childName="Shamshir Jetbike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+          <rules>
+            <rule name="Master of the Zadyin Arga" id="3d2c-90b9-ce29-bf3a" hidden="false">
+              <description>Targutai Yesugei always knows the Telepathy and The Storm’s Fury Psychic Disciplines, and may not select any others. In addition, Targutai Yesugei may take a Dark Sons of Death unit as a Retinue as if he were a Legion Consul with the Stormseer upgrade.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry name="May take:" id="0f99-803b-b5e8-6328" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="e61a-0eb6-d4fc-5759" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Shamshir Jetbike" id="14e6-d8ca-9049-5b7d" hidden="false" import="true" targetId="567d-4386-3196-ca89" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
+              </costs>
+            </entryLink>
+          </entryLinks>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Shiban Khan" id="33bf-bbd4-0e57-a89c" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="Legiones Astartes" id="9042-7861-3d35-869d" hidden="false" primary="false" targetId="11f2-472f-c1d1-9ae9"/>
+        <categoryLink name="Infantry Unit Type" id="b13c-d32b-0ff2-c9e3" hidden="false" primary="false" targetId="8b4f-bfe2-ce7b-f1b1"/>
+        <categoryLink name="Independent Character" id="b896-f3ca-9aad-3406" hidden="false" primary="false" targetId="4f07-3d45-4f28-a0c6"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="850f-15b3-1684-2820" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="200"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Frag Grenades" id="a6f7-9fad-667b-b853" hidden="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
+          <constraints>
+            <constraint id="8973-76c4-e4a7-b91e" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="5156-77b2-087c-e5e2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Krak Grenades" id="2dc0-1968-b580-fbd3" hidden="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+          <constraints>
+            <constraint id="837c-781c-1fff-a2e3" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="3c7f-0ffc-1956-8f46" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Warlord" id="4eaa-8c04-4524-e0ec" hidden="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
+          <profiles>
+            <profile name="Lord of the Storm" id="6066-8543-1892-b9db" hidden="false" page="152" publicationId="09c5-eeae-f398-b653" typeId="a0e6-a7b4-d55d-85b8" typeName="Warlord Trait">
+              <characteristics>
+                <characteristic name="Text" typeId="c68e-2cda-b67b-baca">If chosen as the army&apos;s Warlord, Shiban Khan automatically has Lord of the Storm as his Warlord Trait and may not select any other Warlord Trait.
+
+
+In a Detachment with Shiban Khan as your Warlord, any Cavalry unit may re-roll failed Shrouded Damage Mitigation rolls. Shiban Khan and any unit he joins automatically pass Dangerous Terrain tests.
+
+
+In addition, an army with Shiban Khan as the warlord gains an additional reaction in the Opposing Player’s Assault phase as long as Shiban Khan has not been removed as a casualty.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </entryLink>
+        <entryLink name="Iron Halo" id="0acd-48ee-0ed2-9c6b" hidden="false" import="true" targetId="b081-bf3c-f43d-4bd5" type="selectionEntry">
+          <constraints>
+            <constraint id="684e-79e6-af0f-24c8" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="4b4d-279a-1897-22c7" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Bolt Pistol" id="387a-e6fa-da10-28df" hidden="false" import="true" targetId="e5ae-6872-37aa-8600" type="selectionEntry">
+          <constraints>
+            <constraint id="aff2-8848-16e5-a49d" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="65bf-5ee2-5214-dc5c" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Retinue" id="38f6-ed72-4f89-6f5d" hidden="false" import="true" targetId="f874-317d-d582-11d5" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="category" type="add" value="6d79-a3e4-381f-7b0f">
+          <conditions>
+            <condition childId="567d-4386-3196-ca89" childName="Shamshir Jetbike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="category" type="remove" value="8b4f-bfe2-ce7b-f1b1">
+          <conditions>
+            <condition childId="567d-4386-3196-ca89" childName="Shamshir Jetbike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="category" type="add" value="4303-1348-cce4-9501">
+          <conditions>
+            <condition childId="567d-4386-3196-ca89" childName="Shamshir Jetbike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <selectionEntries>
+        <selectionEntry name="Shiban Khan" id="c122-3ec5-b960-db8b" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="df6c-9d05-0386-e12d" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="48b3-1e39-d8de-d9d2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Master of the Legion" id="8348-b6da-ba0c-e221" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <infoLinks>
+                <infoLink name="Inexorable" id="78aa-366d-ae06-d33b" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>
+              </infoLinks>
+            </entryLink>
+          </entryLinks>
+          <infoLinks>
+            <infoLink name="Relentless" id="8f07-bc70-de7d-8a34" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
+            <infoLink name="Legiones Astartes (White Scars)" id="f7d9-c217-eeb9-1e33" hidden="false" targetId="4b54-8bd0-9fdd-cbc4" type="rule"/>
+            <infoLink name="Furious Charge (X)" id="fe5b-1bb6-ecb8-a89d" hidden="false" targetId="2821-9269-862f-0554" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Furious Charge (1)"/>
+              </modifiers>
+            </infoLink>
+          </infoLinks>
+          <profiles>
+            <profile name="Shiban Khan" id="9e78-0db5-12ee-ec0b" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character, Unique)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">7*</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">6</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">5</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">4</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">5</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="893e-2d76-8f04-44e5" type="set" value="15*">
+                  <conditions>
+                    <condition childId="567d-4386-3196-ca89" childName="Shamshir Jetbike" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+          <rules>
+            <rule name="Tachseer" id="3129-3119-7e71-5186" hidden="false">
+              <description>Once per battle, at the start of any of the controlling player&apos;s turns, this rule may be activated. Once activated, take a Leadership test for this model; if passed then all friendly units that are Pinned or Falling Back and have at least one model that can draw line of sight to the model with this special rule immediately rally, and are no longer Pinned or Falling Back and may act normally this turn.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry name="May take:" id="a0c5-872d-f46d-dc9a" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="26be-e22c-be07-ae02" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Shamshir Jetbike" id="9f12-cad6-4398-d352" hidden="false" import="true" targetId="567d-4386-3196-ca89" type="selectionEntry">
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
+              </costs>
+            </entryLink>
+          </entryLinks>
+        </selectionEntry>
+        <selectionEntry name="Mogoj Hadaas" id="8393-764e-7a77-80c5" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="d3de-31c5-b044-5520" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="e9d1-ed9c-6f89-0e85" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <infoLinks>
+            <infoLink name="Master-crafted" id="e4e9-b279-4bc6-b64e" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule"/>
+            <infoLink name="Rending (X)" id="77d9-5329-57d0-4b4d" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Rending (5+)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink name="Murderous Strike (X)" id="6e24-c278-45ef-629f" hidden="false" targetId="93b9-1454-0e7c-42ae" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Murderous Strike (6+)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink name="Reach (X)" id="f30b-7e1c-7a23-05cd" hidden="false" targetId="19bf-62a2-5737-890b" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Reach (1)"/>
+              </modifiers>
+            </infoLink>
+          </infoLinks>
+          <profiles>
+            <profile name="Mogoj Hadaas" id="4cac-80f2-fc1c-a8e4" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+2</characteristic>
+                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Master-crafted, Rending (5+), Murderous Strike (6+), Reach (1)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="The Shackles" id="1395-0ae8-390c-d089" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="da11-e8e4-1449-d0b6" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="0505-fb41-7028-32ad" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <infoLinks>
+            <infoLink name="Feel No Pain (X)" id="228a-6c79-9d87-e6e5" hidden="false" targetId="ec46-ff29-32e0-c2aa" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Feel No Pain (4+)"/>
+              </modifiers>
+            </infoLink>
+          </infoLinks>
+          <profiles>
+            <profile name="The Shackles" id="b06b-ff35-90d8-2f01" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+              <characteristics>
+                <characteristic name="Description" typeId="347e-ee4a-764f-6be3">The Shackles grant Shiban Khan the Feel No Pain (4+) Special Rule. In addition, any attacks made in the Assault phase targeting Shiban Khan always count Shiban Khan as having a Weapon Skill Characteristic of 4.</characteristic>
+              </characteristics>
             </profile>
           </profiles>
         </selectionEntry>

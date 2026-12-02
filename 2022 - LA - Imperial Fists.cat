@@ -3895,6 +3895,24 @@
         </modifier>
       </modifiers>
     </entryLink>
+    <entryLink name="Barabas Dantioch" id="2234-05c7-5005-f991" hidden="false" import="true" targetId="1788-4e32-1d84-4f8d" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ:" id="8e85-8e57-7cb4-d922" hidden="false" primary="true" targetId="4f85-eb33-30c9-8f51"/>
+        <categoryLink name="Compulsory HQ:" id="99ac-4932-1e51-d928" hidden="false" primary="false" targetId="f823-8c1d-6a87-26a1"/>
+        <categoryLink name="Unit:" id="b93e-c58b-b098-e7a7" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition childId="d0b6-712f-0b12-a308" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="0"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
   </entryLinks>
   <selectionEntries>
     <selectionEntry name="Rite of War" id="2494-402e-655d-d47f" collective="false" hidden="false" import="false" type="upgrade">
@@ -6167,6 +6185,135 @@ In addition, an army whose Warlord has this Trait may make an additional Reactio
                 <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
                 <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">9</characteristic>
                 <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Barabas Dantioch" id="1788-4e32-1d84-4f8d" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="Legiones Astartes" id="b8df-6b2b-8fd9-9a33" hidden="false" primary="false" targetId="11f2-472f-c1d1-9ae9"/>
+        <categoryLink name="Infantry Unit Type" id="2087-6a35-e421-f0fa" hidden="false" primary="false" targetId="8b4f-bfe2-ce7b-f1b1"/>
+        <categoryLink name="Siege Breaker:" id="8801-d59d-76bc-0745" hidden="false" primary="false" targetId="8247-54dc-9194-948f"/>
+        <categoryLink name="Hammer of Olympia (Warsmith or Perturabo)" id="ff88-dc66-a1a2-efbc" hidden="false" primary="false" targetId="7a92-1a29-c087-51c6"/>
+        <categoryLink name="Independent Character" id="86b8-d95f-a81f-192b" hidden="false" primary="false" targetId="4f07-3d45-4f28-a0c6"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="437b-a893-c3b5-3449" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="175"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Frag Grenades" id="d32d-2a72-0f9b-0d82" hidden="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
+          <constraints>
+            <constraint id="0541-fe3f-fd60-0756" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="a45d-8f72-062b-1076" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Krak Grenades" id="3138-66ed-1d5e-b675" hidden="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
+          <constraints>
+            <constraint id="5c39-d2d1-d4c7-543f" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="bee0-fec9-ac6a-019b" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Iron Halo" id="abe7-cb38-2332-e53e" hidden="false" import="true" targetId="b081-bf3c-f43d-4bd5" type="selectionEntry">
+          <constraints>
+            <constraint id="9b47-c8de-925d-e53d" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="e66a-496c-788f-c27f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Thunder Hammer" id="73aa-ecbc-ae8b-d5da" hidden="false" import="true" targetId="838c-4002-713d-d7c6" type="selectionEntry">
+          <constraints>
+            <constraint id="8914-6ade-54a5-6d2c" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="6d74-16d6-6f76-2365" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <infoLinks>
+            <infoLink name="Master-crafted" id="380d-75d4-51c5-c097" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule"/>
+          </infoLinks>
+          <modifiers>
+            <modifier field="name" type="set" value="Master-Crafted Thunder Hammer"/>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Plasma Pistol" id="1644-4f2b-a3e5-5702" hidden="false" import="true" targetId="717f-cf0a-1593-4bd8" type="selectionEntry">
+          <constraints>
+            <constraint id="f68d-4bdf-efdf-4ece" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="36a9-2af5-7d34-61d5" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Retinue" id="5910-3d58-18f4-6b76" hidden="false" import="true" targetId="446f-102e-289b-bdc5" type="selectionEntryGroup"/>
+      </entryLinks>
+      <selectionEntries>
+        <selectionEntry name="Barabas Dantioch" id="2eb9-9058-122f-f295" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="9fe3-3a86-4647-f8c5" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="be6d-beb9-fee4-b2cc" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Master of the Legion" id="33f2-3290-c292-67e1" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry"/>
+          </entryLinks>
+          <infoLinks>
+            <infoLink name="Relentless" id="c55d-5a2e-2367-140e" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
+            <infoLink name="Master of Automata" id="c0c3-a3ed-f971-307b" hidden="false" targetId="8eef-f84b-37cb-554b" type="rule"/>
+            <infoLink name="Hatred (X)" id="419f-efe5-bc72-f296" hidden="false" targetId="dc0b-fe69-6b71-e0a4" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Hatred (Traitors)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink name="Battlesmith (X)" id="80ff-7112-fdb9-1910" hidden="false" targetId="5d57-4d02-1e36-4a82" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Battlesmith (3+)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink name="Feel No Pain (X)" id="3666-c053-7dd6-f86a" hidden="false" targetId="ec46-ff29-32e0-c2aa" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Feel No Pain (5+)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink name="Legiones Astartes (Iron Warriors)" id="b1a5-5366-b990-53bf" hidden="false" targetId="c77b-f3fc-5dc8-1330" type="rule"/>
+          </infoLinks>
+          <profiles>
+            <profile name="Barabas Dantioch" id="dc34-2f59-22d4-c2f6" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character, Unique)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">6</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">2+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <rules>
+            <rule name="Tetrach’s Chosen" id="c561-d0e4-f32e-602a" hidden="false">
+              <description>Barabas Dantioch may be included in an Iron Warriors detachment, or a detachment that has either the Legiones Astartes (Ultramarines) or (Imperial Fists) Special Rules. Barabas Dantioch retains his Legiones Astartes (Iron Warriors) rule, but may not be your Warlord in such a detachment. All units in such a detachment treat Barabas Dantioch as Sworn Brothers - however Barabas Dantioch may embark in Transports from the detachment.</description>
+            </rule>
+            <rule name="Lord of the Schadenhold" id="cf8c-89fd-23df-1ff3" hidden="false">
+              <description>Before the game begins, nominate up to two Fortifications or Terrain features in your deployment zone. The cover saves offered by these are increased by 1.
+
+
+For the purposes of Rites of War and mandatory unit selections only, Barabas Dantioch counts as a Warsmith and a Siege Breaker.</description>
+            </rule>
+          </rules>
+        </selectionEntry>
+        <selectionEntry name="The Death Mask" id="be0c-783a-8923-6ec6" hidden="false" import="true" type="upgrade">
+          <infoLinks>
+            <infoLink name="Fear (X)" id="f7df-809a-41c0-9157" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Fear (2)"/>
+              </modifiers>
+            </infoLink>
+          </infoLinks>
+          <profiles>
+            <profile name="The Death Mask" id="8e83-b35a-54d1-47de" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+              <characteristics>
+                <characteristic name="Description" typeId="347e-ee4a-764f-6be3">Barabas Dantioch has the Fear (2) Special Rule, but this only applies to enemy units which contain Legiones Astartes (Iron Warriors).</characteristic>
               </characteristics>
             </profile>
           </profiles>
