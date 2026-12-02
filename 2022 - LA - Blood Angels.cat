@@ -3195,6 +3195,11 @@
       </modifiers>
     </entryLink>
     <entryLink name="Azkaellon" id="86c3-719a-caff-dfad" hidden="false" import="true" targetId="d2c9-fadf-bb14-edba" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ:" id="18d1-324b-45f5-740d" hidden="false" primary="true" targetId="4f85-eb33-30c9-8f51"/>
+        <categoryLink name="Compulsory HQ:" id="03ab-9607-d2bb-9f73" hidden="false" primary="false" targetId="f823-8c1d-6a87-26a1"/>
+        <categoryLink name="Unit:" id="3770-63ea-2179-4171" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
+      </categoryLinks>
       <modifiers>
         <modifier field="hidden" type="set" value="true">
           <conditions>
@@ -6814,6 +6819,9 @@ In addition, an army with Nassir Amit as the warlord gains an additional reactio
           </constraints>
           <entryLinks>
             <entryLink name="Master of the Legion" id="073f-9f3c-3d35-a090" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <constraints>
+                <constraint id="8288-29f5-0fda-e6d7" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
               <infoLinks>
                 <infoLink name="Inexorable" id="d634-a1cb-8820-7f93" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>
               </infoLinks>
@@ -6932,7 +6940,11 @@ Whenever a Warlord with this Trait is on the winning side of a combat in which t
           </constraints>
         </entryLink>
         <entryLink name="Retinue" id="6751-1e50-cdeb-3094" hidden="false" import="true" targetId="6307-ed53-0ac4-0212" type="selectionEntryGroup"/>
-        <entryLink name="Warhawk Jump Pack" id="52b6-5ac3-6dc2-1400" hidden="false" import="true" targetId="a298-8584-70ed-18ce" type="selectionEntry"/>
+        <entryLink name="Warhawk Jump Pack" id="52b6-5ac3-6dc2-1400" hidden="false" import="true" targetId="a298-8584-70ed-18ce" type="selectionEntry">
+          <constraints>
+            <constraint id="5056-e59a-3cd8-6c38" field="selections" scope="parent" shared="true" type="min" value="1"/>
+          </constraints>
+        </entryLink>
         <entryLink name="Bolt Pistol" id="702a-6ca1-37cb-87a4" hidden="false" import="true" targetId="e5ae-6872-37aa-8600" type="selectionEntry">
           <constraints>
             <constraint id="fb02-5f27-33bc-e229" field="selections" scope="parent" shared="true" type="min" value="1"/>
@@ -6948,6 +6960,9 @@ Whenever a Warlord with this Trait is on the winning side of a combat in which t
           </constraints>
           <entryLinks>
             <entryLink name="Master of the Legion" id="6ef0-278f-1eba-459e" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <constraints>
+                <constraint id="c0a3-43d0-6adf-b97d" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
               <infoLinks>
                 <infoLink name="Inexorable" id="c572-4510-9871-3375" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>
               </infoLinks>

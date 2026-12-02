@@ -7831,6 +7831,9 @@ In addition, an army with Hol Beloth as its Warlord may make an additional React
           </constraints>
           <entryLinks>
             <entryLink name="Master of the Legion" id="7244-47d2-3de7-fe4e" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <constraints>
+                <constraint id="d7f1-9eec-eb2a-a79e" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
               <infoLinks>
                 <infoLink name="Inexorable" id="cf72-e2c1-2cf4-e65d" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>
               </infoLinks>
@@ -7946,6 +7949,9 @@ A Warlord with this Trait modifies his Strength and Toughness by a value determi
           </constraints>
           <entryLinks>
             <entryLink name="Master of the Legion" id="4754-0b48-c42a-946a" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <constraints>
+                <constraint id="8c2a-787f-d531-fe60" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
               <infoLinks>
                 <infoLink name="Inexorable" id="6533-d153-adec-243f" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>
               </infoLinks>

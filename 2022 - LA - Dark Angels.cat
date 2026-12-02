@@ -6714,7 +6714,11 @@ Additionally, an army with Luther as its Warlord may make an additional Reaction
             <constraint id="7ba3-3e88-d338-c08b" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Master of the Legion" id="6a83-01e4-b851-32d3" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry"/>
+            <entryLink name="Master of the Legion" id="6a83-01e4-b851-32d3" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <constraints>
+                <constraint id="cf15-e49a-28cc-8536" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
           <infoLinks>
             <infoLink name="Legiones Astartes (Dark Angels)" id="cc31-050e-fc14-7538" hidden="false" targetId="513e-0647-996a-6229" type="rule"/>
@@ -6848,7 +6852,11 @@ Additionally, an army with Astelan as its Warlord may make a single additional R
             <constraint id="6cc2-7ca1-01c2-ad37" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Master of the Legion" id="798c-6716-293e-0bcb" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry"/>
+            <entryLink name="Master of the Legion" id="798c-6716-293e-0bcb" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <constraints>
+                <constraint id="9e8f-14b5-ea59-a2c8" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
           <infoLinks>
             <infoLink name="Legiones Astartes (Dark Angels)" id="be8e-f763-8e3d-eb17" hidden="false" targetId="513e-0647-996a-6229" type="rule"/>

@@ -3167,6 +3167,11 @@
       </modifiers>
     </entryLink>
     <entryLink name="Barabas Dantioch" id="8f97-9ceb-d8d4-1734" hidden="false" import="true" targetId="3661-e092-9fde-5483" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ:" id="76ff-7b1a-8ba8-5bda" hidden="false" primary="true" targetId="4f85-eb33-30c9-8f51"/>
+        <categoryLink name="Compulsory HQ:" id="3740-a783-a4c0-0a04" hidden="false" primary="false" targetId="f823-8c1d-6a87-26a1"/>
+        <categoryLink name="Unit:" id="764c-0fea-62a5-9a43" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
+      </categoryLinks>
       <modifiers>
         <modifier field="hidden" type="set" value="true">
           <conditions>
@@ -3176,6 +3181,11 @@
       </modifiers>
     </entryLink>
     <entryLink name="Volk-Sa&apos;Ra&apos;Ram" id="2e0c-ddcf-72db-06c0" hidden="false" import="true" targetId="36be-5b6e-2683-d7f1" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ:" id="29bb-6616-d2ec-3e65" hidden="false" primary="true" targetId="4f85-eb33-30c9-8f51"/>
+        <categoryLink name="Compulsory HQ:" id="22a3-026d-3640-4042" hidden="false" primary="false" targetId="f823-8c1d-6a87-26a1"/>
+        <categoryLink name="Unit:" id="3552-8e3e-a2bc-0891" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
+      </categoryLinks>
       <modifiers>
         <modifier field="hidden" type="set" value="true">
           <conditions>
@@ -5234,7 +5244,11 @@ In addition, an army whose Warlord has this Trait may make an additional Reactio
             <constraint id="5d76-9b27-bacd-91ce" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Master of the Legion" id="d10b-d5a7-aa9e-c277" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry"/>
+            <entryLink name="Master of the Legion" id="d10b-d5a7-aa9e-c277" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <constraints>
+                <constraint id="8d4c-3a23-0f78-3144" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
           <infoLinks>
             <infoLink name="Relentless" id="3c13-c088-1257-731f" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
@@ -5286,6 +5300,10 @@ For the purposes of Rites of War and mandatory unit selections only, Barabas Dan
           </rules>
         </selectionEntry>
         <selectionEntry name="The Death Mask" id="cea4-fa21-c8bf-e57c" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="50f3-0117-bc3d-1386" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="15cf-d3dd-32a5-4b57" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
           <infoLinks>
             <infoLink name="Fear (X)" id="aa55-68e1-1822-4be9" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule">
               <modifiers>
@@ -5384,6 +5402,10 @@ In addition, if a model with this wargear suffers an unsaved Wound with the Inst
           </profiles>
         </selectionEntry>
         <selectionEntry name="Morphogenic Weaponry" id="f935-2f94-6b5e-24c0" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="1850-f70a-8576-1e52" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="9721-552a-c745-c42f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
           <profiles>
             <profile name="Morphogenic Weaponry" id="d2a6-fcaf-1f3a-acc1" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
               <characteristics>
@@ -5526,7 +5548,11 @@ In addition, an army with Barban Falk as the warlord gains an additional reactio
             <constraint id="52f1-e962-453f-7737" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Master of the Legion" id="bcdc-4f2e-1575-5e71" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry"/>
+            <entryLink name="Master of the Legion" id="bcdc-4f2e-1575-5e71" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <constraints>
+                <constraint id="97ea-e313-d590-1012" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
           <infoLinks>
             <infoLink name="Relentless" id="fd9a-4a2d-9321-d590" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
@@ -5690,7 +5716,11 @@ In addition, an army with Warsmith Toramino as the warlord gains an additional r
             <constraint id="2612-7fe7-0cb6-5c8f" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Master of the Legion" id="676a-85e6-f917-0e01" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry"/>
+            <entryLink name="Master of the Legion" id="676a-85e6-f917-0e01" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <constraints>
+                <constraint id="7335-9af7-2312-b11b" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
           <infoLinks>
             <infoLink name="Relentless" id="029d-2312-657d-7bd0" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
@@ -5796,7 +5826,11 @@ In addition, an army with Warsmith Toramino as the warlord gains an additional r
             <constraint id="6be5-9509-4d6c-ccbb" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Master of the Legion" id="f766-7cf7-0aaf-38a6" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry"/>
+            <entryLink name="Master of the Legion" id="f766-7cf7-0aaf-38a6" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <constraints>
+                <constraint id="d3b0-3d77-5fd9-5b8c" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
           <infoLinks>
             <infoLink name="Relentless" id="53d2-160f-5d60-f318" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>

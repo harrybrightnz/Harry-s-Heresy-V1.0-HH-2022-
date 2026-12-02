@@ -4881,7 +4881,7 @@ In addition, an army with Nykona Sharrowkyn as its Warlord may make an additiona
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup name="May take:" id="7f9b-6a29-087a-dd92" hidden="false">
+        <selectionEntryGroup name="May take:" id="7f9b-6a29-087a-dd92" defaultSelectionEntryId="d39d-d544-0c87-d443" hidden="false">
           <constraints>
             <constraint id="60b0-7bd5-2b05-66d1" field="selections" scope="parent" shared="true" type="min" value="1"/>
             <constraint id="0cf0-308b-6766-e2c1" field="selections" scope="parent" shared="true" type="max" value="1"/>
@@ -5088,7 +5088,7 @@ This model gains the Falcons Special Rule as part of the Legiones Astartes (Rave
         </rule>
       </rules>
       <selectionEntryGroups>
-        <selectionEntryGroup name="2) Raptors" id="4b68-48ff-0d2a-c275" defaultSelectionEntryId="5498-f538-b588-e4ae" hidden="false">
+        <selectionEntryGroup name="2) Raptors" id="4b68-48ff-0d2a-c275" defaultSelectionEntryId="b2f0-5c0c-41a7-e946" hidden="false">
           <constraints>
             <constraint id="660e-d5a5-527c-f679" field="selections" scope="parent" shared="true" type="min" value="4"/>
             <constraint id="9552-b325-d97c-8b79" field="selections" scope="parent" shared="true" type="max" value="9"/>
@@ -5825,7 +5825,7 @@ This model gains the Falcons Special Rule as part of the Legiones Astartes (Rave
         </rule>
       </rules>
       <selectionEntryGroups>
-        <selectionEntryGroup name="2) Raptors" id="a1d1-6c79-bfc7-b37a" defaultSelectionEntryId="5498-f538-b588-e4ae" hidden="false">
+        <selectionEntryGroup name="2) Raptors" id="a1d1-6c79-bfc7-b37a" defaultSelectionEntryId="7296-4de6-65af-bf5c" hidden="false">
           <constraints>
             <constraint id="1ddb-a4a1-16c5-b367" field="selections" scope="parent" shared="true" type="min" value="4"/>
             <constraint id="4753-fe20-4df8-52ef" field="selections" scope="parent" shared="true" type="max" value="9"/>
@@ -5928,7 +5928,7 @@ This model gains the Falcons Special Rule as part of the Legiones Astartes (Rave
                     </selectionEntry>
                   </selectionEntries>
                 </selectionEntryGroup>
-                <selectionEntryGroup name="May swap Bolter for:" id="7fcd-713f-f93f-5bbf" defaultSelectionEntryId="2345-af6f-ad63-135c" hidden="false">
+                <selectionEntryGroup name="May swap Bolter for:" id="7fcd-713f-f93f-5bbf" defaultSelectionEntryId="dfc2-6899-1694-16fe" hidden="false">
                   <constraints>
                     <constraint id="4399-4c6f-a536-4f13" field="selections" scope="parent" shared="true" type="min" value="1"/>
                     <constraint id="fb93-cc4e-0578-c0ae" field="selections" scope="parent" shared="true" type="max" value="1"/>
@@ -6043,7 +6043,7 @@ This model gains the Falcons Special Rule as part of the Legiones Astartes (Rave
                 </selectionEntry>
               </selectionEntries>
               <selectionEntryGroups>
-                <selectionEntryGroup name="May swap Bolter for:" id="89b2-71bd-777e-824f" defaultSelectionEntryId="2345-af6f-ad63-135c" hidden="false">
+                <selectionEntryGroup name="May swap Bolter for:" id="89b2-71bd-777e-824f" defaultSelectionEntryId="bb0b-c9c3-5691-ab45" hidden="false">
                   <constraints>
                     <constraint id="3353-fb3f-b0fa-81cb" field="selections" scope="parent" shared="true" type="min" value="1"/>
                     <constraint id="2bb2-0e7d-9cc5-4931" field="selections" scope="parent" shared="true" type="max" value="1"/>

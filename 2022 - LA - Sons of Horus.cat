@@ -6699,6 +6699,9 @@ In addition, an army with Tarik Torgaddon as its Warlord may make an additional 
           </constraints>
           <entryLinks>
             <entryLink name="Master of the Legion" id="1e06-bbc9-f307-0d49" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <constraints>
+                <constraint id="3373-f608-3137-aaa7" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
               <infoLinks>
                 <infoLink name="Inexorable" id="c3d3-7802-70cf-f415" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>
               </infoLinks>

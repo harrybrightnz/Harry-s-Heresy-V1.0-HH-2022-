@@ -5433,7 +5433,7 @@ Both weapons are counted as ‘Power’ weapons for those rules that affect such
               <characteristics>
                 <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Primarch (Unique)</characteristic>
                 <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8&quot;</characteristic>
-                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">8</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">7</characteristic>
                 <characteristic name="BS" typeId="74ae-c840-0036-d244">6</characteristic>
                 <characteristic name="S" typeId="e478-41d4-a092-48a8">6</characteristic>
                 <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">6</characteristic>
@@ -6251,7 +6251,11 @@ In addition, an army whose Warlord has this Trait may make an additional Reactio
             <constraint id="be6d-beb9-fee4-b2cc" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Master of the Legion" id="33f2-3290-c292-67e1" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry"/>
+            <entryLink name="Master of the Legion" id="33f2-3290-c292-67e1" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <constraints>
+                <constraint id="f2d2-7353-1891-6c48" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
           <infoLinks>
             <infoLink name="Relentless" id="c55d-5a2e-2367-140e" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
@@ -6303,6 +6307,10 @@ For the purposes of Rites of War and mandatory unit selections only, Barabas Dan
           </rules>
         </selectionEntry>
         <selectionEntry name="The Death Mask" id="be0c-783a-8923-6ec6" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="8522-569b-4529-6473" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="ffdc-bcfb-1481-6bca" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
           <infoLinks>
             <infoLink name="Fear (X)" id="f7df-809a-41c0-9157" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule">
               <modifiers>

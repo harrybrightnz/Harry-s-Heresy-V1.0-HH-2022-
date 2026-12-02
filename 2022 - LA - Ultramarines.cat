@@ -5725,7 +5725,11 @@
             <constraint id="3c56-05c0-46a4-0454" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Master of the Legion" id="c0a5-3bf2-b55e-cd06" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry"/>
+            <entryLink name="Master of the Legion" id="c0a5-3bf2-b55e-cd06" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <constraints>
+                <constraint id="686f-01cf-8610-7e76" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
           <infoLinks>
             <infoLink name="Relentless" id="3e1f-6a90-53a7-a62d" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
@@ -5777,6 +5781,10 @@ For the purposes of Rites of War and mandatory unit selections only, Barabas Dan
           </rules>
         </selectionEntry>
         <selectionEntry name="The Death Mask" id="b65e-63da-9ff0-72dd" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="ad93-0bc0-e774-bf96" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="1d0e-7f17-ae95-f198" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
           <infoLinks>
             <infoLink name="Fear (X)" id="acf9-3eb5-c322-fce4" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule">
               <modifiers>
@@ -5854,7 +5862,11 @@ For the purposes of Rites of War and mandatory unit selections only, Barabas Dan
             <constraint id="0479-8eec-5629-3ce0" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Master of the Legion" id="3392-39b0-aca3-0d82" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry"/>
+            <entryLink name="Master of the Legion" id="3392-39b0-aca3-0d82" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <constraints>
+                <constraint id="0c98-b4fa-fa46-5a93" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
           <infoLinks>
             <infoLink name="Relentless" id="d30c-f22a-9e37-7bd4" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>

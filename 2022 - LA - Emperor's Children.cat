@@ -3223,7 +3223,7 @@
     </entryLink>
     <entryLink name="Fabius Bile" id="44d5-eb4a-06f3-f4bd" hidden="false" import="true" targetId="4b5d-0b33-b8e7-5ffe" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="HQ:" id="491d-5f3d-a152-2e81" hidden="false" primary="false" targetId="4f85-eb33-30c9-8f51"/>
+        <categoryLink name="HQ:" id="491d-5f3d-a152-2e81" hidden="false" primary="true" targetId="4f85-eb33-30c9-8f51"/>
         <categoryLink name="Compulsory HQ:" id="cc58-efb0-549e-d4f6" hidden="false" primary="false" targetId="f823-8c1d-6a87-26a1"/>
         <categoryLink name="Unit:" id="f7ef-d94a-f992-367d" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
       </categoryLinks>
@@ -6571,6 +6571,10 @@ Additionally, an army with Fabius Bile as its Warlord may make an additional Rea
           </profiles>
         </selectionEntry>
         <selectionEntry name="The Chirurgeon" id="594a-abd0-16a2-0004" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="6d69-74b1-69a9-dc9d" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="7bd7-e56b-c5ff-6a7f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
           <infoLinks>
             <infoLink name="Unwieldy" id="d177-ea68-d490-857b" hidden="false" targetId="1570-c21a-881f-8b8a" type="rule"/>
             <infoLink name="Shred" id="704c-976e-8fa8-cd87" hidden="false" targetId="5e7e-1628-8174-6f2c" type="rule"/>
@@ -6660,7 +6664,11 @@ A Warlord with this Trait and all models in a unit the Warlord has joined that h
             <constraint id="8c99-1dba-b542-765b" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Master of the Legion" id="fe8a-d1fe-18cd-c5d2" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry"/>
+            <entryLink name="Master of the Legion" id="fe8a-d1fe-18cd-c5d2" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <constraints>
+                <constraint id="253f-d05a-b08a-a826" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
           <infoLinks>
             <infoLink name="Relentless" id="72c1-e680-6fa7-58a4" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
@@ -6808,7 +6816,7 @@ Stimulant Overdrive: The unit adds +1 to its Strength Characteristic, and gains 
             <selectionEntry name="Stimulant Overdrive" id="999c-a3e4-ca6e-f2e6" hidden="false" import="true" type="upgrade"/>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Terata" id="38bd-2a34-874d-c99c" hidden="false">
+        <selectionEntryGroup name="Terata" id="38bd-2a34-874d-c99c" defaultSelectionEntryId="52e2-d679-c985-1476" hidden="false">
           <constraints>
             <constraint id="fcbe-8c96-3066-6955" field="selections" scope="parent" shared="true" type="min" value="5"/>
             <constraint id="c48e-11a7-8c77-67f2" field="selections" scope="parent" shared="true" type="max" value="10"/>

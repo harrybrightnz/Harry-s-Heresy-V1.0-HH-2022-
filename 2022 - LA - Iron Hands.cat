@@ -4998,6 +4998,9 @@ Note: If a Primary Detachment containing Castrmen Orth selects the Rite of War: 
           </constraints>
           <entryLinks>
             <entryLink name="Master of the Legion" id="624a-445b-dc51-e70a" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <constraints>
+                <constraint id="4f55-c7e3-21df-047c" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
               <infoLinks>
                 <infoLink name="Inexorable" id="ab4d-b3d8-cd6a-95bd" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>
               </infoLinks>
@@ -5095,6 +5098,9 @@ In addition, an army with Kardozia as its Warlord may make an additional Reactio
           </constraints>
           <entryLinks>
             <entryLink name="Master of the Legion" id="7fe2-5a17-a090-700c" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <constraints>
+                <constraint id="651d-c036-e671-bd81" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
               <infoLinks>
                 <infoLink name="Inexorable" id="acb6-2d45-2bab-e434" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>
               </infoLinks>
@@ -5248,6 +5254,9 @@ Note: If a Primary Detachment containing Castrmen Orth selects the Rite of War: 
           </constraints>
           <entryLinks>
             <entryLink name="Master of the Legion" id="a9ab-fdee-c398-fa10" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <constraints>
+                <constraint id="e077-489a-26d2-267a" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
               <infoLinks>
                 <infoLink name="Inexorable" id="cb08-eed3-9821-72b0" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>
               </infoLinks>
@@ -5404,6 +5413,9 @@ In addition, an army with Gabriel Santar as its Warlord may make an additional R
           </constraints>
           <entryLinks>
             <entryLink name="Master of the Legion" id="4e02-962d-a94b-4b75" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <constraints>
+                <constraint id="197f-04eb-68a4-e68d" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
               <infoLinks>
                 <infoLink name="Inexorable" id="963e-f33a-ffe7-fef1" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>
               </infoLinks>
