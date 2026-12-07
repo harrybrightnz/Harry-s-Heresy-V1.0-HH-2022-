@@ -5313,7 +5313,7 @@ Note: If a Primary Detachment containing Castrmen Orth selects the Rite of War: 
           </profiles>
           <rules>
             <rule name="The Keys of Hel" id="f92e-f2d9-dacf-e91a" hidden="false">
-              <description> A model with this special rule may not be included in the same army as Ferrus Manus.
+              <description>A model with this special rule may not be included in the same army as Ferrus Manus.
 
 
 During army selection, the Controlling Player may select any units with the Infantry Unit Type in the same Detachment as a model with this Special Rule which also have the Legions Astartes (Iron Hands) Special Rule, and were not selected as a HQ choice.

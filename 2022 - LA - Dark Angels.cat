@@ -3043,6 +3043,13 @@
         <categoryLink name="Unit:" id="ecde-c257-9fe3-7f8c" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
         <categoryLink name="Compulsory HQ:" id="d02e-4998-01f5-5e2d" hidden="false" primary="false" targetId="f823-8c1d-6a87-26a1"/>
       </categoryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="true">
+          <conditions>
+            <condition childId="f9c0-0c5a-3e24-58c7" childName="Traitor" field="selections" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </entryLink>
     <entryLink name="Luther" id="8b3d-8991-b5a6-0f04" hidden="false" import="true" targetId="72b2-5dd0-493f-b247" type="selectionEntry">
       <categoryLinks>
@@ -3051,9 +3058,9 @@
         <categoryLink name="Unit:" id="c4fd-9c86-741b-aa12" hidden="false" primary="false" targetId="36c3-e85e-97cc-c503"/>
       </categoryLinks>
       <modifiers>
-        <modifier field="hidden" type="set" value="false">
+        <modifier field="hidden" type="set" value="true">
           <conditions>
-            <condition childId="1f79-9f2e-2e6b-074b" childName="Traitor" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+            <condition childId="1f79-9f2e-2e6b-074b" childName="Traitor" field="selections" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
