@@ -39085,7 +39085,11 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
               </costs>
               <modifiers>
-                <modifier field="d2ee-04cb-5f8a-2642" type="increment" value="5"/>
+                <modifier field="d2ee-04cb-5f8a-2642" type="increment" value="5">
+                  <repeats>
+                    <repeat childId="1f87-b709-2c56-cefd" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="bac9-5389-e2e7-0b1f" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
               </modifiers>
             </entryLink>
           </entryLinks>
@@ -72519,7 +72523,7 @@ In addition, Kaedes Nex can be included as part of a Blackshields Detachment (se
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Sonic Blaster" id="8206-3407-ba10-6c6c" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Sonic Blaster" id="8206-3407-ba10-6c6c" hidden="true" import="true" type="upgrade">
       <infoLinks>
         <infoLink name="Gets Hot" id="b268-0afa-f2df-6346" hidden="false" targetId="679f-9d97-5ace-a652" type="rule"/>
         <infoLink name="Pinning" id="a8f0-978e-a0d4-873d" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule"/>
@@ -72553,7 +72557,7 @@ In addition, Kaedes Nex can be included as part of a Blackshields Detachment (se
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Sonic Pulveriser" id="0688-28c2-7e2a-30e3" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Sonic Pulveriser" id="0688-28c2-7e2a-30e3" hidden="true" import="true" type="upgrade">
       <infoLinks>
         <infoLink name="Gets Hot" id="9d5a-d139-ca67-0e62" hidden="false" targetId="679f-9d97-5ace-a652" type="rule"/>
         <infoLink name="Pinning" id="1bbe-7240-8b81-c296" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule"/>
@@ -72587,7 +72591,7 @@ In addition, Kaedes Nex can be included as part of a Blackshields Detachment (se
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Sonic Decimator" id="2482-0415-509f-acc4" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Sonic Decimator" id="2482-0415-509f-acc4" hidden="true" import="true" type="upgrade">
       <infoLinks>
         <infoLink name="Gets Hot" id="d15d-fc03-17ad-fc96" hidden="false" targetId="679f-9d97-5ace-a652" type="rule"/>
         <infoLink name="Pinning" id="3118-8c84-132a-09dd" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule"/>

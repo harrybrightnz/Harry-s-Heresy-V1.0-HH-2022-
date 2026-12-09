@@ -5096,14 +5096,8 @@ In addition, an army with Kardozia as its Warlord may make an additional Reactio
             <constraint id="8f43-10db-86e3-cdd3" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <modifiers>
-            <modifier field="name" type="set" value="2x Gravis Power Fist with Built-in Graviton Shredder"/>
+            <modifier field="name" type="set" value="2x Gravis Power Fist with Built-in Graviton Shredders"/>
           </modifiers>
-        </entryLink>
-        <entryLink name="Graviton Shredder" id="b0ed-5154-f5ab-da25" hidden="false" import="true" targetId="0849-b63b-0b1b-fd4f" type="selectionEntry">
-          <constraints>
-            <constraint id="637a-bd68-807f-844a" field="selections" scope="parent" shared="true" type="min" value="1"/>
-            <constraint id="3907-3c5f-3212-9cc7" field="selections" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
         </entryLink>
       </entryLinks>
       <selectionEntries>
@@ -5163,6 +5157,34 @@ In addition, an army with Kardozia as its Warlord may make an additional Reactio
                   </conditions>
                 </modifier>
               </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Graviton Shredder" id="36a4-292c-ec85-c328" collective="false" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="795a-e263-cee5-7fda" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="1558-8b46-ceff-bb99" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Concussive (X)" id="d069-8fc4-0a4e-2044" hidden="false" targetId="7ce5-1bfb-64e6-f826" type="rule">
+              <modifiers>
+                <modifier field="name" type="set" value="Concussive (1)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink name="Graviton Pulse" id="a19e-1f0f-d2b0-f2aa" hidden="false" targetId="5b9c-2738-616c-abdf" type="rule"/>
+            <infoLink name="Haywire" id="d603-5cde-bbdf-540e" hidden="false" targetId="1dd4-7a75-5c59-8425" type="rule"/>
+          </infoLinks>
+          <profiles>
+            <profile name="Graviton Shredder" id="2322-e3a4-03d4-8bcd" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">12&quot;</characteristic>
+                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">*</characteristic>
+                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 2, Concussive (1), Graviton Pulse*, Haywire</characteristic>
+              </characteristics>
             </profile>
           </profiles>
         </selectionEntry>
