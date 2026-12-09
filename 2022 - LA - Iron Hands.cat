@@ -5090,6 +5090,21 @@ In addition, an army with Kardozia as its Warlord may make an additional Reactio
             <constraint id="ac7a-7b6d-5fa3-a419" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
         </entryLink>
+        <entryLink name="Gravis Power Fist" id="3932-003d-3895-e706" hidden="false" import="true" targetId="08be-6994-6a63-6279" type="selectionEntry">
+          <constraints>
+            <constraint id="ea14-9a88-ef2a-f477" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="8f43-10db-86e3-cdd3" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="name" type="set" value="2x Gravis Power Fist with Built-in Graviton Shredder"/>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Graviton Shredder" id="b0ed-5154-f5ab-da25" hidden="false" import="true" targetId="0849-b63b-0b1b-fd4f" type="selectionEntry">
+          <constraints>
+            <constraint id="637a-bd68-807f-844a" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="3907-3c5f-3212-9cc7" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
       </entryLinks>
       <selectionEntries>
         <selectionEntry name="Kardozia" id="3dc5-9212-c57f-0fe4" hidden="false" import="true" type="model">
@@ -5152,40 +5167,6 @@ In addition, an army with Kardozia as its Warlord may make an additional Reactio
           </profiles>
         </selectionEntry>
       </selectionEntries>
-      <selectionEntryGroups>
-        <selectionEntryGroup name="Gravis Power Fist with Built-in Graviton Shredder" id="9f6a-4b87-d053-ddd8" hidden="false">
-          <entryLinks>
-            <entryLink name="Gravis Power Fist" id="3932-003d-3895-e706" hidden="false" import="true" targetId="08be-6994-6a63-6279" type="selectionEntry">
-              <constraints>
-                <constraint id="ea14-9a88-ef2a-f477" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                <constraint id="8f43-10db-86e3-cdd3" field="selections" scope="parent" shared="true" type="max" value="2"/>
-              </constraints>
-            </entryLink>
-            <entryLink name="Graviton Shredder" id="b0ed-5154-f5ab-da25" hidden="false" import="true" targetId="0849-b63b-0b1b-fd4f" type="selectionEntry">
-              <constraints>
-                <constraint id="637a-bd68-807f-844a" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                <constraint id="3907-3c5f-3212-9cc7" field="selections" scope="parent" shared="true" type="max" value="2"/>
-              </constraints>
-            </entryLink>
-          </entryLinks>
-        </selectionEntryGroup>
-        <selectionEntryGroup name="Gravis Power Fist with Built-in Graviton Shredder" id="929a-d2e2-e12b-a124" hidden="false">
-          <entryLinks>
-            <entryLink name="Gravis Power Fist" id="e5a3-3831-4c0f-e670" hidden="false" import="true" targetId="08be-6994-6a63-6279" type="selectionEntry">
-              <constraints>
-                <constraint id="23a9-e8d6-fe22-d989" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                <constraint id="98ff-cee0-72b9-1731" field="selections" scope="parent" shared="true" type="max" value="2"/>
-              </constraints>
-            </entryLink>
-            <entryLink name="Graviton Shredder" id="bd13-5098-0ea5-4802" hidden="false" import="true" targetId="0849-b63b-0b1b-fd4f" type="selectionEntry">
-              <constraints>
-                <constraint id="64b8-94d3-2144-6d4b" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                <constraint id="8ffc-239f-f91a-b36d" field="selections" scope="parent" shared="true" type="max" value="2"/>
-              </constraints>
-            </entryLink>
-          </entryLinks>
-        </selectionEntryGroup>
-      </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Lord Crius" id="d253-7ab2-6898-55b9" hidden="false" import="true" type="unit">
       <categoryLinks>
