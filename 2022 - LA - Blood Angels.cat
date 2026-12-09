@@ -6944,6 +6944,7 @@ Whenever a Warlord with this Trait is on the winning side of a combat in which t
         <entryLink name="Warhawk Jump Pack" id="52b6-5ac3-6dc2-1400" hidden="false" import="true" targetId="a298-8584-70ed-18ce" type="selectionEntry">
           <constraints>
             <constraint id="5056-e59a-3cd8-6c38" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="97e5-c376-684f-30fa" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
         </entryLink>
         <entryLink name="Bolt Pistol" id="702a-6ca1-37cb-87a4" hidden="false" import="true" targetId="e5ae-6872-37aa-8600" type="selectionEntry">
