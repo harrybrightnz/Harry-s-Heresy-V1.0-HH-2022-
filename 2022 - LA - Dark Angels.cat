@@ -6724,6 +6724,7 @@ Additionally, an army with Luther as its Warlord may make an additional Reaction
             <entryLink name="Master of the Legion" id="6a83-01e4-b851-32d3" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
               <constraints>
                 <constraint id="cf15-e49a-28cc-8536" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="1c3a-75ef-2a2c-1d6f" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
             </entryLink>
           </entryLinks>
@@ -6862,6 +6863,7 @@ Additionally, an army with Astelan as its Warlord may make a single additional R
             <entryLink name="Master of the Legion" id="798c-6716-293e-0bcb" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
               <constraints>
                 <constraint id="9e8f-14b5-ea59-a2c8" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="41ed-8465-6386-9d85" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
             </entryLink>
           </entryLinks>

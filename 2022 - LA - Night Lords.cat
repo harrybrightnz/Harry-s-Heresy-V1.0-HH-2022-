@@ -5980,6 +5980,7 @@ Additionally, all models with the Infantry or Cavalry Unit Types in a unit that 
             <entryLink name="Master of the Legion" id="6fef-4536-c8e6-f7c6" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
               <constraints>
                 <constraint id="443e-e9d9-1089-20db" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="4547-58ae-4a3f-aac0" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <infoLinks>
                 <infoLink name="Inexorable" id="c172-f6e3-4fe0-29be" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>

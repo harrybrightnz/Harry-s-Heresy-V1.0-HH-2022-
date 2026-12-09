@@ -5728,6 +5728,7 @@
             <entryLink name="Master of the Legion" id="c0a5-3bf2-b55e-cd06" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
               <constraints>
                 <constraint id="686f-01cf-8610-7e76" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="4dc1-d783-ec39-78f4" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
             </entryLink>
           </entryLinks>
@@ -5865,6 +5866,7 @@ For the purposes of Rites of War and mandatory unit selections only, Barabas Dan
             <entryLink name="Master of the Legion" id="3392-39b0-aca3-0d82" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
               <constraints>
                 <constraint id="0c98-b4fa-fa46-5a93" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="3219-e226-4d55-238d" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
             </entryLink>
           </entryLinks>

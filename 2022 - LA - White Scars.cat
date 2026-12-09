@@ -5695,6 +5695,7 @@ In addition, an army with Targutai Yesugei as the warlord gains an additional re
             <entryLink name="Master of the Legion" id="c0ba-32b9-b779-80eb" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
               <constraints>
                 <constraint id="0d80-fed6-bcef-49c8" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="6411-b3ba-f5d5-c54b" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
             </entryLink>
           </entryLinks>
@@ -5835,10 +5836,8 @@ In addition, an army with Shiban Khan as the warlord gains an additional reactio
             <entryLink name="Master of the Legion" id="8348-b6da-ba0c-e221" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
               <constraints>
                 <constraint id="c7ab-1bf0-1e57-29bb" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="599f-3110-280a-761f" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
-              <infoLinks>
-                <infoLink name="Inexorable" id="78aa-366d-ae06-d33b" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>
-              </infoLinks>
             </entryLink>
           </entryLinks>
           <infoLinks>
@@ -5849,6 +5848,7 @@ In addition, an army with Shiban Khan as the warlord gains an additional reactio
                 <modifier field="name" type="set" value="Furious Charge (1)"/>
               </modifiers>
             </infoLink>
+            <infoLink name="Inexorable" id="78aa-366d-ae06-d33b" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>
           </infoLinks>
           <profiles>
             <profile name="Shiban Khan" id="9e78-0db5-12ee-ec0b" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">

@@ -72705,7 +72705,12 @@ In addition, an army with Marius Vairosean as its Warlord may make one additiona
             <constraint id="7d3a-0998-e75c-f674" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Master of the Legion" id="17f5-0b08-2aae-786b" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry"/>
+            <entryLink name="Master of the Legion" id="17f5-0b08-2aae-786b" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
+              <constraints>
+                <constraint id="4b7d-da8d-1010-de39" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                <constraint id="785d-4f4c-5810-9101" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
           <infoLinks>
             <infoLink name="Relentless" id="01bc-aabd-5514-7d2b" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>

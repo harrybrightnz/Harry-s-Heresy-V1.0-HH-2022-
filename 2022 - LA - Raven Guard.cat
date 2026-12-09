@@ -4889,7 +4889,6 @@ In addition, an army with Nykona Sharrowkyn as its Warlord may make an additiona
           <entryLinks>
             <entryLink name="Infravisor" id="00bb-813f-a51e-bf29" hidden="false" import="true" targetId="bc5b-fcd7-aeed-e97c" type="selectionEntry">
               <constraints>
-                <constraint id="afd2-6a25-7add-ed89" field="selections" scope="parent" shared="true" type="min" value="1"/>
                 <constraint id="1bc8-d125-5430-462d" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
@@ -4898,7 +4897,11 @@ In addition, an army with Nykona Sharrowkyn as its Warlord may make an additiona
             </entryLink>
           </entryLinks>
           <selectionEntries>
-            <selectionEntry name="None" id="d39d-d544-0c87-d443" hidden="false" import="true" type="upgrade"/>
+            <selectionEntry name="None" id="d39d-d544-0c87-d443" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="b190-1189-dc83-ef52" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>

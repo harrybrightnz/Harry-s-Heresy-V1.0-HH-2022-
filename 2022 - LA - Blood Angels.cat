@@ -6821,6 +6821,7 @@ In addition, an army with Nassir Amit as the warlord gains an additional reactio
             <entryLink name="Master of the Legion" id="073f-9f3c-3d35-a090" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
               <constraints>
                 <constraint id="8288-29f5-0fda-e6d7" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="a42e-edc2-bc95-7f1f" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <infoLinks>
                 <infoLink name="Inexorable" id="d634-a1cb-8820-7f93" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>
@@ -6962,6 +6963,7 @@ Whenever a Warlord with this Trait is on the winning side of a combat in which t
             <entryLink name="Master of the Legion" id="6ef0-278f-1eba-459e" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
               <constraints>
                 <constraint id="c0a3-43d0-6adf-b97d" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="d50c-0dc1-3e78-8b66" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <infoLinks>
                 <infoLink name="Inexorable" id="c572-4510-9871-3375" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>

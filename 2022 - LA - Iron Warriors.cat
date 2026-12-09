@@ -5247,6 +5247,7 @@ In addition, an army whose Warlord has this Trait may make an additional Reactio
             <entryLink name="Master of the Legion" id="d10b-d5a7-aa9e-c277" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
               <constraints>
                 <constraint id="8d4c-3a23-0f78-3144" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="c2bf-5646-1808-6b78" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
             </entryLink>
           </entryLinks>
@@ -5551,6 +5552,7 @@ In addition, an army with Barban Falk as the warlord gains an additional reactio
             <entryLink name="Master of the Legion" id="bcdc-4f2e-1575-5e71" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
               <constraints>
                 <constraint id="97ea-e313-d590-1012" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="5ad0-d676-b586-b1f2" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
             </entryLink>
           </entryLinks>
@@ -5719,6 +5721,7 @@ In addition, an army with Warsmith Toramino as the warlord gains an additional r
             <entryLink name="Master of the Legion" id="676a-85e6-f917-0e01" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
               <constraints>
                 <constraint id="7335-9af7-2312-b11b" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="96d7-db02-f4bf-aaa0" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
             </entryLink>
           </entryLinks>
@@ -5829,6 +5832,7 @@ In addition, an army with Warsmith Toramino as the warlord gains an additional r
             <entryLink name="Master of the Legion" id="f766-7cf7-0aaf-38a6" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
               <constraints>
                 <constraint id="d3b0-3d77-5fd9-5b8c" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="de5a-bf10-3887-78a9" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
             </entryLink>
           </entryLinks>

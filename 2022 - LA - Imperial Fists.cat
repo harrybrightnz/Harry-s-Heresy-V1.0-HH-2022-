@@ -6254,6 +6254,7 @@ In addition, an army whose Warlord has this Trait may make an additional Reactio
             <entryLink name="Master of the Legion" id="33f2-3290-c292-67e1" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
               <constraints>
                 <constraint id="f2d2-7353-1891-6c48" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="ad36-6954-1b15-acec" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
             </entryLink>
           </entryLinks>

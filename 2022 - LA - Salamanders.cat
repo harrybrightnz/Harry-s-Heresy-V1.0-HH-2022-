@@ -5298,6 +5298,7 @@ In addition, an army with Artellus Numeon as its Warlord may make an additional 
             <entryLink name="Master of the Legion" id="4158-96b6-f910-b087" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
               <constraints>
                 <constraint id="5451-e88e-e69e-b593" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="403e-5a10-c95e-9b82" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <infoLinks>
                 <infoLink name="Inexorable" id="39e4-9e92-640e-d9d2" hidden="false" targetId="d863-8a5e-ddb6-d5a4" type="rule"/>

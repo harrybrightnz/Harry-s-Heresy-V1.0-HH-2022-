@@ -6667,6 +6667,7 @@ A Warlord with this Trait and all models in a unit the Warlord has joined that h
             <entryLink name="Master of the Legion" id="fe8a-d1fe-18cd-c5d2" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
               <constraints>
                 <constraint id="253f-d05a-b08a-a826" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="5ee9-9d5b-0154-7599" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
             </entryLink>
           </entryLinks>
