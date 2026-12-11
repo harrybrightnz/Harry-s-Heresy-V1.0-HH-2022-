@@ -5862,14 +5862,6 @@ For the purposes of Rites of War and mandatory unit selections only, Barabas Dan
             <constraint id="0627-be9d-4225-c963" field="selections" scope="parent" shared="true" type="min" value="1"/>
             <constraint id="0479-8eec-5629-3ce0" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
-          <entryLinks>
-            <entryLink name="Master of the Legion" id="3392-39b0-aca3-0d82" hidden="false" import="true" targetId="0068-6b0a-0086-3d6b" type="selectionEntry">
-              <constraints>
-                <constraint id="0c98-b4fa-fa46-5a93" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                <constraint id="3219-e226-4d55-238d" field="selections" scope="parent" shared="true" type="max" value="1"/>
-              </constraints>
-            </entryLink>
-          </entryLinks>
           <infoLinks>
             <infoLink name="Relentless" id="d30c-f22a-9e37-7bd4" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
             <infoLink name="Legiones Astartes (Ultramarines)" id="d7e1-9216-e106-a082" hidden="false" targetId="519d-a6ed-f57f-3642" type="rule"/>

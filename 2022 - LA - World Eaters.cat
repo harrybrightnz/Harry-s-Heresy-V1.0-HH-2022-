@@ -5424,11 +5424,6 @@
             </profile>
           </profiles>
           <rules>
-            <rule name="Spearhead Commander" id="11a8-738a-1997-5092" hidden="false">
-              <description>Before the game begins, you must assign Castrmen Orth to a Vehicle (though a model with the Knight, Titan, or Unique Sub-types may not be selected) in the same Army. The Vehicle must have a Front Armour value of at least 13. Whilst embarked in this way, Castrmen Orth should be physically modelled on the tank he is embarked upon. Castrmen Orth does not take up any
-Transport Capacity in a vehicle whilst assigned in this way and may not exit the vehicle unless it is Immobilised or Destroyed. He is otherwise treated as a transported model if the vehicle is
-Destroyed. While assigned to a vehicle, it may use his Ballistic Skill Characteristic of 5, and may add +1 Strength to a single Battle Weapon it is armed with. A vehicle selected in this way to have Castrmen Orth assigned to it loses any variant of the Legiones Astartes (X) Special Rule it possesses (if it has one), and gains the Legiones Astartes (Iron Hands) Special Rule. A unit with Castrmen Orth assigned to it may not purchase a Legiones Decurion upgrade.</description>
-            </rule>
             <rule name="Never Back Down" id="59c6-1ce4-9db3-0fc1" hidden="false">
               <description>If possible, a unit that includes a model with this special rule must issue a Challenge when Engaged in combat, and if an enemy player issues a Challenge to a unit including one or more models with special rule then a model with this special rule must accept. In addition, during any Assault phase where this model begins the Fight sub-phase Engaged in a Challenge, or enters into a Challenge with an enemy model, this model and all friendly models in the same combat gain the Fearless special rule until the end of that Assault phase.</description>
             </rule>
