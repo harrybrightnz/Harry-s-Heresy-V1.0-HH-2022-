@@ -7941,6 +7941,7 @@ A Warlord with this Trait modifies his Strength and Toughness by a value determi
             <constraint id="779f-a5e5-ded2-d72d" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
         </entryLink>
+        <entryLink name="Retinue" id="a92e-ae28-e977-7d52" hidden="false" import="true" targetId="bda8-b52d-c914-4ac2" type="selectionEntryGroup"/>
       </entryLinks>
       <selectionEntries>
         <selectionEntry name="Sor Talgron" id="db78-a40c-be4e-659c" hidden="false" import="true" type="model">

@@ -3517,7 +3517,6 @@
             <selectionEntry name="Suzerain w/Bolt Pistol &amp; Legatine Axe" id="1ca9-991d-ff13-4c7d" collective="false" hidden="false" import="true" type="model">
               <categoryLinks>
                 <categoryLink name="Infantry Unit Type" id="69f6-f1f7-4e32-9043" primary="false" targetId="8b4f-bfe2-ce7b-f1b1"/>
-                <categoryLink name="Line Sub-type" id="42b2-2c9b-4493-8ba4" primary="false" targetId="6399-5c65-7833-1025"/>
                 <categoryLink name="Heavy Sub-type" id="0c2f-386c-4cae-b5e7" primary="false" targetId="9231-183c-b97b-63f9"/>
                 <categoryLink name="Character" id="6161-c590-4d99-8571" primary="false" targetId="f75a-d5c1-59ba-5c5a"/>
               </categoryLinks>
@@ -3559,7 +3558,6 @@
             <selectionEntry name="Suzerain w/Bolt Pistol &amp; Thunder Hammer" id="5790-aef9-aa7d-9ec4" collective="false" hidden="false" import="true" type="model">
               <categoryLinks>
                 <categoryLink name="Infantry Unit Type" id="b032-e4c5-4fc6-9c6b" primary="false" targetId="8b4f-bfe2-ce7b-f1b1"/>
-                <categoryLink name="Line Sub-type" id="c412-17b7-45a5-8eb2" primary="false" targetId="6399-5c65-7833-1025"/>
                 <categoryLink name="Heavy Sub-type" id="6f15-3b37-4fa9-b821" primary="false" targetId="9231-183c-b97b-63f9"/>
                 <categoryLink name="Character" id="e8e6-efde-4cf3-a882" primary="false" targetId="f75a-d5c1-59ba-5c5a"/>
               </categoryLinks>
@@ -3587,7 +3585,6 @@
             <selectionEntry name="Suzerain w/Plasma Pistol &amp; Legatine Axe" id="2859-846d-8545-752c" collective="false" hidden="false" import="true" type="model">
               <categoryLinks>
                 <categoryLink name="Infantry Unit Type" id="2033-2f8f-46fc-afc5" primary="false" targetId="8b4f-bfe2-ce7b-f1b1"/>
-                <categoryLink name="Line Sub-type" id="8b16-10b0-4cf0-9f3e" primary="false" targetId="6399-5c65-7833-1025"/>
                 <categoryLink name="Heavy Sub-type" id="963b-a8ca-449c-b52a" primary="false" targetId="9231-183c-b97b-63f9"/>
                 <categoryLink name="Character" id="068b-a390-4934-a1b7" primary="false" targetId="f75a-d5c1-59ba-5c5a"/>
               </categoryLinks>
@@ -3618,7 +3615,6 @@
             <selectionEntry name="Suzerain w/Plasma Pistol &amp; Thunder Hammer" id="276d-8bc1-5949-baa7" collective="false" hidden="false" import="true" type="model">
               <categoryLinks>
                 <categoryLink name="Infantry Unit Type" id="9bcd-2de3-4d20-a23f" primary="false" targetId="8b4f-bfe2-ce7b-f1b1"/>
-                <categoryLink name="Line Sub-type" id="b8d2-5634-4e08-b5e7" primary="false" targetId="6399-5c65-7833-1025"/>
                 <categoryLink name="Heavy Sub-type" id="0bae-78ac-44f9-b71b" primary="false" targetId="9231-183c-b97b-63f9"/>
                 <categoryLink name="Character" id="0604-e002-43a0-a2bc" primary="false" targetId="f75a-d5c1-59ba-5c5a"/>
               </categoryLinks>
@@ -3660,7 +3656,6 @@
                 <selectionEntry name="Suzerain w/Legion Standard &amp; Legatine Axe" id="9d68-7a33-6a0f-6eca" collective="false" hidden="false" import="true" type="model">
                   <categoryLinks>
                     <categoryLink name="Infantry Unit Type" id="b7e8-01dc-4bd5-9e08" primary="false" targetId="8b4f-bfe2-ce7b-f1b1"/>
-                    <categoryLink name="Line Sub-type" id="8708-28d4-4092-be77" primary="false" targetId="6399-5c65-7833-1025"/>
                     <categoryLink name="Heavy Sub-type" id="9bc9-c435-4b26-aa4d" primary="false" targetId="9231-183c-b97b-63f9"/>
                     <categoryLink name="Character" id="3567-c7db-4ab4-8681" primary="false" targetId="f75a-d5c1-59ba-5c5a"/>
                   </categoryLinks>
@@ -3691,7 +3686,6 @@
                 <selectionEntry name="Suzerain w/Legion Standard &amp; Thunder Hammer" id="1b60-c439-0b96-10cf" collective="false" hidden="false" import="true" type="model">
                   <categoryLinks>
                     <categoryLink name="Infantry Unit Type" id="4520-1730-44d5-9844" primary="false" targetId="8b4f-bfe2-ce7b-f1b1"/>
-                    <categoryLink name="Line Sub-type" id="e504-c3f9-4281-a25c" primary="false" targetId="6399-5c65-7833-1025"/>
                     <categoryLink name="Heavy Sub-type" id="8521-5079-4cc0-8b20" primary="false" targetId="9231-183c-b97b-63f9"/>
                     <categoryLink name="Character" id="648d-2eaf-4e91-944a" primary="false" targetId="f75a-d5c1-59ba-5c5a"/>
                   </categoryLinks>
