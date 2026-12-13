@@ -5201,7 +5201,7 @@ In addition, an army with Kardozia as its Warlord may make an additional Reactio
         <constraint id="d098-8e17-679f-5c3d" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
       </constraints>
       <costs>
-        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="200"/>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="220"/>
       </costs>
       <entryLinks>
         <entryLink name="Frag Grenades" id="a160-5716-b12d-5e5a" hidden="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
@@ -5218,21 +5218,15 @@ In addition, an army with Kardozia as its Warlord may make an additional Reactio
         </entryLink>
         <entryLink name="Warlord" id="7df9-009f-32c3-e288" hidden="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry">
           <profiles>
-            <profile name="Blessing of the Gorgon" id="e407-d44c-b2a5-10fb" hidden="false" typeId="a0e6-a7b4-d55d-85b8" typeName="Warlord Trait">
+            <profile name="The Revenant’s Revenge" id="e407-d44c-b2a5-10fb" hidden="false" typeId="a0e6-a7b4-d55d-85b8" typeName="Warlord Trait">
               <characteristics>
-                <characteristic name="Text" typeId="c68e-2cda-b67b-baca">If chosen as the army&apos;s Warlord, Castrmen Orth automatically has Blessing of the Gorgon as his Warlord Trait and may not select any other Warlord Trait.
+                <characteristic name="Text" typeId="c68e-2cda-b67b-baca">If chosen as the army&apos;s Warlord, Lord Crius automatically has The Revenant’s Revenge as his Warlord Trait and may not select any other Warlord Trait.
 
 
-What ultimately happened to Orth at the Massacre remains a matter of conjecture, but it has long been rumoured that though badly disfigured he survived, abandoning his name and rank in shame but not his burning desire for vengeance against the Traitors.
+Lord Crius may select up to 3 Infantry units in his detachment. They gain the Heavy Unit sub-type, Feel No Pain (5+), Stubborn and Rage (2) Special Rules, but lose the Line Sub-type if they had it, suffer a -1 penalty to both their Movement and Initiative Characteristics, and may not be joined by any Independent Characters except Lord Crius or an Iron Father.
 
 
-If Castrmen Orth is your army’s Warlord, then whilst Castrmen Orth is embarked upon a vehicle via the Spearhead Commander Special Rule, that vehicle gains +1 to the results it inflicts on the Vehicle Damage table when making Shooting or Ramming attacks.
-
-
-Additionally, an army with Castrmen Orth as its Warlord may make an additional Reaction during the opponent’s Shooting phase as long as Castrmen Orth has not been removed as a casualty.
-
-
-Note: If a Primary Detachment containing Castrmen Orth selects the Rite of War: Armoured Spearhead, you must select Castrmen Orth to be your Warlord, instead of choosing a model to gain the Master of Armour Warlord Trait and Master of the Legion Special Rule as normal.</characteristic>
+In addition, an army with Lord Crius as its Warlord may make an additional Reaction during the opponent’s Assault phase as long as Lord Crius has not been removed as a casualty.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -5467,13 +5461,6 @@ In addition, an army with Gabriel Santar as its Warlord may make an additional R
               </modifiers>
             </profile>
           </profiles>
-          <rules>
-            <rule name="Spearhead Commander" id="11e2-547a-b002-1984" hidden="false">
-              <description>Before the game begins, you must assign Castrmen Orth to a Vehicle (though a model with the Knight, Titan, or Unique Sub-types may not be selected) in the same Army. The Vehicle must have a Front Armour value of at least 13. Whilst embarked in this way, Castrmen Orth should be physically modelled on the tank he is embarked upon. Castrmen Orth does not take up any
-Transport Capacity in a vehicle whilst assigned in this way and may not exit the vehicle unless it is Immobilised or Destroyed. He is otherwise treated as a transported model if the vehicle is
-Destroyed. While assigned to a vehicle, it may use his Ballistic Skill Characteristic of 5, and may add +1 Strength to a single Battle Weapon it is armed with. A vehicle selected in this way to have Castrmen Orth assigned to it loses any variant of the Legiones Astartes (X) Special Rule it possesses (if it has one), and gains the Legiones Astartes (Iron Hands) Special Rule. A unit with Castrmen Orth assigned to it may not purchase a Legiones Decurion upgrade.</description>
-            </rule>
-          </rules>
         </selectionEntry>
         <selectionEntry name="Claws of the Iron Forge" id="cafc-3427-eb05-4a5e" hidden="false" import="true" type="upgrade">
           <constraints>
