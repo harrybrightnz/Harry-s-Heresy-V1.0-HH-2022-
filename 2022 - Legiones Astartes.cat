@@ -16558,7 +16558,7 @@ This is a Damage Mitigation roll – any model may make only a single Damage Mit
                     <constraint id="3a19-2306-4e67-981c" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="25a2-7a52-632a-6b2c" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
                   </costs>
                   <entryLinks>
                     <entryLink name="Force Weapons" id="895f-ce27-d485-d684" hidden="false" import="true" targetId="9970-2309-3a2a-b889" type="selectionEntryGroup"/>
